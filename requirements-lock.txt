@@ -1,0 +1,23 @@
+# Versions of the packages this code was run with locally: `pip freeze` of one virtual environment (Python 3.12.3),
+# which holds only the packages the code imports directly (numpy, scipy, pandas, matplotlib, pillow, pytest) and their dependencies.
+# Install with: pip install -r requirements-lock.txt && pip install -e . --no-deps
+# The formal runs of the studies were executed in Kaggle kernels, where the package versions can differ from these;
+# the last digits of floating-point outputs can differ between versions.
+contourpy==1.4.0
+cycler==0.12.1
+fonttools==4.68.0
+iniconfig==2.3.1
+kiwisolver==1.5.1
+matplotlib==3.11.2
+numpy==2.5.4
+packaging==26.3
+pandas==3.1.0
+pillow==13.0.0
+pluggy==1.7.0
+Pygments==2.21.0
+pyparsing==3.3.3
+pytest==9.1.1
+python-dateutil==3.0.0
+scipy==1.18.1
+six==1.17.0
+tzdata==2026.5

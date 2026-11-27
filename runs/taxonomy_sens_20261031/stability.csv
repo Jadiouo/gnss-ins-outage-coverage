@@ -1,0 +1,77 @@
+cell,T,delta,power_pooled,power_donor,modal_quadrant,n_same,n_total,status
+delay:0.1,10,-0.006,0.0,0.0,not harmful & invisible,18,18,stable
+delay:0.1,30,0.003,0.0,0.0,not harmful & invisible,18,18,stable
+delay:0.2,10,-0.04,0.0,0.0,not harmful & invisible,18,18,stable
+delay:0.2,30,-0.017,0.0,0.0,not harmful & invisible,18,18,stable
+delay:0.3,10,-0.083,0.0,0.0,not harmful & invisible,12,18,boundary
+delay:0.3,30,-0.056,0.0,0.0,not harmful & invisible,12,18,boundary
+delay:0.5,10,-0.177,0.0,0.0,harmful & invisible,18,18,stable
+delay:0.5,30,-0.151,0.0,0.0,harmful & invisible,18,18,stable
+lever:0.5,10,0.002,0.0,0.0,not harmful & invisible,18,18,stable
+lever:0.5,30,-0.004,0.0,0.0,not harmful & invisible,18,18,stable
+lever:1,10,-0.005,0.0,0.0,not harmful & invisible,18,18,stable
+lever:1,30,-0.002,0.0,0.0,not harmful & invisible,18,18,stable
+lever:2,10,-0.028,0.0,0.0,not harmful & invisible,18,18,stable
+lever:2,30,0.002,0.0,0.0,not harmful & invisible,18,18,stable
+lever:4,10,-0.168,0.0098,0.451,harmful & invisible,12,18,boundary
+lever:4,30,-0.003,0.0098,0.451,not harmful & invisible,12,18,boundary
+lever:8,10,-0.616,0.4314,0.6961,harmful & visible,15,18,boundary
+lever:8,30,-0.013,0.4314,0.6961,not harmful & visible,15,18,boundary
+lever:16,10,-0.872,0.5392,0.902,harmful & visible,15,18,boundary
+lever:16,30,-0.043,0.5392,0.902,not harmful & visible,15,18,boundary
+offset:0.5,10,-0.016,0.0,0.0,not harmful & invisible,18,18,stable
+offset:0.5,30,-0.001,0.0,0.0,not harmful & invisible,18,18,stable
+offset:1,10,-0.031,0.0,0.0,not harmful & invisible,18,18,stable
+offset:1,30,-0.001,0.0,0.0,not harmful & invisible,18,18,stable
+offset:2,10,-0.087,0.0,0.0,not harmful & invisible,12,18,boundary
+offset:2,30,-0.003,0.0,0.0,not harmful & invisible,18,18,stable
+offset:4,10,-0.268,0.0,0.0,harmful & invisible,18,18,stable
+offset:4,30,-0.004,0.0,0.0,not harmful & invisible,18,18,stable
+offset:8,10,-0.72,0.0,0.0,harmful & invisible,18,18,stable
+offset:8,30,-0.01,0.0,0.0,not harmful & invisible,18,18,stable
+offset:16,10,-0.882,0.0,0.0,harmful & invisible,18,18,stable
+offset:16,30,-0.034,0.0,0.0,not harmful & invisible,18,18,stable
+colorR:5,10,-0.031,0.3529,0.5588,not harmful & visible,9,18,boundary
+colorR:5,30,-0.005,0.3529,0.5588,not harmful & visible,9,18,boundary
+colorR:15,10,-0.046,0.3137,0.3824,not harmful & invisible,12,18,boundary
+colorR:15,30,-0.007,0.3137,0.3824,not harmful & invisible,12,18,boundary
+colorR:45,10,-0.078,0.1275,0.3431,not harmful & invisible,10,18,boundary
+colorR:45,30,-0.009,0.1275,0.3431,not harmful & invisible,15,18,boundary
+colorR:120,10,-0.093,0.1176,0.451,not harmful & invisible,8,18,boundary
+colorR:120,30,-0.011,0.1176,0.451,not harmful & invisible,12,18,boundary
+qscale:0.1,10,-0.799,0.0686,0.1569,harmful & invisible,18,18,stable
+qscale:0.1,30,-0.881,0.0686,0.1569,harmful & invisible,18,18,stable
+qscale:0.3,10,-0.517,0.0,0.0098,harmful & invisible,18,18,stable
+qscale:0.3,30,-0.657,0.0,0.0098,harmful & invisible,18,18,stable
+qscale:3,10,0.096,0.0,0.0,not harmful & invisible,18,18,stable
+qscale:3,30,0.068,0.0,0.0,not harmful & invisible,18,18,stable
+qscale:10,10,0.11,0.0,0.0,not harmful & invisible,18,18,stable
+qscale:10,30,0.076,0.0,0.0,not harmful & invisible,18,18,stable
+rscale:0.5,10,0.072,0.4412,0.9902,not harmful & visible,15,18,boundary
+rscale:0.5,30,0.032,0.4412,0.9902,not harmful & visible,15,18,boundary
+rscale:1.5,10,-0.124,0.951,1.0,harmful & visible,12,18,boundary
+rscale:1.5,30,-0.065,0.951,1.0,not harmful & visible,12,18,boundary
+rscale:2.5,10,-0.423,1.0,1.0,harmful & visible,18,18,stable
+rscale:2.5,30,-0.216,1.0,1.0,harmful & visible,18,18,stable
+rscale:4,10,-0.646,1.0,1.0,harmful & visible,18,18,stable
+rscale:4,30,-0.442,1.0,1.0,harmful & visible,18,18,stable
+biasdrift:1,10,-0.014,0.0,0.0,not harmful & invisible,18,18,stable
+biasdrift:1,30,-0.038,0.0,0.0,not harmful & invisible,18,18,stable
+biasdrift:3,10,-0.1,0.0,0.0,harmful & invisible,12,18,boundary
+biasdrift:3,30,-0.245,0.0,0.0,harmful & invisible,18,18,stable
+biasdrift:6,10,-0.339,0.0,0.0,harmful & invisible,18,18,stable
+biasdrift:6,30,-0.618,0.0,0.0,harmful & invisible,18,18,stable
+biasdrift:16,10,-0.767,0.0,0.0,harmful & invisible,18,18,stable
+biasdrift:16,30,-0.875,0.0,0.0,harmful & invisible,18,18,stable
+gap:0.5,10,-0.031,0.0,0.0,not harmful & invisible,18,18,stable
+gap:0.5,30,-0.02,0.0,0.0,not harmful & invisible,18,18,stable
+gap:1,10,-0.057,0.0,0.0,not harmful & invisible,12,18,boundary
+gap:1,30,-0.079,0.0,0.0,not harmful & invisible,12,18,boundary
+gap:2,10,-0.155,0.0,0.0,harmful & invisible,18,18,stable
+gap:2,30,-0.246,0.0,0.0,harmful & invisible,18,18,stable
+gap:4,10,-0.306,0.0,0.0,harmful & invisible,18,18,stable
+gap:4,30,-0.423,0.0,0.0,harmful & invisible,18,18,stable
+transpose:1,10,-0.076,0.0196,0.0686,not harmful & invisible,12,18,boundary
+transpose:1,30,-0.102,0.0196,0.0686,harmful & invisible,12,18,boundary
+yaw90:1,10,-0.124,0.0,0.0,harmful & invisible,12,18,boundary
+yaw90:1,30,-0.147,0.0,0.0,harmful & invisible,12,18,boundary

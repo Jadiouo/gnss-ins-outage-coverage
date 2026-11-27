@@ -1,0 +1,1369 @@
+cell,T,delta,power_pooled,power_donor,harm_cut,vis_cut,threshold,quadrant
+delay:0.1,10,-0.006011060645917679,0.0,0.0,-0.05,0.2,pooled,not harmful & invisible
+delay:0.1,10,-0.006011060645917679,0.0,0.0,-0.05,0.2,donor,not harmful & invisible
+delay:0.1,10,-0.006011060645917679,0.0,0.0,-0.05,0.4,pooled,not harmful & invisible
+delay:0.1,10,-0.006011060645917679,0.0,0.0,-0.05,0.4,donor,not harmful & invisible
+delay:0.1,10,-0.006011060645917679,0.0,0.0,-0.05,0.6,pooled,not harmful & invisible
+delay:0.1,10,-0.006011060645917679,0.0,0.0,-0.05,0.6,donor,not harmful & invisible
+delay:0.1,10,-0.006011060645917679,0.0,0.0,-0.1,0.2,pooled,not harmful & invisible
+delay:0.1,10,-0.006011060645917679,0.0,0.0,-0.1,0.2,donor,not harmful & invisible
+delay:0.1,10,-0.006011060645917679,0.0,0.0,-0.1,0.4,pooled,not harmful & invisible
+delay:0.1,10,-0.006011060645917679,0.0,0.0,-0.1,0.4,donor,not harmful & invisible
+delay:0.1,10,-0.006011060645917679,0.0,0.0,-0.1,0.6,pooled,not harmful & invisible
+delay:0.1,10,-0.006011060645917679,0.0,0.0,-0.1,0.6,donor,not harmful & invisible
+delay:0.1,10,-0.006011060645917679,0.0,0.0,-0.15,0.2,pooled,not harmful & invisible
+delay:0.1,10,-0.006011060645917679,0.0,0.0,-0.15,0.2,donor,not harmful & invisible
+delay:0.1,10,-0.006011060645917679,0.0,0.0,-0.15,0.4,pooled,not harmful & invisible
+delay:0.1,10,-0.006011060645917679,0.0,0.0,-0.15,0.4,donor,not harmful & invisible
+delay:0.1,10,-0.006011060645917679,0.0,0.0,-0.15,0.6,pooled,not harmful & invisible
+delay:0.1,10,-0.006011060645917679,0.0,0.0,-0.15,0.6,donor,not harmful & invisible
+delay:0.1,30,0.003273626663036607,0.0,0.0,-0.05,0.2,pooled,not harmful & invisible
+delay:0.1,30,0.003273626663036607,0.0,0.0,-0.05,0.2,donor,not harmful & invisible
+delay:0.1,30,0.003273626663036607,0.0,0.0,-0.05,0.4,pooled,not harmful & invisible
+delay:0.1,30,0.003273626663036607,0.0,0.0,-0.05,0.4,donor,not harmful & invisible
+delay:0.1,30,0.003273626663036607,0.0,0.0,-0.05,0.6,pooled,not harmful & invisible
+delay:0.1,30,0.003273626663036607,0.0,0.0,-0.05,0.6,donor,not harmful & invisible
+delay:0.1,30,0.003273626663036607,0.0,0.0,-0.1,0.2,pooled,not harmful & invisible
+delay:0.1,30,0.003273626663036607,0.0,0.0,-0.1,0.2,donor,not harmful & invisible
+delay:0.1,30,0.003273626663036607,0.0,0.0,-0.1,0.4,pooled,not harmful & invisible
+delay:0.1,30,0.003273626663036607,0.0,0.0,-0.1,0.4,donor,not harmful & invisible
+delay:0.1,30,0.003273626663036607,0.0,0.0,-0.1,0.6,pooled,not harmful & invisible
+delay:0.1,30,0.003273626663036607,0.0,0.0,-0.1,0.6,donor,not harmful & invisible
+delay:0.1,30,0.003273626663036607,0.0,0.0,-0.15,0.2,pooled,not harmful & invisible
+delay:0.1,30,0.003273626663036607,0.0,0.0,-0.15,0.2,donor,not harmful & invisible
+delay:0.1,30,0.003273626663036607,0.0,0.0,-0.15,0.4,pooled,not harmful & invisible
+delay:0.1,30,0.003273626663036607,0.0,0.0,-0.15,0.4,donor,not harmful & invisible
+delay:0.1,30,0.003273626663036607,0.0,0.0,-0.15,0.6,pooled,not harmful & invisible
+delay:0.1,30,0.003273626663036607,0.0,0.0,-0.15,0.6,donor,not harmful & invisible
+delay:0.2,10,-0.0403744541879672,0.0,0.0,-0.05,0.2,pooled,not harmful & invisible
+delay:0.2,10,-0.0403744541879672,0.0,0.0,-0.05,0.2,donor,not harmful & invisible
+delay:0.2,10,-0.0403744541879672,0.0,0.0,-0.05,0.4,pooled,not harmful & invisible
+delay:0.2,10,-0.0403744541879672,0.0,0.0,-0.05,0.4,donor,not harmful & invisible
+delay:0.2,10,-0.0403744541879672,0.0,0.0,-0.05,0.6,pooled,not harmful & invisible
+delay:0.2,10,-0.0403744541879672,0.0,0.0,-0.05,0.6,donor,not harmful & invisible
+delay:0.2,10,-0.0403744541879672,0.0,0.0,-0.1,0.2,pooled,not harmful & invisible
+delay:0.2,10,-0.0403744541879672,0.0,0.0,-0.1,0.2,donor,not harmful & invisible
+delay:0.2,10,-0.0403744541879672,0.0,0.0,-0.1,0.4,pooled,not harmful & invisible
+delay:0.2,10,-0.0403744541879672,0.0,0.0,-0.1,0.4,donor,not harmful & invisible
+delay:0.2,10,-0.0403744541879672,0.0,0.0,-0.1,0.6,pooled,not harmful & invisible
+delay:0.2,10,-0.0403744541879672,0.0,0.0,-0.1,0.6,donor,not harmful & invisible
+delay:0.2,10,-0.0403744541879672,0.0,0.0,-0.15,0.2,pooled,not harmful & invisible
+delay:0.2,10,-0.0403744541879672,0.0,0.0,-0.15,0.2,donor,not harmful & invisible
+delay:0.2,10,-0.0403744541879672,0.0,0.0,-0.15,0.4,pooled,not harmful & invisible
+delay:0.2,10,-0.0403744541879672,0.0,0.0,-0.15,0.4,donor,not harmful & invisible
+delay:0.2,10,-0.0403744541879672,0.0,0.0,-0.15,0.6,pooled,not harmful & invisible
+delay:0.2,10,-0.0403744541879672,0.0,0.0,-0.15,0.6,donor,not harmful & invisible
+delay:0.2,30,-0.017379602496156853,0.0,0.0,-0.05,0.2,pooled,not harmful & invisible
+delay:0.2,30,-0.017379602496156853,0.0,0.0,-0.05,0.2,donor,not harmful & invisible
+delay:0.2,30,-0.017379602496156853,0.0,0.0,-0.05,0.4,pooled,not harmful & invisible
+delay:0.2,30,-0.017379602496156853,0.0,0.0,-0.05,0.4,donor,not harmful & invisible
+delay:0.2,30,-0.017379602496156853,0.0,0.0,-0.05,0.6,pooled,not harmful & invisible
+delay:0.2,30,-0.017379602496156853,0.0,0.0,-0.05,0.6,donor,not harmful & invisible
+delay:0.2,30,-0.017379602496156853,0.0,0.0,-0.1,0.2,pooled,not harmful & invisible
+delay:0.2,30,-0.017379602496156853,0.0,0.0,-0.1,0.2,donor,not harmful & invisible
+delay:0.2,30,-0.017379602496156853,0.0,0.0,-0.1,0.4,pooled,not harmful & invisible
+delay:0.2,30,-0.017379602496156853,0.0,0.0,-0.1,0.4,donor,not harmful & invisible
+delay:0.2,30,-0.017379602496156853,0.0,0.0,-0.1,0.6,pooled,not harmful & invisible
+delay:0.2,30,-0.017379602496156853,0.0,0.0,-0.1,0.6,donor,not harmful & invisible
+delay:0.2,30,-0.017379602496156853,0.0,0.0,-0.15,0.2,pooled,not harmful & invisible
+delay:0.2,30,-0.017379602496156853,0.0,0.0,-0.15,0.2,donor,not harmful & invisible
+delay:0.2,30,-0.017379602496156853,0.0,0.0,-0.15,0.4,pooled,not harmful & invisible
+delay:0.2,30,-0.017379602496156853,0.0,0.0,-0.15,0.4,donor,not harmful & invisible
+delay:0.2,30,-0.017379602496156853,0.0,0.0,-0.15,0.6,pooled,not harmful & invisible
+delay:0.2,30,-0.017379602496156853,0.0,0.0,-0.15,0.6,donor,not harmful & invisible
+delay:0.3,10,-0.08260237750540064,0.0,0.0,-0.05,0.2,pooled,harmful & invisible
+delay:0.3,10,-0.08260237750540064,0.0,0.0,-0.05,0.2,donor,harmful & invisible
+delay:0.3,10,-0.08260237750540064,0.0,0.0,-0.05,0.4,pooled,harmful & invisible
+delay:0.3,10,-0.08260237750540064,0.0,0.0,-0.05,0.4,donor,harmful & invisible
+delay:0.3,10,-0.08260237750540064,0.0,0.0,-0.05,0.6,pooled,harmful & invisible
+delay:0.3,10,-0.08260237750540064,0.0,0.0,-0.05,0.6,donor,harmful & invisible
+delay:0.3,10,-0.08260237750540064,0.0,0.0,-0.1,0.2,pooled,not harmful & invisible
+delay:0.3,10,-0.08260237750540064,0.0,0.0,-0.1,0.2,donor,not harmful & invisible
+delay:0.3,10,-0.08260237750540064,0.0,0.0,-0.1,0.4,pooled,not harmful & invisible
+delay:0.3,10,-0.08260237750540064,0.0,0.0,-0.1,0.4,donor,not harmful & invisible
+delay:0.3,10,-0.08260237750540064,0.0,0.0,-0.1,0.6,pooled,not harmful & invisible
+delay:0.3,10,-0.08260237750540064,0.0,0.0,-0.1,0.6,donor,not harmful & invisible
+delay:0.3,10,-0.08260237750540064,0.0,0.0,-0.15,0.2,pooled,not harmful & invisible
+delay:0.3,10,-0.08260237750540064,0.0,0.0,-0.15,0.2,donor,not harmful & invisible
+delay:0.3,10,-0.08260237750540064,0.0,0.0,-0.15,0.4,pooled,not harmful & invisible
+delay:0.3,10,-0.08260237750540064,0.0,0.0,-0.15,0.4,donor,not harmful & invisible
+delay:0.3,10,-0.08260237750540064,0.0,0.0,-0.15,0.6,pooled,not harmful & invisible
+delay:0.3,10,-0.08260237750540064,0.0,0.0,-0.15,0.6,donor,not harmful & invisible
+delay:0.3,30,-0.05613605091159271,0.0,0.0,-0.05,0.2,pooled,harmful & invisible
+delay:0.3,30,-0.05613605091159271,0.0,0.0,-0.05,0.2,donor,harmful & invisible
+delay:0.3,30,-0.05613605091159271,0.0,0.0,-0.05,0.4,pooled,harmful & invisible
+delay:0.3,30,-0.05613605091159271,0.0,0.0,-0.05,0.4,donor,harmful & invisible
+delay:0.3,30,-0.05613605091159271,0.0,0.0,-0.05,0.6,pooled,harmful & invisible
+delay:0.3,30,-0.05613605091159271,0.0,0.0,-0.05,0.6,donor,harmful & invisible
+delay:0.3,30,-0.05613605091159271,0.0,0.0,-0.1,0.2,pooled,not harmful & invisible
+delay:0.3,30,-0.05613605091159271,0.0,0.0,-0.1,0.2,donor,not harmful & invisible
+delay:0.3,30,-0.05613605091159271,0.0,0.0,-0.1,0.4,pooled,not harmful & invisible
+delay:0.3,30,-0.05613605091159271,0.0,0.0,-0.1,0.4,donor,not harmful & invisible
+delay:0.3,30,-0.05613605091159271,0.0,0.0,-0.1,0.6,pooled,not harmful & invisible
+delay:0.3,30,-0.05613605091159271,0.0,0.0,-0.1,0.6,donor,not harmful & invisible
+delay:0.3,30,-0.05613605091159271,0.0,0.0,-0.15,0.2,pooled,not harmful & invisible
+delay:0.3,30,-0.05613605091159271,0.0,0.0,-0.15,0.2,donor,not harmful & invisible
+delay:0.3,30,-0.05613605091159271,0.0,0.0,-0.15,0.4,pooled,not harmful & invisible
+delay:0.3,30,-0.05613605091159271,0.0,0.0,-0.15,0.4,donor,not harmful & invisible
+delay:0.3,30,-0.05613605091159271,0.0,0.0,-0.15,0.6,pooled,not harmful & invisible
+delay:0.3,30,-0.05613605091159271,0.0,0.0,-0.15,0.6,donor,not harmful & invisible
+delay:0.5,10,-0.17745994440244123,0.0,0.0,-0.05,0.2,pooled,harmful & invisible
+delay:0.5,10,-0.17745994440244123,0.0,0.0,-0.05,0.2,donor,harmful & invisible
+delay:0.5,10,-0.17745994440244123,0.0,0.0,-0.05,0.4,pooled,harmful & invisible
+delay:0.5,10,-0.17745994440244123,0.0,0.0,-0.05,0.4,donor,harmful & invisible
+delay:0.5,10,-0.17745994440244123,0.0,0.0,-0.05,0.6,pooled,harmful & invisible
+delay:0.5,10,-0.17745994440244123,0.0,0.0,-0.05,0.6,donor,harmful & invisible
+delay:0.5,10,-0.17745994440244123,0.0,0.0,-0.1,0.2,pooled,harmful & invisible
+delay:0.5,10,-0.17745994440244123,0.0,0.0,-0.1,0.2,donor,harmful & invisible
+delay:0.5,10,-0.17745994440244123,0.0,0.0,-0.1,0.4,pooled,harmful & invisible
+delay:0.5,10,-0.17745994440244123,0.0,0.0,-0.1,0.4,donor,harmful & invisible
+delay:0.5,10,-0.17745994440244123,0.0,0.0,-0.1,0.6,pooled,harmful & invisible
+delay:0.5,10,-0.17745994440244123,0.0,0.0,-0.1,0.6,donor,harmful & invisible
+delay:0.5,10,-0.17745994440244123,0.0,0.0,-0.15,0.2,pooled,harmful & invisible
+delay:0.5,10,-0.17745994440244123,0.0,0.0,-0.15,0.2,donor,harmful & invisible
+delay:0.5,10,-0.17745994440244123,0.0,0.0,-0.15,0.4,pooled,harmful & invisible
+delay:0.5,10,-0.17745994440244123,0.0,0.0,-0.15,0.4,donor,harmful & invisible
+delay:0.5,10,-0.17745994440244123,0.0,0.0,-0.15,0.6,pooled,harmful & invisible
+delay:0.5,10,-0.17745994440244123,0.0,0.0,-0.15,0.6,donor,harmful & invisible
+delay:0.5,30,-0.15064339289207251,0.0,0.0,-0.05,0.2,pooled,harmful & invisible
+delay:0.5,30,-0.15064339289207251,0.0,0.0,-0.05,0.2,donor,harmful & invisible
+delay:0.5,30,-0.15064339289207251,0.0,0.0,-0.05,0.4,pooled,harmful & invisible
+delay:0.5,30,-0.15064339289207251,0.0,0.0,-0.05,0.4,donor,harmful & invisible
+delay:0.5,30,-0.15064339289207251,0.0,0.0,-0.05,0.6,pooled,harmful & invisible
+delay:0.5,30,-0.15064339289207251,0.0,0.0,-0.05,0.6,donor,harmful & invisible
+delay:0.5,30,-0.15064339289207251,0.0,0.0,-0.1,0.2,pooled,harmful & invisible
+delay:0.5,30,-0.15064339289207251,0.0,0.0,-0.1,0.2,donor,harmful & invisible
+delay:0.5,30,-0.15064339289207251,0.0,0.0,-0.1,0.4,pooled,harmful & invisible
+delay:0.5,30,-0.15064339289207251,0.0,0.0,-0.1,0.4,donor,harmful & invisible
+delay:0.5,30,-0.15064339289207251,0.0,0.0,-0.1,0.6,pooled,harmful & invisible
+delay:0.5,30,-0.15064339289207251,0.0,0.0,-0.1,0.6,donor,harmful & invisible
+delay:0.5,30,-0.15064339289207251,0.0,0.0,-0.15,0.2,pooled,harmful & invisible
+delay:0.5,30,-0.15064339289207251,0.0,0.0,-0.15,0.2,donor,harmful & invisible
+delay:0.5,30,-0.15064339289207251,0.0,0.0,-0.15,0.4,pooled,harmful & invisible
+delay:0.5,30,-0.15064339289207251,0.0,0.0,-0.15,0.4,donor,harmful & invisible
+delay:0.5,30,-0.15064339289207251,0.0,0.0,-0.15,0.6,pooled,harmful & invisible
+delay:0.5,30,-0.15064339289207251,0.0,0.0,-0.15,0.6,donor,harmful & invisible
+lever:0.5,10,0.001694136625160119,0.0,0.0,-0.05,0.2,pooled,not harmful & invisible
+lever:0.5,10,0.001694136625160119,0.0,0.0,-0.05,0.2,donor,not harmful & invisible
+lever:0.5,10,0.001694136625160119,0.0,0.0,-0.05,0.4,pooled,not harmful & invisible
+lever:0.5,10,0.001694136625160119,0.0,0.0,-0.05,0.4,donor,not harmful & invisible
+lever:0.5,10,0.001694136625160119,0.0,0.0,-0.05,0.6,pooled,not harmful & invisible
+lever:0.5,10,0.001694136625160119,0.0,0.0,-0.05,0.6,donor,not harmful & invisible
+lever:0.5,10,0.001694136625160119,0.0,0.0,-0.1,0.2,pooled,not harmful & invisible
+lever:0.5,10,0.001694136625160119,0.0,0.0,-0.1,0.2,donor,not harmful & invisible
+lever:0.5,10,0.001694136625160119,0.0,0.0,-0.1,0.4,pooled,not harmful & invisible
+lever:0.5,10,0.001694136625160119,0.0,0.0,-0.1,0.4,donor,not harmful & invisible
+lever:0.5,10,0.001694136625160119,0.0,0.0,-0.1,0.6,pooled,not harmful & invisible
+lever:0.5,10,0.001694136625160119,0.0,0.0,-0.1,0.6,donor,not harmful & invisible
+lever:0.5,10,0.001694136625160119,0.0,0.0,-0.15,0.2,pooled,not harmful & invisible
+lever:0.5,10,0.001694136625160119,0.0,0.0,-0.15,0.2,donor,not harmful & invisible
+lever:0.5,10,0.001694136625160119,0.0,0.0,-0.15,0.4,pooled,not harmful & invisible
+lever:0.5,10,0.001694136625160119,0.0,0.0,-0.15,0.4,donor,not harmful & invisible
+lever:0.5,10,0.001694136625160119,0.0,0.0,-0.15,0.6,pooled,not harmful & invisible
+lever:0.5,10,0.001694136625160119,0.0,0.0,-0.15,0.6,donor,not harmful & invisible
+lever:0.5,30,-0.003734454972845064,0.0,0.0,-0.05,0.2,pooled,not harmful & invisible
+lever:0.5,30,-0.003734454972845064,0.0,0.0,-0.05,0.2,donor,not harmful & invisible
+lever:0.5,30,-0.003734454972845064,0.0,0.0,-0.05,0.4,pooled,not harmful & invisible
+lever:0.5,30,-0.003734454972845064,0.0,0.0,-0.05,0.4,donor,not harmful & invisible
+lever:0.5,30,-0.003734454972845064,0.0,0.0,-0.05,0.6,pooled,not harmful & invisible
+lever:0.5,30,-0.003734454972845064,0.0,0.0,-0.05,0.6,donor,not harmful & invisible
+lever:0.5,30,-0.003734454972845064,0.0,0.0,-0.1,0.2,pooled,not harmful & invisible
+lever:0.5,30,-0.003734454972845064,0.0,0.0,-0.1,0.2,donor,not harmful & invisible
+lever:0.5,30,-0.003734454972845064,0.0,0.0,-0.1,0.4,pooled,not harmful & invisible
+lever:0.5,30,-0.003734454972845064,0.0,0.0,-0.1,0.4,donor,not harmful & invisible
+lever:0.5,30,-0.003734454972845064,0.0,0.0,-0.1,0.6,pooled,not harmful & invisible
+lever:0.5,30,-0.003734454972845064,0.0,0.0,-0.1,0.6,donor,not harmful & invisible
+lever:0.5,30,-0.003734454972845064,0.0,0.0,-0.15,0.2,pooled,not harmful & invisible
+lever:0.5,30,-0.003734454972845064,0.0,0.0,-0.15,0.2,donor,not harmful & invisible
+lever:0.5,30,-0.003734454972845064,0.0,0.0,-0.15,0.4,pooled,not harmful & invisible
+lever:0.5,30,-0.003734454972845064,0.0,0.0,-0.15,0.4,donor,not harmful & invisible
+lever:0.5,30,-0.003734454972845064,0.0,0.0,-0.15,0.6,pooled,not harmful & invisible
+lever:0.5,30,-0.003734454972845064,0.0,0.0,-0.15,0.6,donor,not harmful & invisible
+lever:1,10,-0.005322318829649004,0.0,0.0,-0.05,0.2,pooled,not harmful & invisible
+lever:1,10,-0.005322318829649004,0.0,0.0,-0.05,0.2,donor,not harmful & invisible
+lever:1,10,-0.005322318829649004,0.0,0.0,-0.05,0.4,pooled,not harmful & invisible
+lever:1,10,-0.005322318829649004,0.0,0.0,-0.05,0.4,donor,not harmful & invisible
+lever:1,10,-0.005322318829649004,0.0,0.0,-0.05,0.6,pooled,not harmful & invisible
+lever:1,10,-0.005322318829649004,0.0,0.0,-0.05,0.6,donor,not harmful & invisible
+lever:1,10,-0.005322318829649004,0.0,0.0,-0.1,0.2,pooled,not harmful & invisible
+lever:1,10,-0.005322318829649004,0.0,0.0,-0.1,0.2,donor,not harmful & invisible
+lever:1,10,-0.005322318829649004,0.0,0.0,-0.1,0.4,pooled,not harmful & invisible
+lever:1,10,-0.005322318829649004,0.0,0.0,-0.1,0.4,donor,not harmful & invisible
+lever:1,10,-0.005322318829649004,0.0,0.0,-0.1,0.6,pooled,not harmful & invisible
+lever:1,10,-0.005322318829649004,0.0,0.0,-0.1,0.6,donor,not harmful & invisible
+lever:1,10,-0.005322318829649004,0.0,0.0,-0.15,0.2,pooled,not harmful & invisible
+lever:1,10,-0.005322318829649004,0.0,0.0,-0.15,0.2,donor,not harmful & invisible
+lever:1,10,-0.005322318829649004,0.0,0.0,-0.15,0.4,pooled,not harmful & invisible
+lever:1,10,-0.005322318829649004,0.0,0.0,-0.15,0.4,donor,not harmful & invisible
+lever:1,10,-0.005322318829649004,0.0,0.0,-0.15,0.6,pooled,not harmful & invisible
+lever:1,10,-0.005322318829649004,0.0,0.0,-0.15,0.6,donor,not harmful & invisible
+lever:1,30,-0.0019198848191745656,0.0,0.0,-0.05,0.2,pooled,not harmful & invisible
+lever:1,30,-0.0019198848191745656,0.0,0.0,-0.05,0.2,donor,not harmful & invisible
+lever:1,30,-0.0019198848191745656,0.0,0.0,-0.05,0.4,pooled,not harmful & invisible
+lever:1,30,-0.0019198848191745656,0.0,0.0,-0.05,0.4,donor,not harmful & invisible
+lever:1,30,-0.0019198848191745656,0.0,0.0,-0.05,0.6,pooled,not harmful & invisible
+lever:1,30,-0.0019198848191745656,0.0,0.0,-0.05,0.6,donor,not harmful & invisible
+lever:1,30,-0.0019198848191745656,0.0,0.0,-0.1,0.2,pooled,not harmful & invisible
+lever:1,30,-0.0019198848191745656,0.0,0.0,-0.1,0.2,donor,not harmful & invisible
+lever:1,30,-0.0019198848191745656,0.0,0.0,-0.1,0.4,pooled,not harmful & invisible
+lever:1,30,-0.0019198848191745656,0.0,0.0,-0.1,0.4,donor,not harmful & invisible
+lever:1,30,-0.0019198848191745656,0.0,0.0,-0.1,0.6,pooled,not harmful & invisible
+lever:1,30,-0.0019198848191745656,0.0,0.0,-0.1,0.6,donor,not harmful & invisible
+lever:1,30,-0.0019198848191745656,0.0,0.0,-0.15,0.2,pooled,not harmful & invisible
+lever:1,30,-0.0019198848191745656,0.0,0.0,-0.15,0.2,donor,not harmful & invisible
+lever:1,30,-0.0019198848191745656,0.0,0.0,-0.15,0.4,pooled,not harmful & invisible
+lever:1,30,-0.0019198848191745656,0.0,0.0,-0.15,0.4,donor,not harmful & invisible
+lever:1,30,-0.0019198848191745656,0.0,0.0,-0.15,0.6,pooled,not harmful & invisible
+lever:1,30,-0.0019198848191745656,0.0,0.0,-0.15,0.6,donor,not harmful & invisible
+lever:2,10,-0.027840092787279093,0.0,0.0,-0.05,0.2,pooled,not harmful & invisible
+lever:2,10,-0.027840092787279093,0.0,0.0,-0.05,0.2,donor,not harmful & invisible
+lever:2,10,-0.027840092787279093,0.0,0.0,-0.05,0.4,pooled,not harmful & invisible
+lever:2,10,-0.027840092787279093,0.0,0.0,-0.05,0.4,donor,not harmful & invisible
+lever:2,10,-0.027840092787279093,0.0,0.0,-0.05,0.6,pooled,not harmful & invisible
+lever:2,10,-0.027840092787279093,0.0,0.0,-0.05,0.6,donor,not harmful & invisible
+lever:2,10,-0.027840092787279093,0.0,0.0,-0.1,0.2,pooled,not harmful & invisible
+lever:2,10,-0.027840092787279093,0.0,0.0,-0.1,0.2,donor,not harmful & invisible
+lever:2,10,-0.027840092787279093,0.0,0.0,-0.1,0.4,pooled,not harmful & invisible
+lever:2,10,-0.027840092787279093,0.0,0.0,-0.1,0.4,donor,not harmful & invisible
+lever:2,10,-0.027840092787279093,0.0,0.0,-0.1,0.6,pooled,not harmful & invisible
+lever:2,10,-0.027840092787279093,0.0,0.0,-0.1,0.6,donor,not harmful & invisible
+lever:2,10,-0.027840092787279093,0.0,0.0,-0.15,0.2,pooled,not harmful & invisible
+lever:2,10,-0.027840092787279093,0.0,0.0,-0.15,0.2,donor,not harmful & invisible
+lever:2,10,-0.027840092787279093,0.0,0.0,-0.15,0.4,pooled,not harmful & invisible
+lever:2,10,-0.027840092787279093,0.0,0.0,-0.15,0.4,donor,not harmful & invisible
+lever:2,10,-0.027840092787279093,0.0,0.0,-0.15,0.6,pooled,not harmful & invisible
+lever:2,10,-0.027840092787279093,0.0,0.0,-0.15,0.6,donor,not harmful & invisible
+lever:2,30,0.001717820927664307,0.0,0.0,-0.05,0.2,pooled,not harmful & invisible
+lever:2,30,0.001717820927664307,0.0,0.0,-0.05,0.2,donor,not harmful & invisible
+lever:2,30,0.001717820927664307,0.0,0.0,-0.05,0.4,pooled,not harmful & invisible
+lever:2,30,0.001717820927664307,0.0,0.0,-0.05,0.4,donor,not harmful & invisible
+lever:2,30,0.001717820927664307,0.0,0.0,-0.05,0.6,pooled,not harmful & invisible
+lever:2,30,0.001717820927664307,0.0,0.0,-0.05,0.6,donor,not harmful & invisible
+lever:2,30,0.001717820927664307,0.0,0.0,-0.1,0.2,pooled,not harmful & invisible
+lever:2,30,0.001717820927664307,0.0,0.0,-0.1,0.2,donor,not harmful & invisible
+lever:2,30,0.001717820927664307,0.0,0.0,-0.1,0.4,pooled,not harmful & invisible
+lever:2,30,0.001717820927664307,0.0,0.0,-0.1,0.4,donor,not harmful & invisible
+lever:2,30,0.001717820927664307,0.0,0.0,-0.1,0.6,pooled,not harmful & invisible
+lever:2,30,0.001717820927664307,0.0,0.0,-0.1,0.6,donor,not harmful & invisible
+lever:2,30,0.001717820927664307,0.0,0.0,-0.15,0.2,pooled,not harmful & invisible
+lever:2,30,0.001717820927664307,0.0,0.0,-0.15,0.2,donor,not harmful & invisible
+lever:2,30,0.001717820927664307,0.0,0.0,-0.15,0.4,pooled,not harmful & invisible
+lever:2,30,0.001717820927664307,0.0,0.0,-0.15,0.4,donor,not harmful & invisible
+lever:2,30,0.001717820927664307,0.0,0.0,-0.15,0.6,pooled,not harmful & invisible
+lever:2,30,0.001717820927664307,0.0,0.0,-0.15,0.6,donor,not harmful & invisible
+lever:4,10,-0.16801730425728786,0.00980392156862745,0.4509803921568628,-0.05,0.2,pooled,harmful & invisible
+lever:4,10,-0.16801730425728786,0.00980392156862745,0.4509803921568628,-0.05,0.2,donor,harmful & visible
+lever:4,10,-0.16801730425728786,0.00980392156862745,0.4509803921568628,-0.05,0.4,pooled,harmful & invisible
+lever:4,10,-0.16801730425728786,0.00980392156862745,0.4509803921568628,-0.05,0.4,donor,harmful & visible
+lever:4,10,-0.16801730425728786,0.00980392156862745,0.4509803921568628,-0.05,0.6,pooled,harmful & invisible
+lever:4,10,-0.16801730425728786,0.00980392156862745,0.4509803921568628,-0.05,0.6,donor,harmful & invisible
+lever:4,10,-0.16801730425728786,0.00980392156862745,0.4509803921568628,-0.1,0.2,pooled,harmful & invisible
+lever:4,10,-0.16801730425728786,0.00980392156862745,0.4509803921568628,-0.1,0.2,donor,harmful & visible
+lever:4,10,-0.16801730425728786,0.00980392156862745,0.4509803921568628,-0.1,0.4,pooled,harmful & invisible
+lever:4,10,-0.16801730425728786,0.00980392156862745,0.4509803921568628,-0.1,0.4,donor,harmful & visible
+lever:4,10,-0.16801730425728786,0.00980392156862745,0.4509803921568628,-0.1,0.6,pooled,harmful & invisible
+lever:4,10,-0.16801730425728786,0.00980392156862745,0.4509803921568628,-0.1,0.6,donor,harmful & invisible
+lever:4,10,-0.16801730425728786,0.00980392156862745,0.4509803921568628,-0.15,0.2,pooled,harmful & invisible
+lever:4,10,-0.16801730425728786,0.00980392156862745,0.4509803921568628,-0.15,0.2,donor,harmful & visible
+lever:4,10,-0.16801730425728786,0.00980392156862745,0.4509803921568628,-0.15,0.4,pooled,harmful & invisible
+lever:4,10,-0.16801730425728786,0.00980392156862745,0.4509803921568628,-0.15,0.4,donor,harmful & visible
+lever:4,10,-0.16801730425728786,0.00980392156862745,0.4509803921568628,-0.15,0.6,pooled,harmful & invisible
+lever:4,10,-0.16801730425728786,0.00980392156862745,0.4509803921568628,-0.15,0.6,donor,harmful & invisible
+lever:4,30,-0.0030744754041967665,0.00980392156862745,0.4509803921568628,-0.05,0.2,pooled,not harmful & invisible
+lever:4,30,-0.0030744754041967665,0.00980392156862745,0.4509803921568628,-0.05,0.2,donor,not harmful & visible
+lever:4,30,-0.0030744754041967665,0.00980392156862745,0.4509803921568628,-0.05,0.4,pooled,not harmful & invisible
+lever:4,30,-0.0030744754041967665,0.00980392156862745,0.4509803921568628,-0.05,0.4,donor,not harmful & visible
+lever:4,30,-0.0030744754041967665,0.00980392156862745,0.4509803921568628,-0.05,0.6,pooled,not harmful & invisible
+lever:4,30,-0.0030744754041967665,0.00980392156862745,0.4509803921568628,-0.05,0.6,donor,not harmful & invisible
+lever:4,30,-0.0030744754041967665,0.00980392156862745,0.4509803921568628,-0.1,0.2,pooled,not harmful & invisible
+lever:4,30,-0.0030744754041967665,0.00980392156862745,0.4509803921568628,-0.1,0.2,donor,not harmful & visible
+lever:4,30,-0.0030744754041967665,0.00980392156862745,0.4509803921568628,-0.1,0.4,pooled,not harmful & invisible
+lever:4,30,-0.0030744754041967665,0.00980392156862745,0.4509803921568628,-0.1,0.4,donor,not harmful & visible
+lever:4,30,-0.0030744754041967665,0.00980392156862745,0.4509803921568628,-0.1,0.6,pooled,not harmful & invisible
+lever:4,30,-0.0030744754041967665,0.00980392156862745,0.4509803921568628,-0.1,0.6,donor,not harmful & invisible
+lever:4,30,-0.0030744754041967665,0.00980392156862745,0.4509803921568628,-0.15,0.2,pooled,not harmful & invisible
+lever:4,30,-0.0030744754041967665,0.00980392156862745,0.4509803921568628,-0.15,0.2,donor,not harmful & visible
+lever:4,30,-0.0030744754041967665,0.00980392156862745,0.4509803921568628,-0.15,0.4,pooled,not harmful & invisible
+lever:4,30,-0.0030744754041967665,0.00980392156862745,0.4509803921568628,-0.15,0.4,donor,not harmful & visible
+lever:4,30,-0.0030744754041967665,0.00980392156862745,0.4509803921568628,-0.15,0.6,pooled,not harmful & invisible
+lever:4,30,-0.0030744754041967665,0.00980392156862745,0.4509803921568628,-0.15,0.6,donor,not harmful & invisible
+lever:8,10,-0.6161761601629112,0.43137254901960786,0.6960784313725491,-0.05,0.2,pooled,harmful & visible
+lever:8,10,-0.6161761601629112,0.43137254901960786,0.6960784313725491,-0.05,0.2,donor,harmful & visible
+lever:8,10,-0.6161761601629112,0.43137254901960786,0.6960784313725491,-0.05,0.4,pooled,harmful & visible
+lever:8,10,-0.6161761601629112,0.43137254901960786,0.6960784313725491,-0.05,0.4,donor,harmful & visible
+lever:8,10,-0.6161761601629112,0.43137254901960786,0.6960784313725491,-0.05,0.6,pooled,harmful & invisible
+lever:8,10,-0.6161761601629112,0.43137254901960786,0.6960784313725491,-0.05,0.6,donor,harmful & visible
+lever:8,10,-0.6161761601629112,0.43137254901960786,0.6960784313725491,-0.1,0.2,pooled,harmful & visible
+lever:8,10,-0.6161761601629112,0.43137254901960786,0.6960784313725491,-0.1,0.2,donor,harmful & visible
+lever:8,10,-0.6161761601629112,0.43137254901960786,0.6960784313725491,-0.1,0.4,pooled,harmful & visible
+lever:8,10,-0.6161761601629112,0.43137254901960786,0.6960784313725491,-0.1,0.4,donor,harmful & visible
+lever:8,10,-0.6161761601629112,0.43137254901960786,0.6960784313725491,-0.1,0.6,pooled,harmful & invisible
+lever:8,10,-0.6161761601629112,0.43137254901960786,0.6960784313725491,-0.1,0.6,donor,harmful & visible
+lever:8,10,-0.6161761601629112,0.43137254901960786,0.6960784313725491,-0.15,0.2,pooled,harmful & visible
+lever:8,10,-0.6161761601629112,0.43137254901960786,0.6960784313725491,-0.15,0.2,donor,harmful & visible
+lever:8,10,-0.6161761601629112,0.43137254901960786,0.6960784313725491,-0.15,0.4,pooled,harmful & visible
+lever:8,10,-0.6161761601629112,0.43137254901960786,0.6960784313725491,-0.15,0.4,donor,harmful & visible
+lever:8,10,-0.6161761601629112,0.43137254901960786,0.6960784313725491,-0.15,0.6,pooled,harmful & invisible
+lever:8,10,-0.6161761601629112,0.43137254901960786,0.6960784313725491,-0.15,0.6,donor,harmful & visible
+lever:8,30,-0.013386478915298804,0.43137254901960786,0.6960784313725491,-0.05,0.2,pooled,not harmful & visible
+lever:8,30,-0.013386478915298804,0.43137254901960786,0.6960784313725491,-0.05,0.2,donor,not harmful & visible
+lever:8,30,-0.013386478915298804,0.43137254901960786,0.6960784313725491,-0.05,0.4,pooled,not harmful & visible
+lever:8,30,-0.013386478915298804,0.43137254901960786,0.6960784313725491,-0.05,0.4,donor,not harmful & visible
+lever:8,30,-0.013386478915298804,0.43137254901960786,0.6960784313725491,-0.05,0.6,pooled,not harmful & invisible
+lever:8,30,-0.013386478915298804,0.43137254901960786,0.6960784313725491,-0.05,0.6,donor,not harmful & visible
+lever:8,30,-0.013386478915298804,0.43137254901960786,0.6960784313725491,-0.1,0.2,pooled,not harmful & visible
+lever:8,30,-0.013386478915298804,0.43137254901960786,0.6960784313725491,-0.1,0.2,donor,not harmful & visible
+lever:8,30,-0.013386478915298804,0.43137254901960786,0.6960784313725491,-0.1,0.4,pooled,not harmful & visible
+lever:8,30,-0.013386478915298804,0.43137254901960786,0.6960784313725491,-0.1,0.4,donor,not harmful & visible
+lever:8,30,-0.013386478915298804,0.43137254901960786,0.6960784313725491,-0.1,0.6,pooled,not harmful & invisible
+lever:8,30,-0.013386478915298804,0.43137254901960786,0.6960784313725491,-0.1,0.6,donor,not harmful & visible
+lever:8,30,-0.013386478915298804,0.43137254901960786,0.6960784313725491,-0.15,0.2,pooled,not harmful & visible
+lever:8,30,-0.013386478915298804,0.43137254901960786,0.6960784313725491,-0.15,0.2,donor,not harmful & visible
+lever:8,30,-0.013386478915298804,0.43137254901960786,0.6960784313725491,-0.15,0.4,pooled,not harmful & visible
+lever:8,30,-0.013386478915298804,0.43137254901960786,0.6960784313725491,-0.15,0.4,donor,not harmful & visible
+lever:8,30,-0.013386478915298804,0.43137254901960786,0.6960784313725491,-0.15,0.6,pooled,not harmful & invisible
+lever:8,30,-0.013386478915298804,0.43137254901960786,0.6960784313725491,-0.15,0.6,donor,not harmful & visible
+lever:16,10,-0.8719381715534511,0.5392156862745099,0.9019607843137254,-0.05,0.2,pooled,harmful & visible
+lever:16,10,-0.8719381715534511,0.5392156862745099,0.9019607843137254,-0.05,0.2,donor,harmful & visible
+lever:16,10,-0.8719381715534511,0.5392156862745099,0.9019607843137254,-0.05,0.4,pooled,harmful & visible
+lever:16,10,-0.8719381715534511,0.5392156862745099,0.9019607843137254,-0.05,0.4,donor,harmful & visible
+lever:16,10,-0.8719381715534511,0.5392156862745099,0.9019607843137254,-0.05,0.6,pooled,harmful & invisible
+lever:16,10,-0.8719381715534511,0.5392156862745099,0.9019607843137254,-0.05,0.6,donor,harmful & visible
+lever:16,10,-0.8719381715534511,0.5392156862745099,0.9019607843137254,-0.1,0.2,pooled,harmful & visible
+lever:16,10,-0.8719381715534511,0.5392156862745099,0.9019607843137254,-0.1,0.2,donor,harmful & visible
+lever:16,10,-0.8719381715534511,0.5392156862745099,0.9019607843137254,-0.1,0.4,pooled,harmful & visible
+lever:16,10,-0.8719381715534511,0.5392156862745099,0.9019607843137254,-0.1,0.4,donor,harmful & visible
+lever:16,10,-0.8719381715534511,0.5392156862745099,0.9019607843137254,-0.1,0.6,pooled,harmful & invisible
+lever:16,10,-0.8719381715534511,0.5392156862745099,0.9019607843137254,-0.1,0.6,donor,harmful & visible
+lever:16,10,-0.8719381715534511,0.5392156862745099,0.9019607843137254,-0.15,0.2,pooled,harmful & visible
+lever:16,10,-0.8719381715534511,0.5392156862745099,0.9019607843137254,-0.15,0.2,donor,harmful & visible
+lever:16,10,-0.8719381715534511,0.5392156862745099,0.9019607843137254,-0.15,0.4,pooled,harmful & visible
+lever:16,10,-0.8719381715534511,0.5392156862745099,0.9019607843137254,-0.15,0.4,donor,harmful & visible
+lever:16,10,-0.8719381715534511,0.5392156862745099,0.9019607843137254,-0.15,0.6,pooled,harmful & invisible
+lever:16,10,-0.8719381715534511,0.5392156862745099,0.9019607843137254,-0.15,0.6,donor,harmful & visible
+lever:16,30,-0.043254453875242446,0.5392156862745099,0.9019607843137254,-0.05,0.2,pooled,not harmful & visible
+lever:16,30,-0.043254453875242446,0.5392156862745099,0.9019607843137254,-0.05,0.2,donor,not harmful & visible
+lever:16,30,-0.043254453875242446,0.5392156862745099,0.9019607843137254,-0.05,0.4,pooled,not harmful & visible
+lever:16,30,-0.043254453875242446,0.5392156862745099,0.9019607843137254,-0.05,0.4,donor,not harmful & visible
+lever:16,30,-0.043254453875242446,0.5392156862745099,0.9019607843137254,-0.05,0.6,pooled,not harmful & invisible
+lever:16,30,-0.043254453875242446,0.5392156862745099,0.9019607843137254,-0.05,0.6,donor,not harmful & visible
+lever:16,30,-0.043254453875242446,0.5392156862745099,0.9019607843137254,-0.1,0.2,pooled,not harmful & visible
+lever:16,30,-0.043254453875242446,0.5392156862745099,0.9019607843137254,-0.1,0.2,donor,not harmful & visible
+lever:16,30,-0.043254453875242446,0.5392156862745099,0.9019607843137254,-0.1,0.4,pooled,not harmful & visible
+lever:16,30,-0.043254453875242446,0.5392156862745099,0.9019607843137254,-0.1,0.4,donor,not harmful & visible
+lever:16,30,-0.043254453875242446,0.5392156862745099,0.9019607843137254,-0.1,0.6,pooled,not harmful & invisible
+lever:16,30,-0.043254453875242446,0.5392156862745099,0.9019607843137254,-0.1,0.6,donor,not harmful & visible
+lever:16,30,-0.043254453875242446,0.5392156862745099,0.9019607843137254,-0.15,0.2,pooled,not harmful & visible
+lever:16,30,-0.043254453875242446,0.5392156862745099,0.9019607843137254,-0.15,0.2,donor,not harmful & visible
+lever:16,30,-0.043254453875242446,0.5392156862745099,0.9019607843137254,-0.15,0.4,pooled,not harmful & visible
+lever:16,30,-0.043254453875242446,0.5392156862745099,0.9019607843137254,-0.15,0.4,donor,not harmful & visible
+lever:16,30,-0.043254453875242446,0.5392156862745099,0.9019607843137254,-0.15,0.6,pooled,not harmful & invisible
+lever:16,30,-0.043254453875242446,0.5392156862745099,0.9019607843137254,-0.15,0.6,donor,not harmful & visible
+offset:0.5,10,-0.01561575430747713,0.0,0.0,-0.05,0.2,pooled,not harmful & invisible
+offset:0.5,10,-0.01561575430747713,0.0,0.0,-0.05,0.2,donor,not harmful & invisible
+offset:0.5,10,-0.01561575430747713,0.0,0.0,-0.05,0.4,pooled,not harmful & invisible
+offset:0.5,10,-0.01561575430747713,0.0,0.0,-0.05,0.4,donor,not harmful & invisible
+offset:0.5,10,-0.01561575430747713,0.0,0.0,-0.05,0.6,pooled,not harmful & invisible
+offset:0.5,10,-0.01561575430747713,0.0,0.0,-0.05,0.6,donor,not harmful & invisible
+offset:0.5,10,-0.01561575430747713,0.0,0.0,-0.1,0.2,pooled,not harmful & invisible
+offset:0.5,10,-0.01561575430747713,0.0,0.0,-0.1,0.2,donor,not harmful & invisible
+offset:0.5,10,-0.01561575430747713,0.0,0.0,-0.1,0.4,pooled,not harmful & invisible
+offset:0.5,10,-0.01561575430747713,0.0,0.0,-0.1,0.4,donor,not harmful & invisible
+offset:0.5,10,-0.01561575430747713,0.0,0.0,-0.1,0.6,pooled,not harmful & invisible
+offset:0.5,10,-0.01561575430747713,0.0,0.0,-0.1,0.6,donor,not harmful & invisible
+offset:0.5,10,-0.01561575430747713,0.0,0.0,-0.15,0.2,pooled,not harmful & invisible
+offset:0.5,10,-0.01561575430747713,0.0,0.0,-0.15,0.2,donor,not harmful & invisible
+offset:0.5,10,-0.01561575430747713,0.0,0.0,-0.15,0.4,pooled,not harmful & invisible
+offset:0.5,10,-0.01561575430747713,0.0,0.0,-0.15,0.4,donor,not harmful & invisible
+offset:0.5,10,-0.01561575430747713,0.0,0.0,-0.15,0.6,pooled,not harmful & invisible
+offset:0.5,10,-0.01561575430747713,0.0,0.0,-0.15,0.6,donor,not harmful & invisible
+offset:0.5,30,-0.0014072614691809735,0.0,0.0,-0.05,0.2,pooled,not harmful & invisible
+offset:0.5,30,-0.0014072614691809735,0.0,0.0,-0.05,0.2,donor,not harmful & invisible
+offset:0.5,30,-0.0014072614691809735,0.0,0.0,-0.05,0.4,pooled,not harmful & invisible
+offset:0.5,30,-0.0014072614691809735,0.0,0.0,-0.05,0.4,donor,not harmful & invisible
+offset:0.5,30,-0.0014072614691809735,0.0,0.0,-0.05,0.6,pooled,not harmful & invisible
+offset:0.5,30,-0.0014072614691809735,0.0,0.0,-0.05,0.6,donor,not harmful & invisible
+offset:0.5,30,-0.0014072614691809735,0.0,0.0,-0.1,0.2,pooled,not harmful & invisible
+offset:0.5,30,-0.0014072614691809735,0.0,0.0,-0.1,0.2,donor,not harmful & invisible
+offset:0.5,30,-0.0014072614691809735,0.0,0.0,-0.1,0.4,pooled,not harmful & invisible
+offset:0.5,30,-0.0014072614691809735,0.0,0.0,-0.1,0.4,donor,not harmful & invisible
+offset:0.5,30,-0.0014072614691809735,0.0,0.0,-0.1,0.6,pooled,not harmful & invisible
+offset:0.5,30,-0.0014072614691809735,0.0,0.0,-0.1,0.6,donor,not harmful & invisible
+offset:0.5,30,-0.0014072614691809735,0.0,0.0,-0.15,0.2,pooled,not harmful & invisible
+offset:0.5,30,-0.0014072614691809735,0.0,0.0,-0.15,0.2,donor,not harmful & invisible
+offset:0.5,30,-0.0014072614691809735,0.0,0.0,-0.15,0.4,pooled,not harmful & invisible
+offset:0.5,30,-0.0014072614691809735,0.0,0.0,-0.15,0.4,donor,not harmful & invisible
+offset:0.5,30,-0.0014072614691809735,0.0,0.0,-0.15,0.6,pooled,not harmful & invisible
+offset:0.5,30,-0.0014072614691809735,0.0,0.0,-0.15,0.6,donor,not harmful & invisible
+offset:1,10,-0.03129449429645205,0.0,0.0,-0.05,0.2,pooled,not harmful & invisible
+offset:1,10,-0.03129449429645205,0.0,0.0,-0.05,0.2,donor,not harmful & invisible
+offset:1,10,-0.03129449429645205,0.0,0.0,-0.05,0.4,pooled,not harmful & invisible
+offset:1,10,-0.03129449429645205,0.0,0.0,-0.05,0.4,donor,not harmful & invisible
+offset:1,10,-0.03129449429645205,0.0,0.0,-0.05,0.6,pooled,not harmful & invisible
+offset:1,10,-0.03129449429645205,0.0,0.0,-0.05,0.6,donor,not harmful & invisible
+offset:1,10,-0.03129449429645205,0.0,0.0,-0.1,0.2,pooled,not harmful & invisible
+offset:1,10,-0.03129449429645205,0.0,0.0,-0.1,0.2,donor,not harmful & invisible
+offset:1,10,-0.03129449429645205,0.0,0.0,-0.1,0.4,pooled,not harmful & invisible
+offset:1,10,-0.03129449429645205,0.0,0.0,-0.1,0.4,donor,not harmful & invisible
+offset:1,10,-0.03129449429645205,0.0,0.0,-0.1,0.6,pooled,not harmful & invisible
+offset:1,10,-0.03129449429645205,0.0,0.0,-0.1,0.6,donor,not harmful & invisible
+offset:1,10,-0.03129449429645205,0.0,0.0,-0.15,0.2,pooled,not harmful & invisible
+offset:1,10,-0.03129449429645205,0.0,0.0,-0.15,0.2,donor,not harmful & invisible
+offset:1,10,-0.03129449429645205,0.0,0.0,-0.15,0.4,pooled,not harmful & invisible
+offset:1,10,-0.03129449429645205,0.0,0.0,-0.15,0.4,donor,not harmful & invisible
+offset:1,10,-0.03129449429645205,0.0,0.0,-0.15,0.6,pooled,not harmful & invisible
+offset:1,10,-0.03129449429645205,0.0,0.0,-0.15,0.6,donor,not harmful & invisible
+offset:1,30,-0.0008625991598127816,0.0,0.0,-0.05,0.2,pooled,not harmful & invisible
+offset:1,30,-0.0008625991598127816,0.0,0.0,-0.05,0.2,donor,not harmful & invisible
+offset:1,30,-0.0008625991598127816,0.0,0.0,-0.05,0.4,pooled,not harmful & invisible
+offset:1,30,-0.0008625991598127816,0.0,0.0,-0.05,0.4,donor,not harmful & invisible
+offset:1,30,-0.0008625991598127816,0.0,0.0,-0.05,0.6,pooled,not harmful & invisible
+offset:1,30,-0.0008625991598127816,0.0,0.0,-0.05,0.6,donor,not harmful & invisible
+offset:1,30,-0.0008625991598127816,0.0,0.0,-0.1,0.2,pooled,not harmful & invisible
+offset:1,30,-0.0008625991598127816,0.0,0.0,-0.1,0.2,donor,not harmful & invisible
+offset:1,30,-0.0008625991598127816,0.0,0.0,-0.1,0.4,pooled,not harmful & invisible
+offset:1,30,-0.0008625991598127816,0.0,0.0,-0.1,0.4,donor,not harmful & invisible
+offset:1,30,-0.0008625991598127816,0.0,0.0,-0.1,0.6,pooled,not harmful & invisible
+offset:1,30,-0.0008625991598127816,0.0,0.0,-0.1,0.6,donor,not harmful & invisible
+offset:1,30,-0.0008625991598127816,0.0,0.0,-0.15,0.2,pooled,not harmful & invisible
+offset:1,30,-0.0008625991598127816,0.0,0.0,-0.15,0.2,donor,not harmful & invisible
+offset:1,30,-0.0008625991598127816,0.0,0.0,-0.15,0.4,pooled,not harmful & invisible
+offset:1,30,-0.0008625991598127816,0.0,0.0,-0.15,0.4,donor,not harmful & invisible
+offset:1,30,-0.0008625991598127816,0.0,0.0,-0.15,0.6,pooled,not harmful & invisible
+offset:1,30,-0.0008625991598127816,0.0,0.0,-0.15,0.6,donor,not harmful & invisible
+offset:2,10,-0.08671744841727541,0.0,0.0,-0.05,0.2,pooled,harmful & invisible
+offset:2,10,-0.08671744841727541,0.0,0.0,-0.05,0.2,donor,harmful & invisible
+offset:2,10,-0.08671744841727541,0.0,0.0,-0.05,0.4,pooled,harmful & invisible
+offset:2,10,-0.08671744841727541,0.0,0.0,-0.05,0.4,donor,harmful & invisible
+offset:2,10,-0.08671744841727541,0.0,0.0,-0.05,0.6,pooled,harmful & invisible
+offset:2,10,-0.08671744841727541,0.0,0.0,-0.05,0.6,donor,harmful & invisible
+offset:2,10,-0.08671744841727541,0.0,0.0,-0.1,0.2,pooled,not harmful & invisible
+offset:2,10,-0.08671744841727541,0.0,0.0,-0.1,0.2,donor,not harmful & invisible
+offset:2,10,-0.08671744841727541,0.0,0.0,-0.1,0.4,pooled,not harmful & invisible
+offset:2,10,-0.08671744841727541,0.0,0.0,-0.1,0.4,donor,not harmful & invisible
+offset:2,10,-0.08671744841727541,0.0,0.0,-0.1,0.6,pooled,not harmful & invisible
+offset:2,10,-0.08671744841727541,0.0,0.0,-0.1,0.6,donor,not harmful & invisible
+offset:2,10,-0.08671744841727541,0.0,0.0,-0.15,0.2,pooled,not harmful & invisible
+offset:2,10,-0.08671744841727541,0.0,0.0,-0.15,0.2,donor,not harmful & invisible
+offset:2,10,-0.08671744841727541,0.0,0.0,-0.15,0.4,pooled,not harmful & invisible
+offset:2,10,-0.08671744841727541,0.0,0.0,-0.15,0.4,donor,not harmful & invisible
+offset:2,10,-0.08671744841727541,0.0,0.0,-0.15,0.6,pooled,not harmful & invisible
+offset:2,10,-0.08671744841727541,0.0,0.0,-0.15,0.6,donor,not harmful & invisible
+offset:2,30,-0.002645130354108681,0.0,0.0,-0.05,0.2,pooled,not harmful & invisible
+offset:2,30,-0.002645130354108681,0.0,0.0,-0.05,0.2,donor,not harmful & invisible
+offset:2,30,-0.002645130354108681,0.0,0.0,-0.05,0.4,pooled,not harmful & invisible
+offset:2,30,-0.002645130354108681,0.0,0.0,-0.05,0.4,donor,not harmful & invisible
+offset:2,30,-0.002645130354108681,0.0,0.0,-0.05,0.6,pooled,not harmful & invisible
+offset:2,30,-0.002645130354108681,0.0,0.0,-0.05,0.6,donor,not harmful & invisible
+offset:2,30,-0.002645130354108681,0.0,0.0,-0.1,0.2,pooled,not harmful & invisible
+offset:2,30,-0.002645130354108681,0.0,0.0,-0.1,0.2,donor,not harmful & invisible
+offset:2,30,-0.002645130354108681,0.0,0.0,-0.1,0.4,pooled,not harmful & invisible
+offset:2,30,-0.002645130354108681,0.0,0.0,-0.1,0.4,donor,not harmful & invisible
+offset:2,30,-0.002645130354108681,0.0,0.0,-0.1,0.6,pooled,not harmful & invisible
+offset:2,30,-0.002645130354108681,0.0,0.0,-0.1,0.6,donor,not harmful & invisible
+offset:2,30,-0.002645130354108681,0.0,0.0,-0.15,0.2,pooled,not harmful & invisible
+offset:2,30,-0.002645130354108681,0.0,0.0,-0.15,0.2,donor,not harmful & invisible
+offset:2,30,-0.002645130354108681,0.0,0.0,-0.15,0.4,pooled,not harmful & invisible
+offset:2,30,-0.002645130354108681,0.0,0.0,-0.15,0.4,donor,not harmful & invisible
+offset:2,30,-0.002645130354108681,0.0,0.0,-0.15,0.6,pooled,not harmful & invisible
+offset:2,30,-0.002645130354108681,0.0,0.0,-0.15,0.6,donor,not harmful & invisible
+offset:4,10,-0.2684701343244869,0.0,0.0,-0.05,0.2,pooled,harmful & invisible
+offset:4,10,-0.2684701343244869,0.0,0.0,-0.05,0.2,donor,harmful & invisible
+offset:4,10,-0.2684701343244869,0.0,0.0,-0.05,0.4,pooled,harmful & invisible
+offset:4,10,-0.2684701343244869,0.0,0.0,-0.05,0.4,donor,harmful & invisible
+offset:4,10,-0.2684701343244869,0.0,0.0,-0.05,0.6,pooled,harmful & invisible
+offset:4,10,-0.2684701343244869,0.0,0.0,-0.05,0.6,donor,harmful & invisible
+offset:4,10,-0.2684701343244869,0.0,0.0,-0.1,0.2,pooled,harmful & invisible
+offset:4,10,-0.2684701343244869,0.0,0.0,-0.1,0.2,donor,harmful & invisible
+offset:4,10,-0.2684701343244869,0.0,0.0,-0.1,0.4,pooled,harmful & invisible
+offset:4,10,-0.2684701343244869,0.0,0.0,-0.1,0.4,donor,harmful & invisible
+offset:4,10,-0.2684701343244869,0.0,0.0,-0.1,0.6,pooled,harmful & invisible
+offset:4,10,-0.2684701343244869,0.0,0.0,-0.1,0.6,donor,harmful & invisible
+offset:4,10,-0.2684701343244869,0.0,0.0,-0.15,0.2,pooled,harmful & invisible
+offset:4,10,-0.2684701343244869,0.0,0.0,-0.15,0.2,donor,harmful & invisible
+offset:4,10,-0.2684701343244869,0.0,0.0,-0.15,0.4,pooled,harmful & invisible
+offset:4,10,-0.2684701343244869,0.0,0.0,-0.15,0.4,donor,harmful & invisible
+offset:4,10,-0.2684701343244869,0.0,0.0,-0.15,0.6,pooled,harmful & invisible
+offset:4,10,-0.2684701343244869,0.0,0.0,-0.15,0.6,donor,harmful & invisible
+offset:4,30,-0.004217779537621096,0.0,0.0,-0.05,0.2,pooled,not harmful & invisible
+offset:4,30,-0.004217779537621096,0.0,0.0,-0.05,0.2,donor,not harmful & invisible
+offset:4,30,-0.004217779537621096,0.0,0.0,-0.05,0.4,pooled,not harmful & invisible
+offset:4,30,-0.004217779537621096,0.0,0.0,-0.05,0.4,donor,not harmful & invisible
+offset:4,30,-0.004217779537621096,0.0,0.0,-0.05,0.6,pooled,not harmful & invisible
+offset:4,30,-0.004217779537621096,0.0,0.0,-0.05,0.6,donor,not harmful & invisible
+offset:4,30,-0.004217779537621096,0.0,0.0,-0.1,0.2,pooled,not harmful & invisible
+offset:4,30,-0.004217779537621096,0.0,0.0,-0.1,0.2,donor,not harmful & invisible
+offset:4,30,-0.004217779537621096,0.0,0.0,-0.1,0.4,pooled,not harmful & invisible
+offset:4,30,-0.004217779537621096,0.0,0.0,-0.1,0.4,donor,not harmful & invisible
+offset:4,30,-0.004217779537621096,0.0,0.0,-0.1,0.6,pooled,not harmful & invisible
+offset:4,30,-0.004217779537621096,0.0,0.0,-0.1,0.6,donor,not harmful & invisible
+offset:4,30,-0.004217779537621096,0.0,0.0,-0.15,0.2,pooled,not harmful & invisible
+offset:4,30,-0.004217779537621096,0.0,0.0,-0.15,0.2,donor,not harmful & invisible
+offset:4,30,-0.004217779537621096,0.0,0.0,-0.15,0.4,pooled,not harmful & invisible
+offset:4,30,-0.004217779537621096,0.0,0.0,-0.15,0.4,donor,not harmful & invisible
+offset:4,30,-0.004217779537621096,0.0,0.0,-0.15,0.6,pooled,not harmful & invisible
+offset:4,30,-0.004217779537621096,0.0,0.0,-0.15,0.6,donor,not harmful & invisible
+offset:8,10,-0.7195074377907649,0.0,0.0,-0.05,0.2,pooled,harmful & invisible
+offset:8,10,-0.7195074377907649,0.0,0.0,-0.05,0.2,donor,harmful & invisible
+offset:8,10,-0.7195074377907649,0.0,0.0,-0.05,0.4,pooled,harmful & invisible
+offset:8,10,-0.7195074377907649,0.0,0.0,-0.05,0.4,donor,harmful & invisible
+offset:8,10,-0.7195074377907649,0.0,0.0,-0.05,0.6,pooled,harmful & invisible
+offset:8,10,-0.7195074377907649,0.0,0.0,-0.05,0.6,donor,harmful & invisible
+offset:8,10,-0.7195074377907649,0.0,0.0,-0.1,0.2,pooled,harmful & invisible
+offset:8,10,-0.7195074377907649,0.0,0.0,-0.1,0.2,donor,harmful & invisible
+offset:8,10,-0.7195074377907649,0.0,0.0,-0.1,0.4,pooled,harmful & invisible
+offset:8,10,-0.7195074377907649,0.0,0.0,-0.1,0.4,donor,harmful & invisible
+offset:8,10,-0.7195074377907649,0.0,0.0,-0.1,0.6,pooled,harmful & invisible
+offset:8,10,-0.7195074377907649,0.0,0.0,-0.1,0.6,donor,harmful & invisible
+offset:8,10,-0.7195074377907649,0.0,0.0,-0.15,0.2,pooled,harmful & invisible
+offset:8,10,-0.7195074377907649,0.0,0.0,-0.15,0.2,donor,harmful & invisible
+offset:8,10,-0.7195074377907649,0.0,0.0,-0.15,0.4,pooled,harmful & invisible
+offset:8,10,-0.7195074377907649,0.0,0.0,-0.15,0.4,donor,harmful & invisible
+offset:8,10,-0.7195074377907649,0.0,0.0,-0.15,0.6,pooled,harmful & invisible
+offset:8,10,-0.7195074377907649,0.0,0.0,-0.15,0.6,donor,harmful & invisible
+offset:8,30,-0.009557459190950362,0.0,0.0,-0.05,0.2,pooled,not harmful & invisible
+offset:8,30,-0.009557459190950362,0.0,0.0,-0.05,0.2,donor,not harmful & invisible
+offset:8,30,-0.009557459190950362,0.0,0.0,-0.05,0.4,pooled,not harmful & invisible
+offset:8,30,-0.009557459190950362,0.0,0.0,-0.05,0.4,donor,not harmful & invisible
+offset:8,30,-0.009557459190950362,0.0,0.0,-0.05,0.6,pooled,not harmful & invisible
+offset:8,30,-0.009557459190950362,0.0,0.0,-0.05,0.6,donor,not harmful & invisible
+offset:8,30,-0.009557459190950362,0.0,0.0,-0.1,0.2,pooled,not harmful & invisible
+offset:8,30,-0.009557459190950362,0.0,0.0,-0.1,0.2,donor,not harmful & invisible
+offset:8,30,-0.009557459190950362,0.0,0.0,-0.1,0.4,pooled,not harmful & invisible
+offset:8,30,-0.009557459190950362,0.0,0.0,-0.1,0.4,donor,not harmful & invisible
+offset:8,30,-0.009557459190950362,0.0,0.0,-0.1,0.6,pooled,not harmful & invisible
+offset:8,30,-0.009557459190950362,0.0,0.0,-0.1,0.6,donor,not harmful & invisible
+offset:8,30,-0.009557459190950362,0.0,0.0,-0.15,0.2,pooled,not harmful & invisible
+offset:8,30,-0.009557459190950362,0.0,0.0,-0.15,0.2,donor,not harmful & invisible
+offset:8,30,-0.009557459190950362,0.0,0.0,-0.15,0.4,pooled,not harmful & invisible
+offset:8,30,-0.009557459190950362,0.0,0.0,-0.15,0.4,donor,not harmful & invisible
+offset:8,30,-0.009557459190950362,0.0,0.0,-0.15,0.6,pooled,not harmful & invisible
+offset:8,30,-0.009557459190950362,0.0,0.0,-0.15,0.6,donor,not harmful & invisible
+offset:16,10,-0.8818546893692586,0.0,0.0,-0.05,0.2,pooled,harmful & invisible
+offset:16,10,-0.8818546893692586,0.0,0.0,-0.05,0.2,donor,harmful & invisible
+offset:16,10,-0.8818546893692586,0.0,0.0,-0.05,0.4,pooled,harmful & invisible
+offset:16,10,-0.8818546893692586,0.0,0.0,-0.05,0.4,donor,harmful & invisible
+offset:16,10,-0.8818546893692586,0.0,0.0,-0.05,0.6,pooled,harmful & invisible
+offset:16,10,-0.8818546893692586,0.0,0.0,-0.05,0.6,donor,harmful & invisible
+offset:16,10,-0.8818546893692586,0.0,0.0,-0.1,0.2,pooled,harmful & invisible
+offset:16,10,-0.8818546893692586,0.0,0.0,-0.1,0.2,donor,harmful & invisible
+offset:16,10,-0.8818546893692586,0.0,0.0,-0.1,0.4,pooled,harmful & invisible
+offset:16,10,-0.8818546893692586,0.0,0.0,-0.1,0.4,donor,harmful & invisible
+offset:16,10,-0.8818546893692586,0.0,0.0,-0.1,0.6,pooled,harmful & invisible
+offset:16,10,-0.8818546893692586,0.0,0.0,-0.1,0.6,donor,harmful & invisible
+offset:16,10,-0.8818546893692586,0.0,0.0,-0.15,0.2,pooled,harmful & invisible
+offset:16,10,-0.8818546893692586,0.0,0.0,-0.15,0.2,donor,harmful & invisible
+offset:16,10,-0.8818546893692586,0.0,0.0,-0.15,0.4,pooled,harmful & invisible
+offset:16,10,-0.8818546893692586,0.0,0.0,-0.15,0.4,donor,harmful & invisible
+offset:16,10,-0.8818546893692586,0.0,0.0,-0.15,0.6,pooled,harmful & invisible
+offset:16,10,-0.8818546893692586,0.0,0.0,-0.15,0.6,donor,harmful & invisible
+offset:16,30,-0.0339040790347474,0.0,0.0,-0.05,0.2,pooled,not harmful & invisible
+offset:16,30,-0.0339040790347474,0.0,0.0,-0.05,0.2,donor,not harmful & invisible
+offset:16,30,-0.0339040790347474,0.0,0.0,-0.05,0.4,pooled,not harmful & invisible
+offset:16,30,-0.0339040790347474,0.0,0.0,-0.05,0.4,donor,not harmful & invisible
+offset:16,30,-0.0339040790347474,0.0,0.0,-0.05,0.6,pooled,not harmful & invisible
+offset:16,30,-0.0339040790347474,0.0,0.0,-0.05,0.6,donor,not harmful & invisible
+offset:16,30,-0.0339040790347474,0.0,0.0,-0.1,0.2,pooled,not harmful & invisible
+offset:16,30,-0.0339040790347474,0.0,0.0,-0.1,0.2,donor,not harmful & invisible
+offset:16,30,-0.0339040790347474,0.0,0.0,-0.1,0.4,pooled,not harmful & invisible
+offset:16,30,-0.0339040790347474,0.0,0.0,-0.1,0.4,donor,not harmful & invisible
+offset:16,30,-0.0339040790347474,0.0,0.0,-0.1,0.6,pooled,not harmful & invisible
+offset:16,30,-0.0339040790347474,0.0,0.0,-0.1,0.6,donor,not harmful & invisible
+offset:16,30,-0.0339040790347474,0.0,0.0,-0.15,0.2,pooled,not harmful & invisible
+offset:16,30,-0.0339040790347474,0.0,0.0,-0.15,0.2,donor,not harmful & invisible
+offset:16,30,-0.0339040790347474,0.0,0.0,-0.15,0.4,pooled,not harmful & invisible
+offset:16,30,-0.0339040790347474,0.0,0.0,-0.15,0.4,donor,not harmful & invisible
+offset:16,30,-0.0339040790347474,0.0,0.0,-0.15,0.6,pooled,not harmful & invisible
+offset:16,30,-0.0339040790347474,0.0,0.0,-0.15,0.6,donor,not harmful & invisible
+colorR:5,10,-0.030525156868263768,0.35294117647058826,0.5588235294117647,-0.05,0.2,pooled,not harmful & visible
+colorR:5,10,-0.030525156868263768,0.35294117647058826,0.5588235294117647,-0.05,0.2,donor,not harmful & visible
+colorR:5,10,-0.030525156868263768,0.35294117647058826,0.5588235294117647,-0.05,0.4,pooled,not harmful & invisible
+colorR:5,10,-0.030525156868263768,0.35294117647058826,0.5588235294117647,-0.05,0.4,donor,not harmful & visible
+colorR:5,10,-0.030525156868263768,0.35294117647058826,0.5588235294117647,-0.05,0.6,pooled,not harmful & invisible
+colorR:5,10,-0.030525156868263768,0.35294117647058826,0.5588235294117647,-0.05,0.6,donor,not harmful & invisible
+colorR:5,10,-0.030525156868263768,0.35294117647058826,0.5588235294117647,-0.1,0.2,pooled,not harmful & visible
+colorR:5,10,-0.030525156868263768,0.35294117647058826,0.5588235294117647,-0.1,0.2,donor,not harmful & visible
+colorR:5,10,-0.030525156868263768,0.35294117647058826,0.5588235294117647,-0.1,0.4,pooled,not harmful & invisible
+colorR:5,10,-0.030525156868263768,0.35294117647058826,0.5588235294117647,-0.1,0.4,donor,not harmful & visible
+colorR:5,10,-0.030525156868263768,0.35294117647058826,0.5588235294117647,-0.1,0.6,pooled,not harmful & invisible
+colorR:5,10,-0.030525156868263768,0.35294117647058826,0.5588235294117647,-0.1,0.6,donor,not harmful & invisible
+colorR:5,10,-0.030525156868263768,0.35294117647058826,0.5588235294117647,-0.15,0.2,pooled,not harmful & visible
+colorR:5,10,-0.030525156868263768,0.35294117647058826,0.5588235294117647,-0.15,0.2,donor,not harmful & visible
+colorR:5,10,-0.030525156868263768,0.35294117647058826,0.5588235294117647,-0.15,0.4,pooled,not harmful & invisible
+colorR:5,10,-0.030525156868263768,0.35294117647058826,0.5588235294117647,-0.15,0.4,donor,not harmful & visible
+colorR:5,10,-0.030525156868263768,0.35294117647058826,0.5588235294117647,-0.15,0.6,pooled,not harmful & invisible
+colorR:5,10,-0.030525156868263768,0.35294117647058826,0.5588235294117647,-0.15,0.6,donor,not harmful & invisible
+colorR:5,30,-0.004860724037558857,0.35294117647058826,0.5588235294117647,-0.05,0.2,pooled,not harmful & visible
+colorR:5,30,-0.004860724037558857,0.35294117647058826,0.5588235294117647,-0.05,0.2,donor,not harmful & visible
+colorR:5,30,-0.004860724037558857,0.35294117647058826,0.5588235294117647,-0.05,0.4,pooled,not harmful & invisible
+colorR:5,30,-0.004860724037558857,0.35294117647058826,0.5588235294117647,-0.05,0.4,donor,not harmful & visible
+colorR:5,30,-0.004860724037558857,0.35294117647058826,0.5588235294117647,-0.05,0.6,pooled,not harmful & invisible
+colorR:5,30,-0.004860724037558857,0.35294117647058826,0.5588235294117647,-0.05,0.6,donor,not harmful & invisible
+colorR:5,30,-0.004860724037558857,0.35294117647058826,0.5588235294117647,-0.1,0.2,pooled,not harmful & visible
+colorR:5,30,-0.004860724037558857,0.35294117647058826,0.5588235294117647,-0.1,0.2,donor,not harmful & visible
+colorR:5,30,-0.004860724037558857,0.35294117647058826,0.5588235294117647,-0.1,0.4,pooled,not harmful & invisible
+colorR:5,30,-0.004860724037558857,0.35294117647058826,0.5588235294117647,-0.1,0.4,donor,not harmful & visible
+colorR:5,30,-0.004860724037558857,0.35294117647058826,0.5588235294117647,-0.1,0.6,pooled,not harmful & invisible
+colorR:5,30,-0.004860724037558857,0.35294117647058826,0.5588235294117647,-0.1,0.6,donor,not harmful & invisible
+colorR:5,30,-0.004860724037558857,0.35294117647058826,0.5588235294117647,-0.15,0.2,pooled,not harmful & visible
+colorR:5,30,-0.004860724037558857,0.35294117647058826,0.5588235294117647,-0.15,0.2,donor,not harmful & visible
+colorR:5,30,-0.004860724037558857,0.35294117647058826,0.5588235294117647,-0.15,0.4,pooled,not harmful & invisible
+colorR:5,30,-0.004860724037558857,0.35294117647058826,0.5588235294117647,-0.15,0.4,donor,not harmful & visible
+colorR:5,30,-0.004860724037558857,0.35294117647058826,0.5588235294117647,-0.15,0.6,pooled,not harmful & invisible
+colorR:5,30,-0.004860724037558857,0.35294117647058826,0.5588235294117647,-0.15,0.6,donor,not harmful & invisible
+colorR:15,10,-0.04599269266451929,0.3137254901960784,0.38235294117647056,-0.05,0.2,pooled,not harmful & visible
+colorR:15,10,-0.04599269266451929,0.3137254901960784,0.38235294117647056,-0.05,0.2,donor,not harmful & visible
+colorR:15,10,-0.04599269266451929,0.3137254901960784,0.38235294117647056,-0.05,0.4,pooled,not harmful & invisible
+colorR:15,10,-0.04599269266451929,0.3137254901960784,0.38235294117647056,-0.05,0.4,donor,not harmful & invisible
+colorR:15,10,-0.04599269266451929,0.3137254901960784,0.38235294117647056,-0.05,0.6,pooled,not harmful & invisible
+colorR:15,10,-0.04599269266451929,0.3137254901960784,0.38235294117647056,-0.05,0.6,donor,not harmful & invisible
+colorR:15,10,-0.04599269266451929,0.3137254901960784,0.38235294117647056,-0.1,0.2,pooled,not harmful & visible
+colorR:15,10,-0.04599269266451929,0.3137254901960784,0.38235294117647056,-0.1,0.2,donor,not harmful & visible
+colorR:15,10,-0.04599269266451929,0.3137254901960784,0.38235294117647056,-0.1,0.4,pooled,not harmful & invisible
+colorR:15,10,-0.04599269266451929,0.3137254901960784,0.38235294117647056,-0.1,0.4,donor,not harmful & invisible
+colorR:15,10,-0.04599269266451929,0.3137254901960784,0.38235294117647056,-0.1,0.6,pooled,not harmful & invisible
+colorR:15,10,-0.04599269266451929,0.3137254901960784,0.38235294117647056,-0.1,0.6,donor,not harmful & invisible
+colorR:15,10,-0.04599269266451929,0.3137254901960784,0.38235294117647056,-0.15,0.2,pooled,not harmful & visible
+colorR:15,10,-0.04599269266451929,0.3137254901960784,0.38235294117647056,-0.15,0.2,donor,not harmful & visible
+colorR:15,10,-0.04599269266451929,0.3137254901960784,0.38235294117647056,-0.15,0.4,pooled,not harmful & invisible
+colorR:15,10,-0.04599269266451929,0.3137254901960784,0.38235294117647056,-0.15,0.4,donor,not harmful & invisible
+colorR:15,10,-0.04599269266451929,0.3137254901960784,0.38235294117647056,-0.15,0.6,pooled,not harmful & invisible
+colorR:15,10,-0.04599269266451929,0.3137254901960784,0.38235294117647056,-0.15,0.6,donor,not harmful & invisible
+colorR:15,30,-0.007214303693770093,0.3137254901960784,0.38235294117647056,-0.05,0.2,pooled,not harmful & visible
+colorR:15,30,-0.007214303693770093,0.3137254901960784,0.38235294117647056,-0.05,0.2,donor,not harmful & visible
+colorR:15,30,-0.007214303693770093,0.3137254901960784,0.38235294117647056,-0.05,0.4,pooled,not harmful & invisible
+colorR:15,30,-0.007214303693770093,0.3137254901960784,0.38235294117647056,-0.05,0.4,donor,not harmful & invisible
+colorR:15,30,-0.007214303693770093,0.3137254901960784,0.38235294117647056,-0.05,0.6,pooled,not harmful & invisible
+colorR:15,30,-0.007214303693770093,0.3137254901960784,0.38235294117647056,-0.05,0.6,donor,not harmful & invisible
+colorR:15,30,-0.007214303693770093,0.3137254901960784,0.38235294117647056,-0.1,0.2,pooled,not harmful & visible
+colorR:15,30,-0.007214303693770093,0.3137254901960784,0.38235294117647056,-0.1,0.2,donor,not harmful & visible
+colorR:15,30,-0.007214303693770093,0.3137254901960784,0.38235294117647056,-0.1,0.4,pooled,not harmful & invisible
+colorR:15,30,-0.007214303693770093,0.3137254901960784,0.38235294117647056,-0.1,0.4,donor,not harmful & invisible
+colorR:15,30,-0.007214303693770093,0.3137254901960784,0.38235294117647056,-0.1,0.6,pooled,not harmful & invisible
+colorR:15,30,-0.007214303693770093,0.3137254901960784,0.38235294117647056,-0.1,0.6,donor,not harmful & invisible
+colorR:15,30,-0.007214303693770093,0.3137254901960784,0.38235294117647056,-0.15,0.2,pooled,not harmful & visible
+colorR:15,30,-0.007214303693770093,0.3137254901960784,0.38235294117647056,-0.15,0.2,donor,not harmful & visible
+colorR:15,30,-0.007214303693770093,0.3137254901960784,0.38235294117647056,-0.15,0.4,pooled,not harmful & invisible
+colorR:15,30,-0.007214303693770093,0.3137254901960784,0.38235294117647056,-0.15,0.4,donor,not harmful & invisible
+colorR:15,30,-0.007214303693770093,0.3137254901960784,0.38235294117647056,-0.15,0.6,pooled,not harmful & invisible
+colorR:15,30,-0.007214303693770093,0.3137254901960784,0.38235294117647056,-0.15,0.6,donor,not harmful & invisible
+colorR:45,10,-0.07832370095049934,0.12745098039215685,0.3431372549019608,-0.05,0.2,pooled,harmful & invisible
+colorR:45,10,-0.07832370095049934,0.12745098039215685,0.3431372549019608,-0.05,0.2,donor,harmful & visible
+colorR:45,10,-0.07832370095049934,0.12745098039215685,0.3431372549019608,-0.05,0.4,pooled,harmful & invisible
+colorR:45,10,-0.07832370095049934,0.12745098039215685,0.3431372549019608,-0.05,0.4,donor,harmful & invisible
+colorR:45,10,-0.07832370095049934,0.12745098039215685,0.3431372549019608,-0.05,0.6,pooled,harmful & invisible
+colorR:45,10,-0.07832370095049934,0.12745098039215685,0.3431372549019608,-0.05,0.6,donor,harmful & invisible
+colorR:45,10,-0.07832370095049934,0.12745098039215685,0.3431372549019608,-0.1,0.2,pooled,not harmful & invisible
+colorR:45,10,-0.07832370095049934,0.12745098039215685,0.3431372549019608,-0.1,0.2,donor,not harmful & visible
+colorR:45,10,-0.07832370095049934,0.12745098039215685,0.3431372549019608,-0.1,0.4,pooled,not harmful & invisible
+colorR:45,10,-0.07832370095049934,0.12745098039215685,0.3431372549019608,-0.1,0.4,donor,not harmful & invisible
+colorR:45,10,-0.07832370095049934,0.12745098039215685,0.3431372549019608,-0.1,0.6,pooled,not harmful & invisible
+colorR:45,10,-0.07832370095049934,0.12745098039215685,0.3431372549019608,-0.1,0.6,donor,not harmful & invisible
+colorR:45,10,-0.07832370095049934,0.12745098039215685,0.3431372549019608,-0.15,0.2,pooled,not harmful & invisible
+colorR:45,10,-0.07832370095049934,0.12745098039215685,0.3431372549019608,-0.15,0.2,donor,not harmful & visible
+colorR:45,10,-0.07832370095049934,0.12745098039215685,0.3431372549019608,-0.15,0.4,pooled,not harmful & invisible
+colorR:45,10,-0.07832370095049934,0.12745098039215685,0.3431372549019608,-0.15,0.4,donor,not harmful & invisible
+colorR:45,10,-0.07832370095049934,0.12745098039215685,0.3431372549019608,-0.15,0.6,pooled,not harmful & invisible
+colorR:45,10,-0.07832370095049934,0.12745098039215685,0.3431372549019608,-0.15,0.6,donor,not harmful & invisible
+colorR:45,30,-0.009023872550552573,0.12745098039215685,0.3431372549019608,-0.05,0.2,pooled,not harmful & invisible
+colorR:45,30,-0.009023872550552573,0.12745098039215685,0.3431372549019608,-0.05,0.2,donor,not harmful & visible
+colorR:45,30,-0.009023872550552573,0.12745098039215685,0.3431372549019608,-0.05,0.4,pooled,not harmful & invisible
+colorR:45,30,-0.009023872550552573,0.12745098039215685,0.3431372549019608,-0.05,0.4,donor,not harmful & invisible
+colorR:45,30,-0.009023872550552573,0.12745098039215685,0.3431372549019608,-0.05,0.6,pooled,not harmful & invisible
+colorR:45,30,-0.009023872550552573,0.12745098039215685,0.3431372549019608,-0.05,0.6,donor,not harmful & invisible
+colorR:45,30,-0.009023872550552573,0.12745098039215685,0.3431372549019608,-0.1,0.2,pooled,not harmful & invisible
+colorR:45,30,-0.009023872550552573,0.12745098039215685,0.3431372549019608,-0.1,0.2,donor,not harmful & visible
+colorR:45,30,-0.009023872550552573,0.12745098039215685,0.3431372549019608,-0.1,0.4,pooled,not harmful & invisible
+colorR:45,30,-0.009023872550552573,0.12745098039215685,0.3431372549019608,-0.1,0.4,donor,not harmful & invisible
+colorR:45,30,-0.009023872550552573,0.12745098039215685,0.3431372549019608,-0.1,0.6,pooled,not harmful & invisible
+colorR:45,30,-0.009023872550552573,0.12745098039215685,0.3431372549019608,-0.1,0.6,donor,not harmful & invisible
+colorR:45,30,-0.009023872550552573,0.12745098039215685,0.3431372549019608,-0.15,0.2,pooled,not harmful & invisible
+colorR:45,30,-0.009023872550552573,0.12745098039215685,0.3431372549019608,-0.15,0.2,donor,not harmful & visible
+colorR:45,30,-0.009023872550552573,0.12745098039215685,0.3431372549019608,-0.15,0.4,pooled,not harmful & invisible
+colorR:45,30,-0.009023872550552573,0.12745098039215685,0.3431372549019608,-0.15,0.4,donor,not harmful & invisible
+colorR:45,30,-0.009023872550552573,0.12745098039215685,0.3431372549019608,-0.15,0.6,pooled,not harmful & invisible
+colorR:45,30,-0.009023872550552573,0.12745098039215685,0.3431372549019608,-0.15,0.6,donor,not harmful & invisible
+colorR:120,10,-0.09288901045297877,0.11764705882352941,0.45098039215686275,-0.05,0.2,pooled,harmful & invisible
+colorR:120,10,-0.09288901045297877,0.11764705882352941,0.45098039215686275,-0.05,0.2,donor,harmful & visible
+colorR:120,10,-0.09288901045297877,0.11764705882352941,0.45098039215686275,-0.05,0.4,pooled,harmful & invisible
+colorR:120,10,-0.09288901045297877,0.11764705882352941,0.45098039215686275,-0.05,0.4,donor,harmful & visible
+colorR:120,10,-0.09288901045297877,0.11764705882352941,0.45098039215686275,-0.05,0.6,pooled,harmful & invisible
+colorR:120,10,-0.09288901045297877,0.11764705882352941,0.45098039215686275,-0.05,0.6,donor,harmful & invisible
+colorR:120,10,-0.09288901045297877,0.11764705882352941,0.45098039215686275,-0.1,0.2,pooled,not harmful & invisible
+colorR:120,10,-0.09288901045297877,0.11764705882352941,0.45098039215686275,-0.1,0.2,donor,not harmful & visible
+colorR:120,10,-0.09288901045297877,0.11764705882352941,0.45098039215686275,-0.1,0.4,pooled,not harmful & invisible
+colorR:120,10,-0.09288901045297877,0.11764705882352941,0.45098039215686275,-0.1,0.4,donor,not harmful & visible
+colorR:120,10,-0.09288901045297877,0.11764705882352941,0.45098039215686275,-0.1,0.6,pooled,not harmful & invisible
+colorR:120,10,-0.09288901045297877,0.11764705882352941,0.45098039215686275,-0.1,0.6,donor,not harmful & invisible
+colorR:120,10,-0.09288901045297877,0.11764705882352941,0.45098039215686275,-0.15,0.2,pooled,not harmful & invisible
+colorR:120,10,-0.09288901045297877,0.11764705882352941,0.45098039215686275,-0.15,0.2,donor,not harmful & visible
+colorR:120,10,-0.09288901045297877,0.11764705882352941,0.45098039215686275,-0.15,0.4,pooled,not harmful & invisible
+colorR:120,10,-0.09288901045297877,0.11764705882352941,0.45098039215686275,-0.15,0.4,donor,not harmful & visible
+colorR:120,10,-0.09288901045297877,0.11764705882352941,0.45098039215686275,-0.15,0.6,pooled,not harmful & invisible
+colorR:120,10,-0.09288901045297877,0.11764705882352941,0.45098039215686275,-0.15,0.6,donor,not harmful & invisible
+colorR:120,30,-0.011240845902109789,0.11764705882352941,0.45098039215686275,-0.05,0.2,pooled,not harmful & invisible
+colorR:120,30,-0.011240845902109789,0.11764705882352941,0.45098039215686275,-0.05,0.2,donor,not harmful & visible
+colorR:120,30,-0.011240845902109789,0.11764705882352941,0.45098039215686275,-0.05,0.4,pooled,not harmful & invisible
+colorR:120,30,-0.011240845902109789,0.11764705882352941,0.45098039215686275,-0.05,0.4,donor,not harmful & visible
+colorR:120,30,-0.011240845902109789,0.11764705882352941,0.45098039215686275,-0.05,0.6,pooled,not harmful & invisible
+colorR:120,30,-0.011240845902109789,0.11764705882352941,0.45098039215686275,-0.05,0.6,donor,not harmful & invisible
+colorR:120,30,-0.011240845902109789,0.11764705882352941,0.45098039215686275,-0.1,0.2,pooled,not harmful & invisible
+colorR:120,30,-0.011240845902109789,0.11764705882352941,0.45098039215686275,-0.1,0.2,donor,not harmful & visible
+colorR:120,30,-0.011240845902109789,0.11764705882352941,0.45098039215686275,-0.1,0.4,pooled,not harmful & invisible
+colorR:120,30,-0.011240845902109789,0.11764705882352941,0.45098039215686275,-0.1,0.4,donor,not harmful & visible
+colorR:120,30,-0.011240845902109789,0.11764705882352941,0.45098039215686275,-0.1,0.6,pooled,not harmful & invisible
+colorR:120,30,-0.011240845902109789,0.11764705882352941,0.45098039215686275,-0.1,0.6,donor,not harmful & invisible
+colorR:120,30,-0.011240845902109789,0.11764705882352941,0.45098039215686275,-0.15,0.2,pooled,not harmful & invisible
+colorR:120,30,-0.011240845902109789,0.11764705882352941,0.45098039215686275,-0.15,0.2,donor,not harmful & visible
+colorR:120,30,-0.011240845902109789,0.11764705882352941,0.45098039215686275,-0.15,0.4,pooled,not harmful & invisible
+colorR:120,30,-0.011240845902109789,0.11764705882352941,0.45098039215686275,-0.15,0.4,donor,not harmful & visible
+colorR:120,30,-0.011240845902109789,0.11764705882352941,0.45098039215686275,-0.15,0.6,pooled,not harmful & invisible
+colorR:120,30,-0.011240845902109789,0.11764705882352941,0.45098039215686275,-0.15,0.6,donor,not harmful & invisible
+qscale:0.1,10,-0.7988296543716776,0.06862745098039215,0.1568627450980392,-0.05,0.2,pooled,harmful & invisible
+qscale:0.1,10,-0.7988296543716776,0.06862745098039215,0.1568627450980392,-0.05,0.2,donor,harmful & invisible
+qscale:0.1,10,-0.7988296543716776,0.06862745098039215,0.1568627450980392,-0.05,0.4,pooled,harmful & invisible
+qscale:0.1,10,-0.7988296543716776,0.06862745098039215,0.1568627450980392,-0.05,0.4,donor,harmful & invisible
+qscale:0.1,10,-0.7988296543716776,0.06862745098039215,0.1568627450980392,-0.05,0.6,pooled,harmful & invisible
+qscale:0.1,10,-0.7988296543716776,0.06862745098039215,0.1568627450980392,-0.05,0.6,donor,harmful & invisible
+qscale:0.1,10,-0.7988296543716776,0.06862745098039215,0.1568627450980392,-0.1,0.2,pooled,harmful & invisible
+qscale:0.1,10,-0.7988296543716776,0.06862745098039215,0.1568627450980392,-0.1,0.2,donor,harmful & invisible
+qscale:0.1,10,-0.7988296543716776,0.06862745098039215,0.1568627450980392,-0.1,0.4,pooled,harmful & invisible
+qscale:0.1,10,-0.7988296543716776,0.06862745098039215,0.1568627450980392,-0.1,0.4,donor,harmful & invisible
+qscale:0.1,10,-0.7988296543716776,0.06862745098039215,0.1568627450980392,-0.1,0.6,pooled,harmful & invisible
+qscale:0.1,10,-0.7988296543716776,0.06862745098039215,0.1568627450980392,-0.1,0.6,donor,harmful & invisible
+qscale:0.1,10,-0.7988296543716776,0.06862745098039215,0.1568627450980392,-0.15,0.2,pooled,harmful & invisible
+qscale:0.1,10,-0.7988296543716776,0.06862745098039215,0.1568627450980392,-0.15,0.2,donor,harmful & invisible
+qscale:0.1,10,-0.7988296543716776,0.06862745098039215,0.1568627450980392,-0.15,0.4,pooled,harmful & invisible
+qscale:0.1,10,-0.7988296543716776,0.06862745098039215,0.1568627450980392,-0.15,0.4,donor,harmful & invisible
+qscale:0.1,10,-0.7988296543716776,0.06862745098039215,0.1568627450980392,-0.15,0.6,pooled,harmful & invisible
+qscale:0.1,10,-0.7988296543716776,0.06862745098039215,0.1568627450980392,-0.15,0.6,donor,harmful & invisible
+qscale:0.1,30,-0.8807591562440406,0.06862745098039215,0.1568627450980392,-0.05,0.2,pooled,harmful & invisible
+qscale:0.1,30,-0.8807591562440406,0.06862745098039215,0.1568627450980392,-0.05,0.2,donor,harmful & invisible
+qscale:0.1,30,-0.8807591562440406,0.06862745098039215,0.1568627450980392,-0.05,0.4,pooled,harmful & invisible
+qscale:0.1,30,-0.8807591562440406,0.06862745098039215,0.1568627450980392,-0.05,0.4,donor,harmful & invisible
+qscale:0.1,30,-0.8807591562440406,0.06862745098039215,0.1568627450980392,-0.05,0.6,pooled,harmful & invisible
+qscale:0.1,30,-0.8807591562440406,0.06862745098039215,0.1568627450980392,-0.05,0.6,donor,harmful & invisible
+qscale:0.1,30,-0.8807591562440406,0.06862745098039215,0.1568627450980392,-0.1,0.2,pooled,harmful & invisible
+qscale:0.1,30,-0.8807591562440406,0.06862745098039215,0.1568627450980392,-0.1,0.2,donor,harmful & invisible
+qscale:0.1,30,-0.8807591562440406,0.06862745098039215,0.1568627450980392,-0.1,0.4,pooled,harmful & invisible
+qscale:0.1,30,-0.8807591562440406,0.06862745098039215,0.1568627450980392,-0.1,0.4,donor,harmful & invisible
+qscale:0.1,30,-0.8807591562440406,0.06862745098039215,0.1568627450980392,-0.1,0.6,pooled,harmful & invisible
+qscale:0.1,30,-0.8807591562440406,0.06862745098039215,0.1568627450980392,-0.1,0.6,donor,harmful & invisible
+qscale:0.1,30,-0.8807591562440406,0.06862745098039215,0.1568627450980392,-0.15,0.2,pooled,harmful & invisible
+qscale:0.1,30,-0.8807591562440406,0.06862745098039215,0.1568627450980392,-0.15,0.2,donor,harmful & invisible
+qscale:0.1,30,-0.8807591562440406,0.06862745098039215,0.1568627450980392,-0.15,0.4,pooled,harmful & invisible
+qscale:0.1,30,-0.8807591562440406,0.06862745098039215,0.1568627450980392,-0.15,0.4,donor,harmful & invisible
+qscale:0.1,30,-0.8807591562440406,0.06862745098039215,0.1568627450980392,-0.15,0.6,pooled,harmful & invisible
+qscale:0.1,30,-0.8807591562440406,0.06862745098039215,0.1568627450980392,-0.15,0.6,donor,harmful & invisible
+qscale:0.3,10,-0.5174606005112744,0.0,0.00980392156862745,-0.05,0.2,pooled,harmful & invisible
+qscale:0.3,10,-0.5174606005112744,0.0,0.00980392156862745,-0.05,0.2,donor,harmful & invisible
+qscale:0.3,10,-0.5174606005112744,0.0,0.00980392156862745,-0.05,0.4,pooled,harmful & invisible
+qscale:0.3,10,-0.5174606005112744,0.0,0.00980392156862745,-0.05,0.4,donor,harmful & invisible
+qscale:0.3,10,-0.5174606005112744,0.0,0.00980392156862745,-0.05,0.6,pooled,harmful & invisible
+qscale:0.3,10,-0.5174606005112744,0.0,0.00980392156862745,-0.05,0.6,donor,harmful & invisible
+qscale:0.3,10,-0.5174606005112744,0.0,0.00980392156862745,-0.1,0.2,pooled,harmful & invisible
+qscale:0.3,10,-0.5174606005112744,0.0,0.00980392156862745,-0.1,0.2,donor,harmful & invisible
+qscale:0.3,10,-0.5174606005112744,0.0,0.00980392156862745,-0.1,0.4,pooled,harmful & invisible
+qscale:0.3,10,-0.5174606005112744,0.0,0.00980392156862745,-0.1,0.4,donor,harmful & invisible
+qscale:0.3,10,-0.5174606005112744,0.0,0.00980392156862745,-0.1,0.6,pooled,harmful & invisible
+qscale:0.3,10,-0.5174606005112744,0.0,0.00980392156862745,-0.1,0.6,donor,harmful & invisible
+qscale:0.3,10,-0.5174606005112744,0.0,0.00980392156862745,-0.15,0.2,pooled,harmful & invisible
+qscale:0.3,10,-0.5174606005112744,0.0,0.00980392156862745,-0.15,0.2,donor,harmful & invisible
+qscale:0.3,10,-0.5174606005112744,0.0,0.00980392156862745,-0.15,0.4,pooled,harmful & invisible
+qscale:0.3,10,-0.5174606005112744,0.0,0.00980392156862745,-0.15,0.4,donor,harmful & invisible
+qscale:0.3,10,-0.5174606005112744,0.0,0.00980392156862745,-0.15,0.6,pooled,harmful & invisible
+qscale:0.3,10,-0.5174606005112744,0.0,0.00980392156862745,-0.15,0.6,donor,harmful & invisible
+qscale:0.3,30,-0.6572680800906534,0.0,0.00980392156862745,-0.05,0.2,pooled,harmful & invisible
+qscale:0.3,30,-0.6572680800906534,0.0,0.00980392156862745,-0.05,0.2,donor,harmful & invisible
+qscale:0.3,30,-0.6572680800906534,0.0,0.00980392156862745,-0.05,0.4,pooled,harmful & invisible
+qscale:0.3,30,-0.6572680800906534,0.0,0.00980392156862745,-0.05,0.4,donor,harmful & invisible
+qscale:0.3,30,-0.6572680800906534,0.0,0.00980392156862745,-0.05,0.6,pooled,harmful & invisible
+qscale:0.3,30,-0.6572680800906534,0.0,0.00980392156862745,-0.05,0.6,donor,harmful & invisible
+qscale:0.3,30,-0.6572680800906534,0.0,0.00980392156862745,-0.1,0.2,pooled,harmful & invisible
+qscale:0.3,30,-0.6572680800906534,0.0,0.00980392156862745,-0.1,0.2,donor,harmful & invisible
+qscale:0.3,30,-0.6572680800906534,0.0,0.00980392156862745,-0.1,0.4,pooled,harmful & invisible
+qscale:0.3,30,-0.6572680800906534,0.0,0.00980392156862745,-0.1,0.4,donor,harmful & invisible
+qscale:0.3,30,-0.6572680800906534,0.0,0.00980392156862745,-0.1,0.6,pooled,harmful & invisible
+qscale:0.3,30,-0.6572680800906534,0.0,0.00980392156862745,-0.1,0.6,donor,harmful & invisible
+qscale:0.3,30,-0.6572680800906534,0.0,0.00980392156862745,-0.15,0.2,pooled,harmful & invisible
+qscale:0.3,30,-0.6572680800906534,0.0,0.00980392156862745,-0.15,0.2,donor,harmful & invisible
+qscale:0.3,30,-0.6572680800906534,0.0,0.00980392156862745,-0.15,0.4,pooled,harmful & invisible
+qscale:0.3,30,-0.6572680800906534,0.0,0.00980392156862745,-0.15,0.4,donor,harmful & invisible
+qscale:0.3,30,-0.6572680800906534,0.0,0.00980392156862745,-0.15,0.6,pooled,harmful & invisible
+qscale:0.3,30,-0.6572680800906534,0.0,0.00980392156862745,-0.15,0.6,donor,harmful & invisible
+qscale:3,10,0.09565449768736967,0.0,0.0,-0.05,0.2,pooled,not harmful & invisible
+qscale:3,10,0.09565449768736967,0.0,0.0,-0.05,0.2,donor,not harmful & invisible
+qscale:3,10,0.09565449768736967,0.0,0.0,-0.05,0.4,pooled,not harmful & invisible
+qscale:3,10,0.09565449768736967,0.0,0.0,-0.05,0.4,donor,not harmful & invisible
+qscale:3,10,0.09565449768736967,0.0,0.0,-0.05,0.6,pooled,not harmful & invisible
+qscale:3,10,0.09565449768736967,0.0,0.0,-0.05,0.6,donor,not harmful & invisible
+qscale:3,10,0.09565449768736967,0.0,0.0,-0.1,0.2,pooled,not harmful & invisible
+qscale:3,10,0.09565449768736967,0.0,0.0,-0.1,0.2,donor,not harmful & invisible
+qscale:3,10,0.09565449768736967,0.0,0.0,-0.1,0.4,pooled,not harmful & invisible
+qscale:3,10,0.09565449768736967,0.0,0.0,-0.1,0.4,donor,not harmful & invisible
+qscale:3,10,0.09565449768736967,0.0,0.0,-0.1,0.6,pooled,not harmful & invisible
+qscale:3,10,0.09565449768736967,0.0,0.0,-0.1,0.6,donor,not harmful & invisible
+qscale:3,10,0.09565449768736967,0.0,0.0,-0.15,0.2,pooled,not harmful & invisible
+qscale:3,10,0.09565449768736967,0.0,0.0,-0.15,0.2,donor,not harmful & invisible
+qscale:3,10,0.09565449768736967,0.0,0.0,-0.15,0.4,pooled,not harmful & invisible
+qscale:3,10,0.09565449768736967,0.0,0.0,-0.15,0.4,donor,not harmful & invisible
+qscale:3,10,0.09565449768736967,0.0,0.0,-0.15,0.6,pooled,not harmful & invisible
+qscale:3,10,0.09565449768736967,0.0,0.0,-0.15,0.6,donor,not harmful & invisible
+qscale:3,30,0.0680693177449233,0.0,0.0,-0.05,0.2,pooled,not harmful & invisible
+qscale:3,30,0.0680693177449233,0.0,0.0,-0.05,0.2,donor,not harmful & invisible
+qscale:3,30,0.0680693177449233,0.0,0.0,-0.05,0.4,pooled,not harmful & invisible
+qscale:3,30,0.0680693177449233,0.0,0.0,-0.05,0.4,donor,not harmful & invisible
+qscale:3,30,0.0680693177449233,0.0,0.0,-0.05,0.6,pooled,not harmful & invisible
+qscale:3,30,0.0680693177449233,0.0,0.0,-0.05,0.6,donor,not harmful & invisible
+qscale:3,30,0.0680693177449233,0.0,0.0,-0.1,0.2,pooled,not harmful & invisible
+qscale:3,30,0.0680693177449233,0.0,0.0,-0.1,0.2,donor,not harmful & invisible
+qscale:3,30,0.0680693177449233,0.0,0.0,-0.1,0.4,pooled,not harmful & invisible
+qscale:3,30,0.0680693177449233,0.0,0.0,-0.1,0.4,donor,not harmful & invisible
+qscale:3,30,0.0680693177449233,0.0,0.0,-0.1,0.6,pooled,not harmful & invisible
+qscale:3,30,0.0680693177449233,0.0,0.0,-0.1,0.6,donor,not harmful & invisible
+qscale:3,30,0.0680693177449233,0.0,0.0,-0.15,0.2,pooled,not harmful & invisible
+qscale:3,30,0.0680693177449233,0.0,0.0,-0.15,0.2,donor,not harmful & invisible
+qscale:3,30,0.0680693177449233,0.0,0.0,-0.15,0.4,pooled,not harmful & invisible
+qscale:3,30,0.0680693177449233,0.0,0.0,-0.15,0.4,donor,not harmful & invisible
+qscale:3,30,0.0680693177449233,0.0,0.0,-0.15,0.6,pooled,not harmful & invisible
+qscale:3,30,0.0680693177449233,0.0,0.0,-0.15,0.6,donor,not harmful & invisible
+qscale:10,10,0.10967273046129357,0.0,0.0,-0.05,0.2,pooled,not harmful & invisible
+qscale:10,10,0.10967273046129357,0.0,0.0,-0.05,0.2,donor,not harmful & invisible
+qscale:10,10,0.10967273046129357,0.0,0.0,-0.05,0.4,pooled,not harmful & invisible
+qscale:10,10,0.10967273046129357,0.0,0.0,-0.05,0.4,donor,not harmful & invisible
+qscale:10,10,0.10967273046129357,0.0,0.0,-0.05,0.6,pooled,not harmful & invisible
+qscale:10,10,0.10967273046129357,0.0,0.0,-0.05,0.6,donor,not harmful & invisible
+qscale:10,10,0.10967273046129357,0.0,0.0,-0.1,0.2,pooled,not harmful & invisible
+qscale:10,10,0.10967273046129357,0.0,0.0,-0.1,0.2,donor,not harmful & invisible
+qscale:10,10,0.10967273046129357,0.0,0.0,-0.1,0.4,pooled,not harmful & invisible
+qscale:10,10,0.10967273046129357,0.0,0.0,-0.1,0.4,donor,not harmful & invisible
+qscale:10,10,0.10967273046129357,0.0,0.0,-0.1,0.6,pooled,not harmful & invisible
+qscale:10,10,0.10967273046129357,0.0,0.0,-0.1,0.6,donor,not harmful & invisible
+qscale:10,10,0.10967273046129357,0.0,0.0,-0.15,0.2,pooled,not harmful & invisible
+qscale:10,10,0.10967273046129357,0.0,0.0,-0.15,0.2,donor,not harmful & invisible
+qscale:10,10,0.10967273046129357,0.0,0.0,-0.15,0.4,pooled,not harmful & invisible
+qscale:10,10,0.10967273046129357,0.0,0.0,-0.15,0.4,donor,not harmful & invisible
+qscale:10,10,0.10967273046129357,0.0,0.0,-0.15,0.6,pooled,not harmful & invisible
+qscale:10,10,0.10967273046129357,0.0,0.0,-0.15,0.6,donor,not harmful & invisible
+qscale:10,30,0.07628876714084327,0.0,0.0,-0.05,0.2,pooled,not harmful & invisible
+qscale:10,30,0.07628876714084327,0.0,0.0,-0.05,0.2,donor,not harmful & invisible
+qscale:10,30,0.07628876714084327,0.0,0.0,-0.05,0.4,pooled,not harmful & invisible
+qscale:10,30,0.07628876714084327,0.0,0.0,-0.05,0.4,donor,not harmful & invisible
+qscale:10,30,0.07628876714084327,0.0,0.0,-0.05,0.6,pooled,not harmful & invisible
+qscale:10,30,0.07628876714084327,0.0,0.0,-0.05,0.6,donor,not harmful & invisible
+qscale:10,30,0.07628876714084327,0.0,0.0,-0.1,0.2,pooled,not harmful & invisible
+qscale:10,30,0.07628876714084327,0.0,0.0,-0.1,0.2,donor,not harmful & invisible
+qscale:10,30,0.07628876714084327,0.0,0.0,-0.1,0.4,pooled,not harmful & invisible
+qscale:10,30,0.07628876714084327,0.0,0.0,-0.1,0.4,donor,not harmful & invisible
+qscale:10,30,0.07628876714084327,0.0,0.0,-0.1,0.6,pooled,not harmful & invisible
+qscale:10,30,0.07628876714084327,0.0,0.0,-0.1,0.6,donor,not harmful & invisible
+qscale:10,30,0.07628876714084327,0.0,0.0,-0.15,0.2,pooled,not harmful & invisible
+qscale:10,30,0.07628876714084327,0.0,0.0,-0.15,0.2,donor,not harmful & invisible
+qscale:10,30,0.07628876714084327,0.0,0.0,-0.15,0.4,pooled,not harmful & invisible
+qscale:10,30,0.07628876714084327,0.0,0.0,-0.15,0.4,donor,not harmful & invisible
+qscale:10,30,0.07628876714084327,0.0,0.0,-0.15,0.6,pooled,not harmful & invisible
+qscale:10,30,0.07628876714084327,0.0,0.0,-0.15,0.6,donor,not harmful & invisible
+rscale:0.5,10,0.07175230343255294,0.4411764705882352,0.9901960784313727,-0.05,0.2,pooled,not harmful & visible
+rscale:0.5,10,0.07175230343255294,0.4411764705882352,0.9901960784313727,-0.05,0.2,donor,not harmful & visible
+rscale:0.5,10,0.07175230343255294,0.4411764705882352,0.9901960784313727,-0.05,0.4,pooled,not harmful & visible
+rscale:0.5,10,0.07175230343255294,0.4411764705882352,0.9901960784313727,-0.05,0.4,donor,not harmful & visible
+rscale:0.5,10,0.07175230343255294,0.4411764705882352,0.9901960784313727,-0.05,0.6,pooled,not harmful & invisible
+rscale:0.5,10,0.07175230343255294,0.4411764705882352,0.9901960784313727,-0.05,0.6,donor,not harmful & visible
+rscale:0.5,10,0.07175230343255294,0.4411764705882352,0.9901960784313727,-0.1,0.2,pooled,not harmful & visible
+rscale:0.5,10,0.07175230343255294,0.4411764705882352,0.9901960784313727,-0.1,0.2,donor,not harmful & visible
+rscale:0.5,10,0.07175230343255294,0.4411764705882352,0.9901960784313727,-0.1,0.4,pooled,not harmful & visible
+rscale:0.5,10,0.07175230343255294,0.4411764705882352,0.9901960784313727,-0.1,0.4,donor,not harmful & visible
+rscale:0.5,10,0.07175230343255294,0.4411764705882352,0.9901960784313727,-0.1,0.6,pooled,not harmful & invisible
+rscale:0.5,10,0.07175230343255294,0.4411764705882352,0.9901960784313727,-0.1,0.6,donor,not harmful & visible
+rscale:0.5,10,0.07175230343255294,0.4411764705882352,0.9901960784313727,-0.15,0.2,pooled,not harmful & visible
+rscale:0.5,10,0.07175230343255294,0.4411764705882352,0.9901960784313727,-0.15,0.2,donor,not harmful & visible
+rscale:0.5,10,0.07175230343255294,0.4411764705882352,0.9901960784313727,-0.15,0.4,pooled,not harmful & visible
+rscale:0.5,10,0.07175230343255294,0.4411764705882352,0.9901960784313727,-0.15,0.4,donor,not harmful & visible
+rscale:0.5,10,0.07175230343255294,0.4411764705882352,0.9901960784313727,-0.15,0.6,pooled,not harmful & invisible
+rscale:0.5,10,0.07175230343255294,0.4411764705882352,0.9901960784313727,-0.15,0.6,donor,not harmful & visible
+rscale:0.5,30,0.0317905807912182,0.4411764705882352,0.9901960784313727,-0.05,0.2,pooled,not harmful & visible
+rscale:0.5,30,0.0317905807912182,0.4411764705882352,0.9901960784313727,-0.05,0.2,donor,not harmful & visible
+rscale:0.5,30,0.0317905807912182,0.4411764705882352,0.9901960784313727,-0.05,0.4,pooled,not harmful & visible
+rscale:0.5,30,0.0317905807912182,0.4411764705882352,0.9901960784313727,-0.05,0.4,donor,not harmful & visible
+rscale:0.5,30,0.0317905807912182,0.4411764705882352,0.9901960784313727,-0.05,0.6,pooled,not harmful & invisible
+rscale:0.5,30,0.0317905807912182,0.4411764705882352,0.9901960784313727,-0.05,0.6,donor,not harmful & visible
+rscale:0.5,30,0.0317905807912182,0.4411764705882352,0.9901960784313727,-0.1,0.2,pooled,not harmful & visible
+rscale:0.5,30,0.0317905807912182,0.4411764705882352,0.9901960784313727,-0.1,0.2,donor,not harmful & visible
+rscale:0.5,30,0.0317905807912182,0.4411764705882352,0.9901960784313727,-0.1,0.4,pooled,not harmful & visible
+rscale:0.5,30,0.0317905807912182,0.4411764705882352,0.9901960784313727,-0.1,0.4,donor,not harmful & visible
+rscale:0.5,30,0.0317905807912182,0.4411764705882352,0.9901960784313727,-0.1,0.6,pooled,not harmful & invisible
+rscale:0.5,30,0.0317905807912182,0.4411764705882352,0.9901960784313727,-0.1,0.6,donor,not harmful & visible
+rscale:0.5,30,0.0317905807912182,0.4411764705882352,0.9901960784313727,-0.15,0.2,pooled,not harmful & visible
+rscale:0.5,30,0.0317905807912182,0.4411764705882352,0.9901960784313727,-0.15,0.2,donor,not harmful & visible
+rscale:0.5,30,0.0317905807912182,0.4411764705882352,0.9901960784313727,-0.15,0.4,pooled,not harmful & visible
+rscale:0.5,30,0.0317905807912182,0.4411764705882352,0.9901960784313727,-0.15,0.4,donor,not harmful & visible
+rscale:0.5,30,0.0317905807912182,0.4411764705882352,0.9901960784313727,-0.15,0.6,pooled,not harmful & invisible
+rscale:0.5,30,0.0317905807912182,0.4411764705882352,0.9901960784313727,-0.15,0.6,donor,not harmful & visible
+rscale:1.5,10,-0.12360707558189803,0.9509803921568628,1.0,-0.05,0.2,pooled,harmful & visible
+rscale:1.5,10,-0.12360707558189803,0.9509803921568628,1.0,-0.05,0.2,donor,harmful & visible
+rscale:1.5,10,-0.12360707558189803,0.9509803921568628,1.0,-0.05,0.4,pooled,harmful & visible
+rscale:1.5,10,-0.12360707558189803,0.9509803921568628,1.0,-0.05,0.4,donor,harmful & visible
+rscale:1.5,10,-0.12360707558189803,0.9509803921568628,1.0,-0.05,0.6,pooled,harmful & visible
+rscale:1.5,10,-0.12360707558189803,0.9509803921568628,1.0,-0.05,0.6,donor,harmful & visible
+rscale:1.5,10,-0.12360707558189803,0.9509803921568628,1.0,-0.1,0.2,pooled,harmful & visible
+rscale:1.5,10,-0.12360707558189803,0.9509803921568628,1.0,-0.1,0.2,donor,harmful & visible
+rscale:1.5,10,-0.12360707558189803,0.9509803921568628,1.0,-0.1,0.4,pooled,harmful & visible
+rscale:1.5,10,-0.12360707558189803,0.9509803921568628,1.0,-0.1,0.4,donor,harmful & visible
+rscale:1.5,10,-0.12360707558189803,0.9509803921568628,1.0,-0.1,0.6,pooled,harmful & visible
+rscale:1.5,10,-0.12360707558189803,0.9509803921568628,1.0,-0.1,0.6,donor,harmful & visible
+rscale:1.5,10,-0.12360707558189803,0.9509803921568628,1.0,-0.15,0.2,pooled,not harmful & visible
+rscale:1.5,10,-0.12360707558189803,0.9509803921568628,1.0,-0.15,0.2,donor,not harmful & visible
+rscale:1.5,10,-0.12360707558189803,0.9509803921568628,1.0,-0.15,0.4,pooled,not harmful & visible
+rscale:1.5,10,-0.12360707558189803,0.9509803921568628,1.0,-0.15,0.4,donor,not harmful & visible
+rscale:1.5,10,-0.12360707558189803,0.9509803921568628,1.0,-0.15,0.6,pooled,not harmful & visible
+rscale:1.5,10,-0.12360707558189803,0.9509803921568628,1.0,-0.15,0.6,donor,not harmful & visible
+rscale:1.5,30,-0.06460349564975316,0.9509803921568628,1.0,-0.05,0.2,pooled,harmful & visible
+rscale:1.5,30,-0.06460349564975316,0.9509803921568628,1.0,-0.05,0.2,donor,harmful & visible
+rscale:1.5,30,-0.06460349564975316,0.9509803921568628,1.0,-0.05,0.4,pooled,harmful & visible
+rscale:1.5,30,-0.06460349564975316,0.9509803921568628,1.0,-0.05,0.4,donor,harmful & visible
+rscale:1.5,30,-0.06460349564975316,0.9509803921568628,1.0,-0.05,0.6,pooled,harmful & visible
+rscale:1.5,30,-0.06460349564975316,0.9509803921568628,1.0,-0.05,0.6,donor,harmful & visible
+rscale:1.5,30,-0.06460349564975316,0.9509803921568628,1.0,-0.1,0.2,pooled,not harmful & visible
+rscale:1.5,30,-0.06460349564975316,0.9509803921568628,1.0,-0.1,0.2,donor,not harmful & visible
+rscale:1.5,30,-0.06460349564975316,0.9509803921568628,1.0,-0.1,0.4,pooled,not harmful & visible
+rscale:1.5,30,-0.06460349564975316,0.9509803921568628,1.0,-0.1,0.4,donor,not harmful & visible
+rscale:1.5,30,-0.06460349564975316,0.9509803921568628,1.0,-0.1,0.6,pooled,not harmful & visible
+rscale:1.5,30,-0.06460349564975316,0.9509803921568628,1.0,-0.1,0.6,donor,not harmful & visible
+rscale:1.5,30,-0.06460349564975316,0.9509803921568628,1.0,-0.15,0.2,pooled,not harmful & visible
+rscale:1.5,30,-0.06460349564975316,0.9509803921568628,1.0,-0.15,0.2,donor,not harmful & visible
+rscale:1.5,30,-0.06460349564975316,0.9509803921568628,1.0,-0.15,0.4,pooled,not harmful & visible
+rscale:1.5,30,-0.06460349564975316,0.9509803921568628,1.0,-0.15,0.4,donor,not harmful & visible
+rscale:1.5,30,-0.06460349564975316,0.9509803921568628,1.0,-0.15,0.6,pooled,not harmful & visible
+rscale:1.5,30,-0.06460349564975316,0.9509803921568628,1.0,-0.15,0.6,donor,not harmful & visible
+rscale:2.5,10,-0.4229842972307915,1.0,1.0,-0.05,0.2,pooled,harmful & visible
+rscale:2.5,10,-0.4229842972307915,1.0,1.0,-0.05,0.2,donor,harmful & visible
+rscale:2.5,10,-0.4229842972307915,1.0,1.0,-0.05,0.4,pooled,harmful & visible
+rscale:2.5,10,-0.4229842972307915,1.0,1.0,-0.05,0.4,donor,harmful & visible
+rscale:2.5,10,-0.4229842972307915,1.0,1.0,-0.05,0.6,pooled,harmful & visible
+rscale:2.5,10,-0.4229842972307915,1.0,1.0,-0.05,0.6,donor,harmful & visible
+rscale:2.5,10,-0.4229842972307915,1.0,1.0,-0.1,0.2,pooled,harmful & visible
+rscale:2.5,10,-0.4229842972307915,1.0,1.0,-0.1,0.2,donor,harmful & visible
+rscale:2.5,10,-0.4229842972307915,1.0,1.0,-0.1,0.4,pooled,harmful & visible
+rscale:2.5,10,-0.4229842972307915,1.0,1.0,-0.1,0.4,donor,harmful & visible
+rscale:2.5,10,-0.4229842972307915,1.0,1.0,-0.1,0.6,pooled,harmful & visible
+rscale:2.5,10,-0.4229842972307915,1.0,1.0,-0.1,0.6,donor,harmful & visible
+rscale:2.5,10,-0.4229842972307915,1.0,1.0,-0.15,0.2,pooled,harmful & visible
+rscale:2.5,10,-0.4229842972307915,1.0,1.0,-0.15,0.2,donor,harmful & visible
+rscale:2.5,10,-0.4229842972307915,1.0,1.0,-0.15,0.4,pooled,harmful & visible
+rscale:2.5,10,-0.4229842972307915,1.0,1.0,-0.15,0.4,donor,harmful & visible
+rscale:2.5,10,-0.4229842972307915,1.0,1.0,-0.15,0.6,pooled,harmful & visible
+rscale:2.5,10,-0.4229842972307915,1.0,1.0,-0.15,0.6,donor,harmful & visible
+rscale:2.5,30,-0.21614394491261182,1.0,1.0,-0.05,0.2,pooled,harmful & visible
+rscale:2.5,30,-0.21614394491261182,1.0,1.0,-0.05,0.2,donor,harmful & visible
+rscale:2.5,30,-0.21614394491261182,1.0,1.0,-0.05,0.4,pooled,harmful & visible
+rscale:2.5,30,-0.21614394491261182,1.0,1.0,-0.05,0.4,donor,harmful & visible
+rscale:2.5,30,-0.21614394491261182,1.0,1.0,-0.05,0.6,pooled,harmful & visible
+rscale:2.5,30,-0.21614394491261182,1.0,1.0,-0.05,0.6,donor,harmful & visible
+rscale:2.5,30,-0.21614394491261182,1.0,1.0,-0.1,0.2,pooled,harmful & visible
+rscale:2.5,30,-0.21614394491261182,1.0,1.0,-0.1,0.2,donor,harmful & visible
+rscale:2.5,30,-0.21614394491261182,1.0,1.0,-0.1,0.4,pooled,harmful & visible
+rscale:2.5,30,-0.21614394491261182,1.0,1.0,-0.1,0.4,donor,harmful & visible
+rscale:2.5,30,-0.21614394491261182,1.0,1.0,-0.1,0.6,pooled,harmful & visible
+rscale:2.5,30,-0.21614394491261182,1.0,1.0,-0.1,0.6,donor,harmful & visible
+rscale:2.5,30,-0.21614394491261182,1.0,1.0,-0.15,0.2,pooled,harmful & visible
+rscale:2.5,30,-0.21614394491261182,1.0,1.0,-0.15,0.2,donor,harmful & visible
+rscale:2.5,30,-0.21614394491261182,1.0,1.0,-0.15,0.4,pooled,harmful & visible
+rscale:2.5,30,-0.21614394491261182,1.0,1.0,-0.15,0.4,donor,harmful & visible
+rscale:2.5,30,-0.21614394491261182,1.0,1.0,-0.15,0.6,pooled,harmful & visible
+rscale:2.5,30,-0.21614394491261182,1.0,1.0,-0.15,0.6,donor,harmful & visible
+rscale:4,10,-0.6455861948087863,1.0,1.0,-0.05,0.2,pooled,harmful & visible
+rscale:4,10,-0.6455861948087863,1.0,1.0,-0.05,0.2,donor,harmful & visible
+rscale:4,10,-0.6455861948087863,1.0,1.0,-0.05,0.4,pooled,harmful & visible
+rscale:4,10,-0.6455861948087863,1.0,1.0,-0.05,0.4,donor,harmful & visible
+rscale:4,10,-0.6455861948087863,1.0,1.0,-0.05,0.6,pooled,harmful & visible
+rscale:4,10,-0.6455861948087863,1.0,1.0,-0.05,0.6,donor,harmful & visible
+rscale:4,10,-0.6455861948087863,1.0,1.0,-0.1,0.2,pooled,harmful & visible
+rscale:4,10,-0.6455861948087863,1.0,1.0,-0.1,0.2,donor,harmful & visible
+rscale:4,10,-0.6455861948087863,1.0,1.0,-0.1,0.4,pooled,harmful & visible
+rscale:4,10,-0.6455861948087863,1.0,1.0,-0.1,0.4,donor,harmful & visible
+rscale:4,10,-0.6455861948087863,1.0,1.0,-0.1,0.6,pooled,harmful & visible
+rscale:4,10,-0.6455861948087863,1.0,1.0,-0.1,0.6,donor,harmful & visible
+rscale:4,10,-0.6455861948087863,1.0,1.0,-0.15,0.2,pooled,harmful & visible
+rscale:4,10,-0.6455861948087863,1.0,1.0,-0.15,0.2,donor,harmful & visible
+rscale:4,10,-0.6455861948087863,1.0,1.0,-0.15,0.4,pooled,harmful & visible
+rscale:4,10,-0.6455861948087863,1.0,1.0,-0.15,0.4,donor,harmful & visible
+rscale:4,10,-0.6455861948087863,1.0,1.0,-0.15,0.6,pooled,harmful & visible
+rscale:4,10,-0.6455861948087863,1.0,1.0,-0.15,0.6,donor,harmful & visible
+rscale:4,30,-0.44199541420220717,1.0,1.0,-0.05,0.2,pooled,harmful & visible
+rscale:4,30,-0.44199541420220717,1.0,1.0,-0.05,0.2,donor,harmful & visible
+rscale:4,30,-0.44199541420220717,1.0,1.0,-0.05,0.4,pooled,harmful & visible
+rscale:4,30,-0.44199541420220717,1.0,1.0,-0.05,0.4,donor,harmful & visible
+rscale:4,30,-0.44199541420220717,1.0,1.0,-0.05,0.6,pooled,harmful & visible
+rscale:4,30,-0.44199541420220717,1.0,1.0,-0.05,0.6,donor,harmful & visible
+rscale:4,30,-0.44199541420220717,1.0,1.0,-0.1,0.2,pooled,harmful & visible
+rscale:4,30,-0.44199541420220717,1.0,1.0,-0.1,0.2,donor,harmful & visible
+rscale:4,30,-0.44199541420220717,1.0,1.0,-0.1,0.4,pooled,harmful & visible
+rscale:4,30,-0.44199541420220717,1.0,1.0,-0.1,0.4,donor,harmful & visible
+rscale:4,30,-0.44199541420220717,1.0,1.0,-0.1,0.6,pooled,harmful & visible
+rscale:4,30,-0.44199541420220717,1.0,1.0,-0.1,0.6,donor,harmful & visible
+rscale:4,30,-0.44199541420220717,1.0,1.0,-0.15,0.2,pooled,harmful & visible
+rscale:4,30,-0.44199541420220717,1.0,1.0,-0.15,0.2,donor,harmful & visible
+rscale:4,30,-0.44199541420220717,1.0,1.0,-0.15,0.4,pooled,harmful & visible
+rscale:4,30,-0.44199541420220717,1.0,1.0,-0.15,0.4,donor,harmful & visible
+rscale:4,30,-0.44199541420220717,1.0,1.0,-0.15,0.6,pooled,harmful & visible
+rscale:4,30,-0.44199541420220717,1.0,1.0,-0.15,0.6,donor,harmful & visible
+biasdrift:1,10,-0.01376067556521936,0.0,0.0,-0.05,0.2,pooled,not harmful & invisible
+biasdrift:1,10,-0.01376067556521936,0.0,0.0,-0.05,0.2,donor,not harmful & invisible
+biasdrift:1,10,-0.01376067556521936,0.0,0.0,-0.05,0.4,pooled,not harmful & invisible
+biasdrift:1,10,-0.01376067556521936,0.0,0.0,-0.05,0.4,donor,not harmful & invisible
+biasdrift:1,10,-0.01376067556521936,0.0,0.0,-0.05,0.6,pooled,not harmful & invisible
+biasdrift:1,10,-0.01376067556521936,0.0,0.0,-0.05,0.6,donor,not harmful & invisible
+biasdrift:1,10,-0.01376067556521936,0.0,0.0,-0.1,0.2,pooled,not harmful & invisible
+biasdrift:1,10,-0.01376067556521936,0.0,0.0,-0.1,0.2,donor,not harmful & invisible
+biasdrift:1,10,-0.01376067556521936,0.0,0.0,-0.1,0.4,pooled,not harmful & invisible
+biasdrift:1,10,-0.01376067556521936,0.0,0.0,-0.1,0.4,donor,not harmful & invisible
+biasdrift:1,10,-0.01376067556521936,0.0,0.0,-0.1,0.6,pooled,not harmful & invisible
+biasdrift:1,10,-0.01376067556521936,0.0,0.0,-0.1,0.6,donor,not harmful & invisible
+biasdrift:1,10,-0.01376067556521936,0.0,0.0,-0.15,0.2,pooled,not harmful & invisible
+biasdrift:1,10,-0.01376067556521936,0.0,0.0,-0.15,0.2,donor,not harmful & invisible
+biasdrift:1,10,-0.01376067556521936,0.0,0.0,-0.15,0.4,pooled,not harmful & invisible
+biasdrift:1,10,-0.01376067556521936,0.0,0.0,-0.15,0.4,donor,not harmful & invisible
+biasdrift:1,10,-0.01376067556521936,0.0,0.0,-0.15,0.6,pooled,not harmful & invisible
+biasdrift:1,10,-0.01376067556521936,0.0,0.0,-0.15,0.6,donor,not harmful & invisible
+biasdrift:1,30,-0.038459455693338404,0.0,0.0,-0.05,0.2,pooled,not harmful & invisible
+biasdrift:1,30,-0.038459455693338404,0.0,0.0,-0.05,0.2,donor,not harmful & invisible
+biasdrift:1,30,-0.038459455693338404,0.0,0.0,-0.05,0.4,pooled,not harmful & invisible
+biasdrift:1,30,-0.038459455693338404,0.0,0.0,-0.05,0.4,donor,not harmful & invisible
+biasdrift:1,30,-0.038459455693338404,0.0,0.0,-0.05,0.6,pooled,not harmful & invisible
+biasdrift:1,30,-0.038459455693338404,0.0,0.0,-0.05,0.6,donor,not harmful & invisible
+biasdrift:1,30,-0.038459455693338404,0.0,0.0,-0.1,0.2,pooled,not harmful & invisible
+biasdrift:1,30,-0.038459455693338404,0.0,0.0,-0.1,0.2,donor,not harmful & invisible
+biasdrift:1,30,-0.038459455693338404,0.0,0.0,-0.1,0.4,pooled,not harmful & invisible
+biasdrift:1,30,-0.038459455693338404,0.0,0.0,-0.1,0.4,donor,not harmful & invisible
+biasdrift:1,30,-0.038459455693338404,0.0,0.0,-0.1,0.6,pooled,not harmful & invisible
+biasdrift:1,30,-0.038459455693338404,0.0,0.0,-0.1,0.6,donor,not harmful & invisible
+biasdrift:1,30,-0.038459455693338404,0.0,0.0,-0.15,0.2,pooled,not harmful & invisible
+biasdrift:1,30,-0.038459455693338404,0.0,0.0,-0.15,0.2,donor,not harmful & invisible
+biasdrift:1,30,-0.038459455693338404,0.0,0.0,-0.15,0.4,pooled,not harmful & invisible
+biasdrift:1,30,-0.038459455693338404,0.0,0.0,-0.15,0.4,donor,not harmful & invisible
+biasdrift:1,30,-0.038459455693338404,0.0,0.0,-0.15,0.6,pooled,not harmful & invisible
+biasdrift:1,30,-0.038459455693338404,0.0,0.0,-0.15,0.6,donor,not harmful & invisible
+biasdrift:3,10,-0.09992106382222025,0.0,0.0,-0.05,0.2,pooled,harmful & invisible
+biasdrift:3,10,-0.09992106382222025,0.0,0.0,-0.05,0.2,donor,harmful & invisible
+biasdrift:3,10,-0.09992106382222025,0.0,0.0,-0.05,0.4,pooled,harmful & invisible
+biasdrift:3,10,-0.09992106382222025,0.0,0.0,-0.05,0.4,donor,harmful & invisible
+biasdrift:3,10,-0.09992106382222025,0.0,0.0,-0.05,0.6,pooled,harmful & invisible
+biasdrift:3,10,-0.09992106382222025,0.0,0.0,-0.05,0.6,donor,harmful & invisible
+biasdrift:3,10,-0.09992106382222025,0.0,0.0,-0.1,0.2,pooled,not harmful & invisible
+biasdrift:3,10,-0.09992106382222025,0.0,0.0,-0.1,0.2,donor,not harmful & invisible
+biasdrift:3,10,-0.09992106382222025,0.0,0.0,-0.1,0.4,pooled,not harmful & invisible
+biasdrift:3,10,-0.09992106382222025,0.0,0.0,-0.1,0.4,donor,not harmful & invisible
+biasdrift:3,10,-0.09992106382222025,0.0,0.0,-0.1,0.6,pooled,not harmful & invisible
+biasdrift:3,10,-0.09992106382222025,0.0,0.0,-0.1,0.6,donor,not harmful & invisible
+biasdrift:3,10,-0.09992106382222025,0.0,0.0,-0.15,0.2,pooled,not harmful & invisible
+biasdrift:3,10,-0.09992106382222025,0.0,0.0,-0.15,0.2,donor,not harmful & invisible
+biasdrift:3,10,-0.09992106382222025,0.0,0.0,-0.15,0.4,pooled,not harmful & invisible
+biasdrift:3,10,-0.09992106382222025,0.0,0.0,-0.15,0.4,donor,not harmful & invisible
+biasdrift:3,10,-0.09992106382222025,0.0,0.0,-0.15,0.6,pooled,not harmful & invisible
+biasdrift:3,10,-0.09992106382222025,0.0,0.0,-0.15,0.6,donor,not harmful & invisible
+biasdrift:3,30,-0.24480305850957826,0.0,0.0,-0.05,0.2,pooled,harmful & invisible
+biasdrift:3,30,-0.24480305850957826,0.0,0.0,-0.05,0.2,donor,harmful & invisible
+biasdrift:3,30,-0.24480305850957826,0.0,0.0,-0.05,0.4,pooled,harmful & invisible
+biasdrift:3,30,-0.24480305850957826,0.0,0.0,-0.05,0.4,donor,harmful & invisible
+biasdrift:3,30,-0.24480305850957826,0.0,0.0,-0.05,0.6,pooled,harmful & invisible
+biasdrift:3,30,-0.24480305850957826,0.0,0.0,-0.05,0.6,donor,harmful & invisible
+biasdrift:3,30,-0.24480305850957826,0.0,0.0,-0.1,0.2,pooled,harmful & invisible
+biasdrift:3,30,-0.24480305850957826,0.0,0.0,-0.1,0.2,donor,harmful & invisible
+biasdrift:3,30,-0.24480305850957826,0.0,0.0,-0.1,0.4,pooled,harmful & invisible
+biasdrift:3,30,-0.24480305850957826,0.0,0.0,-0.1,0.4,donor,harmful & invisible
+biasdrift:3,30,-0.24480305850957826,0.0,0.0,-0.1,0.6,pooled,harmful & invisible
+biasdrift:3,30,-0.24480305850957826,0.0,0.0,-0.1,0.6,donor,harmful & invisible
+biasdrift:3,30,-0.24480305850957826,0.0,0.0,-0.15,0.2,pooled,harmful & invisible
+biasdrift:3,30,-0.24480305850957826,0.0,0.0,-0.15,0.2,donor,harmful & invisible
+biasdrift:3,30,-0.24480305850957826,0.0,0.0,-0.15,0.4,pooled,harmful & invisible
+biasdrift:3,30,-0.24480305850957826,0.0,0.0,-0.15,0.4,donor,harmful & invisible
+biasdrift:3,30,-0.24480305850957826,0.0,0.0,-0.15,0.6,pooled,harmful & invisible
+biasdrift:3,30,-0.24480305850957826,0.0,0.0,-0.15,0.6,donor,harmful & invisible
+biasdrift:6,10,-0.3392440039624068,0.0,0.0,-0.05,0.2,pooled,harmful & invisible
+biasdrift:6,10,-0.3392440039624068,0.0,0.0,-0.05,0.2,donor,harmful & invisible
+biasdrift:6,10,-0.3392440039624068,0.0,0.0,-0.05,0.4,pooled,harmful & invisible
+biasdrift:6,10,-0.3392440039624068,0.0,0.0,-0.05,0.4,donor,harmful & invisible
+biasdrift:6,10,-0.3392440039624068,0.0,0.0,-0.05,0.6,pooled,harmful & invisible
+biasdrift:6,10,-0.3392440039624068,0.0,0.0,-0.05,0.6,donor,harmful & invisible
+biasdrift:6,10,-0.3392440039624068,0.0,0.0,-0.1,0.2,pooled,harmful & invisible
+biasdrift:6,10,-0.3392440039624068,0.0,0.0,-0.1,0.2,donor,harmful & invisible
+biasdrift:6,10,-0.3392440039624068,0.0,0.0,-0.1,0.4,pooled,harmful & invisible
+biasdrift:6,10,-0.3392440039624068,0.0,0.0,-0.1,0.4,donor,harmful & invisible
+biasdrift:6,10,-0.3392440039624068,0.0,0.0,-0.1,0.6,pooled,harmful & invisible
+biasdrift:6,10,-0.3392440039624068,0.0,0.0,-0.1,0.6,donor,harmful & invisible
+biasdrift:6,10,-0.3392440039624068,0.0,0.0,-0.15,0.2,pooled,harmful & invisible
+biasdrift:6,10,-0.3392440039624068,0.0,0.0,-0.15,0.2,donor,harmful & invisible
+biasdrift:6,10,-0.3392440039624068,0.0,0.0,-0.15,0.4,pooled,harmful & invisible
+biasdrift:6,10,-0.3392440039624068,0.0,0.0,-0.15,0.4,donor,harmful & invisible
+biasdrift:6,10,-0.3392440039624068,0.0,0.0,-0.15,0.6,pooled,harmful & invisible
+biasdrift:6,10,-0.3392440039624068,0.0,0.0,-0.15,0.6,donor,harmful & invisible
+biasdrift:6,30,-0.6184226047581994,0.0,0.0,-0.05,0.2,pooled,harmful & invisible
+biasdrift:6,30,-0.6184226047581994,0.0,0.0,-0.05,0.2,donor,harmful & invisible
+biasdrift:6,30,-0.6184226047581994,0.0,0.0,-0.05,0.4,pooled,harmful & invisible
+biasdrift:6,30,-0.6184226047581994,0.0,0.0,-0.05,0.4,donor,harmful & invisible
+biasdrift:6,30,-0.6184226047581994,0.0,0.0,-0.05,0.6,pooled,harmful & invisible
+biasdrift:6,30,-0.6184226047581994,0.0,0.0,-0.05,0.6,donor,harmful & invisible
+biasdrift:6,30,-0.6184226047581994,0.0,0.0,-0.1,0.2,pooled,harmful & invisible
+biasdrift:6,30,-0.6184226047581994,0.0,0.0,-0.1,0.2,donor,harmful & invisible
+biasdrift:6,30,-0.6184226047581994,0.0,0.0,-0.1,0.4,pooled,harmful & invisible
+biasdrift:6,30,-0.6184226047581994,0.0,0.0,-0.1,0.4,donor,harmful & invisible
+biasdrift:6,30,-0.6184226047581994,0.0,0.0,-0.1,0.6,pooled,harmful & invisible
+biasdrift:6,30,-0.6184226047581994,0.0,0.0,-0.1,0.6,donor,harmful & invisible
+biasdrift:6,30,-0.6184226047581994,0.0,0.0,-0.15,0.2,pooled,harmful & invisible
+biasdrift:6,30,-0.6184226047581994,0.0,0.0,-0.15,0.2,donor,harmful & invisible
+biasdrift:6,30,-0.6184226047581994,0.0,0.0,-0.15,0.4,pooled,harmful & invisible
+biasdrift:6,30,-0.6184226047581994,0.0,0.0,-0.15,0.4,donor,harmful & invisible
+biasdrift:6,30,-0.6184226047581994,0.0,0.0,-0.15,0.6,pooled,harmful & invisible
+biasdrift:6,30,-0.6184226047581994,0.0,0.0,-0.15,0.6,donor,harmful & invisible
+biasdrift:16,10,-0.7666581893726312,0.0,0.0,-0.05,0.2,pooled,harmful & invisible
+biasdrift:16,10,-0.7666581893726312,0.0,0.0,-0.05,0.2,donor,harmful & invisible
+biasdrift:16,10,-0.7666581893726312,0.0,0.0,-0.05,0.4,pooled,harmful & invisible
+biasdrift:16,10,-0.7666581893726312,0.0,0.0,-0.05,0.4,donor,harmful & invisible
+biasdrift:16,10,-0.7666581893726312,0.0,0.0,-0.05,0.6,pooled,harmful & invisible
+biasdrift:16,10,-0.7666581893726312,0.0,0.0,-0.05,0.6,donor,harmful & invisible
+biasdrift:16,10,-0.7666581893726312,0.0,0.0,-0.1,0.2,pooled,harmful & invisible
+biasdrift:16,10,-0.7666581893726312,0.0,0.0,-0.1,0.2,donor,harmful & invisible
+biasdrift:16,10,-0.7666581893726312,0.0,0.0,-0.1,0.4,pooled,harmful & invisible
+biasdrift:16,10,-0.7666581893726312,0.0,0.0,-0.1,0.4,donor,harmful & invisible
+biasdrift:16,10,-0.7666581893726312,0.0,0.0,-0.1,0.6,pooled,harmful & invisible
+biasdrift:16,10,-0.7666581893726312,0.0,0.0,-0.1,0.6,donor,harmful & invisible
+biasdrift:16,10,-0.7666581893726312,0.0,0.0,-0.15,0.2,pooled,harmful & invisible
+biasdrift:16,10,-0.7666581893726312,0.0,0.0,-0.15,0.2,donor,harmful & invisible
+biasdrift:16,10,-0.7666581893726312,0.0,0.0,-0.15,0.4,pooled,harmful & invisible
+biasdrift:16,10,-0.7666581893726312,0.0,0.0,-0.15,0.4,donor,harmful & invisible
+biasdrift:16,10,-0.7666581893726312,0.0,0.0,-0.15,0.6,pooled,harmful & invisible
+biasdrift:16,10,-0.7666581893726312,0.0,0.0,-0.15,0.6,donor,harmful & invisible
+biasdrift:16,30,-0.8747126074684806,0.0,0.0,-0.05,0.2,pooled,harmful & invisible
+biasdrift:16,30,-0.8747126074684806,0.0,0.0,-0.05,0.2,donor,harmful & invisible
+biasdrift:16,30,-0.8747126074684806,0.0,0.0,-0.05,0.4,pooled,harmful & invisible
+biasdrift:16,30,-0.8747126074684806,0.0,0.0,-0.05,0.4,donor,harmful & invisible
+biasdrift:16,30,-0.8747126074684806,0.0,0.0,-0.05,0.6,pooled,harmful & invisible
+biasdrift:16,30,-0.8747126074684806,0.0,0.0,-0.05,0.6,donor,harmful & invisible
+biasdrift:16,30,-0.8747126074684806,0.0,0.0,-0.1,0.2,pooled,harmful & invisible
+biasdrift:16,30,-0.8747126074684806,0.0,0.0,-0.1,0.2,donor,harmful & invisible
+biasdrift:16,30,-0.8747126074684806,0.0,0.0,-0.1,0.4,pooled,harmful & invisible
+biasdrift:16,30,-0.8747126074684806,0.0,0.0,-0.1,0.4,donor,harmful & invisible
+biasdrift:16,30,-0.8747126074684806,0.0,0.0,-0.1,0.6,pooled,harmful & invisible
+biasdrift:16,30,-0.8747126074684806,0.0,0.0,-0.1,0.6,donor,harmful & invisible
+biasdrift:16,30,-0.8747126074684806,0.0,0.0,-0.15,0.2,pooled,harmful & invisible
+biasdrift:16,30,-0.8747126074684806,0.0,0.0,-0.15,0.2,donor,harmful & invisible
+biasdrift:16,30,-0.8747126074684806,0.0,0.0,-0.15,0.4,pooled,harmful & invisible
+biasdrift:16,30,-0.8747126074684806,0.0,0.0,-0.15,0.4,donor,harmful & invisible
+biasdrift:16,30,-0.8747126074684806,0.0,0.0,-0.15,0.6,pooled,harmful & invisible
+biasdrift:16,30,-0.8747126074684806,0.0,0.0,-0.15,0.6,donor,harmful & invisible
+gap:0.5,10,-0.03137777259635756,0.0,0.0,-0.05,0.2,pooled,not harmful & invisible
+gap:0.5,10,-0.03137777259635756,0.0,0.0,-0.05,0.2,donor,not harmful & invisible
+gap:0.5,10,-0.03137777259635756,0.0,0.0,-0.05,0.4,pooled,not harmful & invisible
+gap:0.5,10,-0.03137777259635756,0.0,0.0,-0.05,0.4,donor,not harmful & invisible
+gap:0.5,10,-0.03137777259635756,0.0,0.0,-0.05,0.6,pooled,not harmful & invisible
+gap:0.5,10,-0.03137777259635756,0.0,0.0,-0.05,0.6,donor,not harmful & invisible
+gap:0.5,10,-0.03137777259635756,0.0,0.0,-0.1,0.2,pooled,not harmful & invisible
+gap:0.5,10,-0.03137777259635756,0.0,0.0,-0.1,0.2,donor,not harmful & invisible
+gap:0.5,10,-0.03137777259635756,0.0,0.0,-0.1,0.4,pooled,not harmful & invisible
+gap:0.5,10,-0.03137777259635756,0.0,0.0,-0.1,0.4,donor,not harmful & invisible
+gap:0.5,10,-0.03137777259635756,0.0,0.0,-0.1,0.6,pooled,not harmful & invisible
+gap:0.5,10,-0.03137777259635756,0.0,0.0,-0.1,0.6,donor,not harmful & invisible
+gap:0.5,10,-0.03137777259635756,0.0,0.0,-0.15,0.2,pooled,not harmful & invisible
+gap:0.5,10,-0.03137777259635756,0.0,0.0,-0.15,0.2,donor,not harmful & invisible
+gap:0.5,10,-0.03137777259635756,0.0,0.0,-0.15,0.4,pooled,not harmful & invisible
+gap:0.5,10,-0.03137777259635756,0.0,0.0,-0.15,0.4,donor,not harmful & invisible
+gap:0.5,10,-0.03137777259635756,0.0,0.0,-0.15,0.6,pooled,not harmful & invisible
+gap:0.5,10,-0.03137777259635756,0.0,0.0,-0.15,0.6,donor,not harmful & invisible
+gap:0.5,30,-0.019867546496348178,0.0,0.0,-0.05,0.2,pooled,not harmful & invisible
+gap:0.5,30,-0.019867546496348178,0.0,0.0,-0.05,0.2,donor,not harmful & invisible
+gap:0.5,30,-0.019867546496348178,0.0,0.0,-0.05,0.4,pooled,not harmful & invisible
+gap:0.5,30,-0.019867546496348178,0.0,0.0,-0.05,0.4,donor,not harmful & invisible
+gap:0.5,30,-0.019867546496348178,0.0,0.0,-0.05,0.6,pooled,not harmful & invisible
+gap:0.5,30,-0.019867546496348178,0.0,0.0,-0.05,0.6,donor,not harmful & invisible
+gap:0.5,30,-0.019867546496348178,0.0,0.0,-0.1,0.2,pooled,not harmful & invisible
+gap:0.5,30,-0.019867546496348178,0.0,0.0,-0.1,0.2,donor,not harmful & invisible
+gap:0.5,30,-0.019867546496348178,0.0,0.0,-0.1,0.4,pooled,not harmful & invisible
+gap:0.5,30,-0.019867546496348178,0.0,0.0,-0.1,0.4,donor,not harmful & invisible
+gap:0.5,30,-0.019867546496348178,0.0,0.0,-0.1,0.6,pooled,not harmful & invisible
+gap:0.5,30,-0.019867546496348178,0.0,0.0,-0.1,0.6,donor,not harmful & invisible
+gap:0.5,30,-0.019867546496348178,0.0,0.0,-0.15,0.2,pooled,not harmful & invisible
+gap:0.5,30,-0.019867546496348178,0.0,0.0,-0.15,0.2,donor,not harmful & invisible
+gap:0.5,30,-0.019867546496348178,0.0,0.0,-0.15,0.4,pooled,not harmful & invisible
+gap:0.5,30,-0.019867546496348178,0.0,0.0,-0.15,0.4,donor,not harmful & invisible
+gap:0.5,30,-0.019867546496348178,0.0,0.0,-0.15,0.6,pooled,not harmful & invisible
+gap:0.5,30,-0.019867546496348178,0.0,0.0,-0.15,0.6,donor,not harmful & invisible
+gap:1,10,-0.057160454481070044,0.0,0.0,-0.05,0.2,pooled,harmful & invisible
+gap:1,10,-0.057160454481070044,0.0,0.0,-0.05,0.2,donor,harmful & invisible
+gap:1,10,-0.057160454481070044,0.0,0.0,-0.05,0.4,pooled,harmful & invisible
+gap:1,10,-0.057160454481070044,0.0,0.0,-0.05,0.4,donor,harmful & invisible
+gap:1,10,-0.057160454481070044,0.0,0.0,-0.05,0.6,pooled,harmful & invisible
+gap:1,10,-0.057160454481070044,0.0,0.0,-0.05,0.6,donor,harmful & invisible
+gap:1,10,-0.057160454481070044,0.0,0.0,-0.1,0.2,pooled,not harmful & invisible
+gap:1,10,-0.057160454481070044,0.0,0.0,-0.1,0.2,donor,not harmful & invisible
+gap:1,10,-0.057160454481070044,0.0,0.0,-0.1,0.4,pooled,not harmful & invisible
+gap:1,10,-0.057160454481070044,0.0,0.0,-0.1,0.4,donor,not harmful & invisible
+gap:1,10,-0.057160454481070044,0.0,0.0,-0.1,0.6,pooled,not harmful & invisible
+gap:1,10,-0.057160454481070044,0.0,0.0,-0.1,0.6,donor,not harmful & invisible
+gap:1,10,-0.057160454481070044,0.0,0.0,-0.15,0.2,pooled,not harmful & invisible
+gap:1,10,-0.057160454481070044,0.0,0.0,-0.15,0.2,donor,not harmful & invisible
+gap:1,10,-0.057160454481070044,0.0,0.0,-0.15,0.4,pooled,not harmful & invisible
+gap:1,10,-0.057160454481070044,0.0,0.0,-0.15,0.4,donor,not harmful & invisible
+gap:1,10,-0.057160454481070044,0.0,0.0,-0.15,0.6,pooled,not harmful & invisible
+gap:1,10,-0.057160454481070044,0.0,0.0,-0.15,0.6,donor,not harmful & invisible
+gap:1,30,-0.07931119839811335,0.0,0.0,-0.05,0.2,pooled,harmful & invisible
+gap:1,30,-0.07931119839811335,0.0,0.0,-0.05,0.2,donor,harmful & invisible
+gap:1,30,-0.07931119839811335,0.0,0.0,-0.05,0.4,pooled,harmful & invisible
+gap:1,30,-0.07931119839811335,0.0,0.0,-0.05,0.4,donor,harmful & invisible
+gap:1,30,-0.07931119839811335,0.0,0.0,-0.05,0.6,pooled,harmful & invisible
+gap:1,30,-0.07931119839811335,0.0,0.0,-0.05,0.6,donor,harmful & invisible
+gap:1,30,-0.07931119839811335,0.0,0.0,-0.1,0.2,pooled,not harmful & invisible
+gap:1,30,-0.07931119839811335,0.0,0.0,-0.1,0.2,donor,not harmful & invisible
+gap:1,30,-0.07931119839811335,0.0,0.0,-0.1,0.4,pooled,not harmful & invisible
+gap:1,30,-0.07931119839811335,0.0,0.0,-0.1,0.4,donor,not harmful & invisible
+gap:1,30,-0.07931119839811335,0.0,0.0,-0.1,0.6,pooled,not harmful & invisible
+gap:1,30,-0.07931119839811335,0.0,0.0,-0.1,0.6,donor,not harmful & invisible
+gap:1,30,-0.07931119839811335,0.0,0.0,-0.15,0.2,pooled,not harmful & invisible
+gap:1,30,-0.07931119839811335,0.0,0.0,-0.15,0.2,donor,not harmful & invisible
+gap:1,30,-0.07931119839811335,0.0,0.0,-0.15,0.4,pooled,not harmful & invisible
+gap:1,30,-0.07931119839811335,0.0,0.0,-0.15,0.4,donor,not harmful & invisible
+gap:1,30,-0.07931119839811335,0.0,0.0,-0.15,0.6,pooled,not harmful & invisible
+gap:1,30,-0.07931119839811335,0.0,0.0,-0.15,0.6,donor,not harmful & invisible
+gap:2,10,-0.15543338977708854,0.0,0.0,-0.05,0.2,pooled,harmful & invisible
+gap:2,10,-0.15543338977708854,0.0,0.0,-0.05,0.2,donor,harmful & invisible
+gap:2,10,-0.15543338977708854,0.0,0.0,-0.05,0.4,pooled,harmful & invisible
+gap:2,10,-0.15543338977708854,0.0,0.0,-0.05,0.4,donor,harmful & invisible
+gap:2,10,-0.15543338977708854,0.0,0.0,-0.05,0.6,pooled,harmful & invisible
+gap:2,10,-0.15543338977708854,0.0,0.0,-0.05,0.6,donor,harmful & invisible
+gap:2,10,-0.15543338977708854,0.0,0.0,-0.1,0.2,pooled,harmful & invisible
+gap:2,10,-0.15543338977708854,0.0,0.0,-0.1,0.2,donor,harmful & invisible
+gap:2,10,-0.15543338977708854,0.0,0.0,-0.1,0.4,pooled,harmful & invisible
+gap:2,10,-0.15543338977708854,0.0,0.0,-0.1,0.4,donor,harmful & invisible
+gap:2,10,-0.15543338977708854,0.0,0.0,-0.1,0.6,pooled,harmful & invisible
+gap:2,10,-0.15543338977708854,0.0,0.0,-0.1,0.6,donor,harmful & invisible
+gap:2,10,-0.15543338977708854,0.0,0.0,-0.15,0.2,pooled,harmful & invisible
+gap:2,10,-0.15543338977708854,0.0,0.0,-0.15,0.2,donor,harmful & invisible
+gap:2,10,-0.15543338977708854,0.0,0.0,-0.15,0.4,pooled,harmful & invisible
+gap:2,10,-0.15543338977708854,0.0,0.0,-0.15,0.4,donor,harmful & invisible
+gap:2,10,-0.15543338977708854,0.0,0.0,-0.15,0.6,pooled,harmful & invisible
+gap:2,10,-0.15543338977708854,0.0,0.0,-0.15,0.6,donor,harmful & invisible
+gap:2,30,-0.24619843950339307,0.0,0.0,-0.05,0.2,pooled,harmful & invisible
+gap:2,30,-0.24619843950339307,0.0,0.0,-0.05,0.2,donor,harmful & invisible
+gap:2,30,-0.24619843950339307,0.0,0.0,-0.05,0.4,pooled,harmful & invisible
+gap:2,30,-0.24619843950339307,0.0,0.0,-0.05,0.4,donor,harmful & invisible
+gap:2,30,-0.24619843950339307,0.0,0.0,-0.05,0.6,pooled,harmful & invisible
+gap:2,30,-0.24619843950339307,0.0,0.0,-0.05,0.6,donor,harmful & invisible
+gap:2,30,-0.24619843950339307,0.0,0.0,-0.1,0.2,pooled,harmful & invisible
+gap:2,30,-0.24619843950339307,0.0,0.0,-0.1,0.2,donor,harmful & invisible
+gap:2,30,-0.24619843950339307,0.0,0.0,-0.1,0.4,pooled,harmful & invisible
+gap:2,30,-0.24619843950339307,0.0,0.0,-0.1,0.4,donor,harmful & invisible
+gap:2,30,-0.24619843950339307,0.0,0.0,-0.1,0.6,pooled,harmful & invisible
+gap:2,30,-0.24619843950339307,0.0,0.0,-0.1,0.6,donor,harmful & invisible
+gap:2,30,-0.24619843950339307,0.0,0.0,-0.15,0.2,pooled,harmful & invisible
+gap:2,30,-0.24619843950339307,0.0,0.0,-0.15,0.2,donor,harmful & invisible
+gap:2,30,-0.24619843950339307,0.0,0.0,-0.15,0.4,pooled,harmful & invisible
+gap:2,30,-0.24619843950339307,0.0,0.0,-0.15,0.4,donor,harmful & invisible
+gap:2,30,-0.24619843950339307,0.0,0.0,-0.15,0.6,pooled,harmful & invisible
+gap:2,30,-0.24619843950339307,0.0,0.0,-0.15,0.6,donor,harmful & invisible
+gap:4,10,-0.3059944663045191,0.0,0.0,-0.05,0.2,pooled,harmful & invisible
+gap:4,10,-0.3059944663045191,0.0,0.0,-0.05,0.2,donor,harmful & invisible
+gap:4,10,-0.3059944663045191,0.0,0.0,-0.05,0.4,pooled,harmful & invisible
+gap:4,10,-0.3059944663045191,0.0,0.0,-0.05,0.4,donor,harmful & invisible
+gap:4,10,-0.3059944663045191,0.0,0.0,-0.05,0.6,pooled,harmful & invisible
+gap:4,10,-0.3059944663045191,0.0,0.0,-0.05,0.6,donor,harmful & invisible
+gap:4,10,-0.3059944663045191,0.0,0.0,-0.1,0.2,pooled,harmful & invisible
+gap:4,10,-0.3059944663045191,0.0,0.0,-0.1,0.2,donor,harmful & invisible
+gap:4,10,-0.3059944663045191,0.0,0.0,-0.1,0.4,pooled,harmful & invisible
+gap:4,10,-0.3059944663045191,0.0,0.0,-0.1,0.4,donor,harmful & invisible
+gap:4,10,-0.3059944663045191,0.0,0.0,-0.1,0.6,pooled,harmful & invisible
+gap:4,10,-0.3059944663045191,0.0,0.0,-0.1,0.6,donor,harmful & invisible
+gap:4,10,-0.3059944663045191,0.0,0.0,-0.15,0.2,pooled,harmful & invisible
+gap:4,10,-0.3059944663045191,0.0,0.0,-0.15,0.2,donor,harmful & invisible
+gap:4,10,-0.3059944663045191,0.0,0.0,-0.15,0.4,pooled,harmful & invisible
+gap:4,10,-0.3059944663045191,0.0,0.0,-0.15,0.4,donor,harmful & invisible
+gap:4,10,-0.3059944663045191,0.0,0.0,-0.15,0.6,pooled,harmful & invisible
+gap:4,10,-0.3059944663045191,0.0,0.0,-0.15,0.6,donor,harmful & invisible
+gap:4,30,-0.4233778207314448,0.0,0.0,-0.05,0.2,pooled,harmful & invisible
+gap:4,30,-0.4233778207314448,0.0,0.0,-0.05,0.2,donor,harmful & invisible
+gap:4,30,-0.4233778207314448,0.0,0.0,-0.05,0.4,pooled,harmful & invisible
+gap:4,30,-0.4233778207314448,0.0,0.0,-0.05,0.4,donor,harmful & invisible
+gap:4,30,-0.4233778207314448,0.0,0.0,-0.05,0.6,pooled,harmful & invisible
+gap:4,30,-0.4233778207314448,0.0,0.0,-0.05,0.6,donor,harmful & invisible
+gap:4,30,-0.4233778207314448,0.0,0.0,-0.1,0.2,pooled,harmful & invisible
+gap:4,30,-0.4233778207314448,0.0,0.0,-0.1,0.2,donor,harmful & invisible
+gap:4,30,-0.4233778207314448,0.0,0.0,-0.1,0.4,pooled,harmful & invisible
+gap:4,30,-0.4233778207314448,0.0,0.0,-0.1,0.4,donor,harmful & invisible
+gap:4,30,-0.4233778207314448,0.0,0.0,-0.1,0.6,pooled,harmful & invisible
+gap:4,30,-0.4233778207314448,0.0,0.0,-0.1,0.6,donor,harmful & invisible
+gap:4,30,-0.4233778207314448,0.0,0.0,-0.15,0.2,pooled,harmful & invisible
+gap:4,30,-0.4233778207314448,0.0,0.0,-0.15,0.2,donor,harmful & invisible
+gap:4,30,-0.4233778207314448,0.0,0.0,-0.15,0.4,pooled,harmful & invisible
+gap:4,30,-0.4233778207314448,0.0,0.0,-0.15,0.4,donor,harmful & invisible
+gap:4,30,-0.4233778207314448,0.0,0.0,-0.15,0.6,pooled,harmful & invisible
+gap:4,30,-0.4233778207314448,0.0,0.0,-0.15,0.6,donor,harmful & invisible
+transpose:1,10,-0.0757763354114201,0.0196078431372549,0.06862745098039215,-0.05,0.2,pooled,harmful & invisible
+transpose:1,10,-0.0757763354114201,0.0196078431372549,0.06862745098039215,-0.05,0.2,donor,harmful & invisible
+transpose:1,10,-0.0757763354114201,0.0196078431372549,0.06862745098039215,-0.05,0.4,pooled,harmful & invisible
+transpose:1,10,-0.0757763354114201,0.0196078431372549,0.06862745098039215,-0.05,0.4,donor,harmful & invisible
+transpose:1,10,-0.0757763354114201,0.0196078431372549,0.06862745098039215,-0.05,0.6,pooled,harmful & invisible
+transpose:1,10,-0.0757763354114201,0.0196078431372549,0.06862745098039215,-0.05,0.6,donor,harmful & invisible
+transpose:1,10,-0.0757763354114201,0.0196078431372549,0.06862745098039215,-0.1,0.2,pooled,not harmful & invisible
+transpose:1,10,-0.0757763354114201,0.0196078431372549,0.06862745098039215,-0.1,0.2,donor,not harmful & invisible
+transpose:1,10,-0.0757763354114201,0.0196078431372549,0.06862745098039215,-0.1,0.4,pooled,not harmful & invisible
+transpose:1,10,-0.0757763354114201,0.0196078431372549,0.06862745098039215,-0.1,0.4,donor,not harmful & invisible
+transpose:1,10,-0.0757763354114201,0.0196078431372549,0.06862745098039215,-0.1,0.6,pooled,not harmful & invisible
+transpose:1,10,-0.0757763354114201,0.0196078431372549,0.06862745098039215,-0.1,0.6,donor,not harmful & invisible
+transpose:1,10,-0.0757763354114201,0.0196078431372549,0.06862745098039215,-0.15,0.2,pooled,not harmful & invisible
+transpose:1,10,-0.0757763354114201,0.0196078431372549,0.06862745098039215,-0.15,0.2,donor,not harmful & invisible
+transpose:1,10,-0.0757763354114201,0.0196078431372549,0.06862745098039215,-0.15,0.4,pooled,not harmful & invisible
+transpose:1,10,-0.0757763354114201,0.0196078431372549,0.06862745098039215,-0.15,0.4,donor,not harmful & invisible
+transpose:1,10,-0.0757763354114201,0.0196078431372549,0.06862745098039215,-0.15,0.6,pooled,not harmful & invisible
+transpose:1,10,-0.0757763354114201,0.0196078431372549,0.06862745098039215,-0.15,0.6,donor,not harmful & invisible
+transpose:1,30,-0.10210876904785117,0.0196078431372549,0.06862745098039215,-0.05,0.2,pooled,harmful & invisible
+transpose:1,30,-0.10210876904785117,0.0196078431372549,0.06862745098039215,-0.05,0.2,donor,harmful & invisible
+transpose:1,30,-0.10210876904785117,0.0196078431372549,0.06862745098039215,-0.05,0.4,pooled,harmful & invisible
+transpose:1,30,-0.10210876904785117,0.0196078431372549,0.06862745098039215,-0.05,0.4,donor,harmful & invisible
+transpose:1,30,-0.10210876904785117,0.0196078431372549,0.06862745098039215,-0.05,0.6,pooled,harmful & invisible
+transpose:1,30,-0.10210876904785117,0.0196078431372549,0.06862745098039215,-0.05,0.6,donor,harmful & invisible
+transpose:1,30,-0.10210876904785117,0.0196078431372549,0.06862745098039215,-0.1,0.2,pooled,harmful & invisible
+transpose:1,30,-0.10210876904785117,0.0196078431372549,0.06862745098039215,-0.1,0.2,donor,harmful & invisible
+transpose:1,30,-0.10210876904785117,0.0196078431372549,0.06862745098039215,-0.1,0.4,pooled,harmful & invisible
+transpose:1,30,-0.10210876904785117,0.0196078431372549,0.06862745098039215,-0.1,0.4,donor,harmful & invisible
+transpose:1,30,-0.10210876904785117,0.0196078431372549,0.06862745098039215,-0.1,0.6,pooled,harmful & invisible
+transpose:1,30,-0.10210876904785117,0.0196078431372549,0.06862745098039215,-0.1,0.6,donor,harmful & invisible
+transpose:1,30,-0.10210876904785117,0.0196078431372549,0.06862745098039215,-0.15,0.2,pooled,not harmful & invisible
+transpose:1,30,-0.10210876904785117,0.0196078431372549,0.06862745098039215,-0.15,0.2,donor,not harmful & invisible
+transpose:1,30,-0.10210876904785117,0.0196078431372549,0.06862745098039215,-0.15,0.4,pooled,not harmful & invisible
+transpose:1,30,-0.10210876904785117,0.0196078431372549,0.06862745098039215,-0.15,0.4,donor,not harmful & invisible
+transpose:1,30,-0.10210876904785117,0.0196078431372549,0.06862745098039215,-0.15,0.6,pooled,not harmful & invisible
+transpose:1,30,-0.10210876904785117,0.0196078431372549,0.06862745098039215,-0.15,0.6,donor,not harmful & invisible
+yaw90:1,10,-0.12447047571569518,0.0,0.0,-0.05,0.2,pooled,harmful & invisible
+yaw90:1,10,-0.12447047571569518,0.0,0.0,-0.05,0.2,donor,harmful & invisible
+yaw90:1,10,-0.12447047571569518,0.0,0.0,-0.05,0.4,pooled,harmful & invisible
+yaw90:1,10,-0.12447047571569518,0.0,0.0,-0.05,0.4,donor,harmful & invisible
+yaw90:1,10,-0.12447047571569518,0.0,0.0,-0.05,0.6,pooled,harmful & invisible
+yaw90:1,10,-0.12447047571569518,0.0,0.0,-0.05,0.6,donor,harmful & invisible
+yaw90:1,10,-0.12447047571569518,0.0,0.0,-0.1,0.2,pooled,harmful & invisible
+yaw90:1,10,-0.12447047571569518,0.0,0.0,-0.1,0.2,donor,harmful & invisible
+yaw90:1,10,-0.12447047571569518,0.0,0.0,-0.1,0.4,pooled,harmful & invisible
+yaw90:1,10,-0.12447047571569518,0.0,0.0,-0.1,0.4,donor,harmful & invisible
+yaw90:1,10,-0.12447047571569518,0.0,0.0,-0.1,0.6,pooled,harmful & invisible
+yaw90:1,10,-0.12447047571569518,0.0,0.0,-0.1,0.6,donor,harmful & invisible
+yaw90:1,10,-0.12447047571569518,0.0,0.0,-0.15,0.2,pooled,not harmful & invisible
+yaw90:1,10,-0.12447047571569518,0.0,0.0,-0.15,0.2,donor,not harmful & invisible
+yaw90:1,10,-0.12447047571569518,0.0,0.0,-0.15,0.4,pooled,not harmful & invisible
+yaw90:1,10,-0.12447047571569518,0.0,0.0,-0.15,0.4,donor,not harmful & invisible
+yaw90:1,10,-0.12447047571569518,0.0,0.0,-0.15,0.6,pooled,not harmful & invisible
+yaw90:1,10,-0.12447047571569518,0.0,0.0,-0.15,0.6,donor,not harmful & invisible
+yaw90:1,30,-0.14650467600180767,0.0,0.0,-0.05,0.2,pooled,harmful & invisible
+yaw90:1,30,-0.14650467600180767,0.0,0.0,-0.05,0.2,donor,harmful & invisible
+yaw90:1,30,-0.14650467600180767,0.0,0.0,-0.05,0.4,pooled,harmful & invisible
+yaw90:1,30,-0.14650467600180767,0.0,0.0,-0.05,0.4,donor,harmful & invisible
+yaw90:1,30,-0.14650467600180767,0.0,0.0,-0.05,0.6,pooled,harmful & invisible
+yaw90:1,30,-0.14650467600180767,0.0,0.0,-0.05,0.6,donor,harmful & invisible
+yaw90:1,30,-0.14650467600180767,0.0,0.0,-0.1,0.2,pooled,harmful & invisible
+yaw90:1,30,-0.14650467600180767,0.0,0.0,-0.1,0.2,donor,harmful & invisible
+yaw90:1,30,-0.14650467600180767,0.0,0.0,-0.1,0.4,pooled,harmful & invisible
+yaw90:1,30,-0.14650467600180767,0.0,0.0,-0.1,0.4,donor,harmful & invisible
+yaw90:1,30,-0.14650467600180767,0.0,0.0,-0.1,0.6,pooled,harmful & invisible
+yaw90:1,30,-0.14650467600180767,0.0,0.0,-0.1,0.6,donor,harmful & invisible
+yaw90:1,30,-0.14650467600180767,0.0,0.0,-0.15,0.2,pooled,not harmful & invisible
+yaw90:1,30,-0.14650467600180767,0.0,0.0,-0.15,0.2,donor,not harmful & invisible
+yaw90:1,30,-0.14650467600180767,0.0,0.0,-0.15,0.4,pooled,not harmful & invisible
+yaw90:1,30,-0.14650467600180767,0.0,0.0,-0.15,0.4,donor,not harmful & invisible
+yaw90:1,30,-0.14650467600180767,0.0,0.0,-0.15,0.6,pooled,not harmful & invisible
+yaw90:1,30,-0.14650467600180767,0.0,0.0,-0.15,0.6,donor,not harmful & invisible

@@ -1,0 +1,5 @@
+check,value,n
+max |pos NIS mean - earlier detectors run|,0,4080
+max |pos NIS 30s-max - earlier detectors run|,0,4080
+max |pos NIS mean - C2 formal stored|,1.55e-08,4080
+max |paired power diff vs earlier power_all.csv|,4.9e-05,38

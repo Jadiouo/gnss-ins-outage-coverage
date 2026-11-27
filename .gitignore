@@ -1,0 +1,17 @@
+# competition data and anything derived per epoch / per trace must never be committed
+data/
+*.npz
+*.npy
+*.pkl
+*.jsonl
+**/local_raw/
+**/trace_table.csv
+**/rows.csv
+.venv/
+__pycache__/
+.pytest_cache/
+*.egg-info/
+figures/paper_A/
+kaggle.json
+**/c5_regress_ref.json
+**/seed_share_check.txt
