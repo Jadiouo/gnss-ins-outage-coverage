@@ -16,7 +16,7 @@ In: the `coast` package (`src/coast`), the analysis scripts (`scripts/`), unit t
 
 Not in (by design): any competition data, any per-epoch, per-trace or per-run derived data (`*.npz`, `*.jsonl`, per-run result files, `c5_regress_ref.json`), Kaggle kernel outputs and logs, the manuscript and its supplement, review and process records.
 
-The C5 design document under `research/` is written in Traditional Chinese.
+The C5 design document under `research/` is written in Traditional Chinese. Several reports under `runs/` (`report_auto.md`, the two reports of `runs/c2_crossed_20261118/`, `runs/taxonomy_sens_20261118/diff_vs_20261031.md`) and a few scripts contain passages or comments in Traditional Chinese; their tables use the English labels of the paper.
 
 ## Data
 
@@ -51,7 +51,7 @@ pytest -q                             # unit tests; tests that need withheld fil
 
 ## Verifying the C5 freeze manifest
 
-The design of the second-filter check was frozen before its run. `research/phase3/stage5/C5_FREEZE_MANIFEST.json` lists SHA-256 hashes of the 26 files that can change a stage-1 result and a digest of the noise pool; the SHA-256 of the manifest itself was recorded outside the manifest at freeze time (`427187d7261b7bacc608f4bd3d3416b8b2498f678a6657562b46cc6eb6f2561d`). The freeze is self-recorded (git history under the author's control); there is no third-party timestamp.
+The design of the second-filter check was frozen before its run. `research/phase3/stage5/C5_FREEZE_MANIFEST.json` lists SHA-256 hashes of the 26 files that can change a stage-1 result and a digest of the noise pool; the SHA-256 of the manifest itself was recorded outside the manifest at freeze time (`427187d7261b7bacc608f4bd3d3416b8b2498f678a6657562b46cc6eb6f2561d`). The freeze is self-recorded (git history under the author's control); there is no third-party timestamp. That history is in the author's private repository; this public repository starts from a single snapshot commit.
 
 `python -I scripts/verify_manifest.py` checks the manifest hash and each entry and prints `OK`, `EDITED`, `ABSENT` or `MISMATCH`. Expected result in this repository: 23 entries `OK`; 2 `EDITED` for the public release (`research/phase3/stage5/C5_DESIGN.md` and `scripts/c5_build_kernel.py`: the Kaggle account name was replaced by `YOUR_KAGGLE_USERNAME`, plus a local path prefix removed in the design); 1 `ABSENT` (`research/phase3/stage5/c5_regress_ref.json`, per-drive reference values from the development data). The noise-pool digest cannot be recomputed without the development residuals. Exit code 0 only if every entry is `OK`; 1 if the only deviations are the documented `EDITED` and `ABSENT` ones; 2 for anything else.
 
@@ -115,7 +115,7 @@ Numbers that need unpublished or third-party data (condensed from Part 5b of the
 | Crossed-seed recomputation (Section Q); the 17 drives and 8 dates of the noise pool | the same per-run files; the drive records; the development residuals. The R table is computed from the competition WLS positions minus the SPAN reference of the development drives |
 | Second-filter check (Section O) | per-run results of the C5 run and the frozen regression reference `c5_regress_ref.json` (withheld); `report.md` and `result.json` are the aggregates |
 
-Withheld files: per-run and per-trace result files (`*.jsonl`, `*.npz`), `research/phase3/stage5/c5_regress_ref.json` (per-drive reference values of the C5 regression check), `runs/c2_crossed_20261118/seed_share_check.txt` (per-drive listing, output of `scripts/c2_seed_share_check.py`), the narrative reports `supp.md`, `velnis.md`, `redteam.md` and `posthoc.md` of the C2 follow-up runs, Kaggle kernel logs and outputs, the manuscript and supplement, review and process records.
+Withheld files: per-run and per-trace result files (`*.jsonl`, `*.npz`), `research/phase3/stage5/c5_regress_ref.json` (per-drive reference values of the C5 regression check), `runs/c2_crossed_20261118/seed_share_check.txt` (per-drive listing, output of `scripts/c2_seed_share_check.py`), the narrative reports `detectors.md`, `supp.md`, `velnis.md`, `redteam.md` and `posthoc.md` of the C2 follow-up runs, Kaggle kernel logs and outputs, the manuscript and supplement, review and process records.
 
 `runs/r_est_20261024/R_table.csv` ships because it holds only dataset-level and model-level noise estimates (aggregates by dataset and phone model). The study uses its rows for the 2020 development drives. The file is one of the frozen files and is kept byte-identical, so it also holds the dataset-level and model-level rows of the 2022 and 2023 competition data that the other study mentioned above uses. The shipped C2 tables are aggregates of simulation runs: the trajectories come from the GSDC 2020 development data (CC BY 4.0, attribution above) and the injected position noise from the WLS baseline of the 2022 re-release of those drives. No per-epoch or per-trace value is included.
 

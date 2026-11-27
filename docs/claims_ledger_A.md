@@ -15,7 +15,7 @@ Rebuilt 2026-11-27 for:
 
 Read on 2026-11-27.
 
-The submitted manuscript differs from the two hashed files only in the author block, the typesetting of subscripts, the full journal title in two reference entries, the heading of Section 3.3, the code-availability sentence, the header of the supplement and an appended author biography. A line-by-line comparison of the number tokens found no difference and no line number moved, so the rows below apply to the submitted version.
+The submitted manuscript differs from the two hashed files in these places only: the author block; the typesetting of subscripts and of the symbols for the coverage change; the full journal title in two reference entries; the heading and the last sentence of Section 3.3; the data-availability and code-availability statements; the note under Table 4, which is now a sentence of the text on the same line (its marker in the table is removed); an appended author biography; and, in the supplement, the header and one row of the reading-depth table of Section P.1. A line-by-line comparison of the number tokens found no difference and no line number moved, so the rows below apply to the submitted version.
 
 **Validity.** If a later edit changes only captions or wording and no number, this ledger still applies (the line numbers in column L are then the only pointer into the manuscript, and they drift with edits). Rebuild it if a number, a table cell or the order of lines changes (the extraction scripts that built it are internal and not part of this release).
 
@@ -335,7 +335,7 @@ No body number disagrees with its source. The rows below are every case where a 
 
 ### 5b. Numbers that need unpublished per-run or third-party data to reproduce
 
-The aggregate outputs named in Part 2 will be released with the code. The numbers below can be copied from those aggregates but cannot be recomputed without the files in the right column.
+Most of the aggregate outputs named in Part 2 are in this repository; the appendix lists the ones that are not. The numbers below can be copied from those aggregates but cannot be recomputed without the files in the right column.
 
 | Numbers (body lines) | Depends on |
 |---|---|
@@ -359,9 +359,9 @@ The draft references the files below; the `_v9` figures were redrawn on 2026-11-
 | Fig. 3 (position-level severity) | figures/paper_A/fig2_position_level_severity_v9.png (.pdf) | figures/make_figs_A.py, block "Fig 2" (v9 legend wording; 2026-11-19) | C2A §3 (lever and offset rows, d10 and d30 with the drive-bootstrap bands); gray band 0.45 to 3 m hard-coded (inference). The wider bands of Section Q.2 are in the caption text only (XI) |
 | Fig. 4 (classification heat map) | figures/paper_A/fig3_taxonomy_heatmap_v9.png (.pdf) | figures/make_fig4_v9.py, which calls `fig3_heatmap()` of figures/make_figs_A_extra.py with GRID pointed at the new grid | TS grid_long.csv (runs/taxonomy_sens_20261118/, unrounded; 18 settings per level and T) for colors and n/18; VP nisv_mean paired_up (triangles, power >= 0.4). The program asserts that its drawn counts equal the csv counts |
 | Fig. 5 (velocity channel) | figures/paper_A/fig4_velocity_channel.png (.pdf) | figures/make_figs_A_extra.py, function `fig4()` | VP power_all.csv (nis_mean paired_two; nisv_mean paired_up) |
-| Submission files | paper_A/submission_figs/Fig1-Fig5 (.eps and 600 dpi .tif) | scripts/export_submission_figs.py (reads the `![Fig. N](fig/<name>.png)` lines of draft_A_v9.md and converts the sibling .pdf with pdftocairo) | the five PDFs above; exported 2026-11-19 17:13, after the last redraw of Figs. 1, 3, 4 (17:12) |
+| Submission files | paper_A/submission_figs/Fig1-Fig5 (.eps and 600 dpi .tif) | scripts/export_submission_figs.py (reads the `![Fig. N](fig/<name>.png)` lines of draft_A_v9.md and converts the sibling .pdf with pdftocairo) | the five PDFs above; re-exported on 2026-11-27 at the journal's final size (174 mm wide, Fig. 3 at 84 mm), after all five figures were redrawn with larger lettering |
 
-Not re-rendered for this ledger: Figs. 2 and 5 carry the file time 2026-11-06, earlier than the last edit of their programs (2026-11-19, which changed the Fig. 3 legend and Fig. 1 wording only, per the program comments). Their data columns (C2A §3, VP) are the ones verified in Part 2.
+All five figures were redrawn on 2026-11-27 for the final size; only the layout and the lettering changed, and the text shown in the figures was compared before and after. Their data columns (C2A §3, VP) are the ones verified in Part 2.
 
 ---
 
@@ -379,7 +379,7 @@ Not re-rendered for this ledger: Figs. 2 and 5 carry the file time 2026-11-06, e
 - `research/phase3/stage4/PROGRESS.md`
 - `research/phase3/stage4/TAXONOMY.md`
 
-**Figure files written by the plotting scripts (generated into git-ignored figures/paper_A and figures/paper_B)**
+**Figure files written by the plotting scripts (generated into the git-ignored folder figures/paper_A)**
 
 - `figures/paper_A/fig0_design_v9.png`
 - `figures/paper_A/fig1_coverage_vs_nis_power.png`
@@ -387,7 +387,7 @@ Not re-rendered for this ledger: Figs. 2 and 5 carry the file time 2026-11-06, e
 - `figures/paper_A/fig3_taxonomy_heatmap_v9.png`
 - `figures/paper_A/fig4_velocity_channel.png`
 
-**Per-run, per-trace or per-date files derived from competition or development data, not shipped by the data rule (`*.jsonl`, `rows.jsonl`, per-trace tables, per-date tables, `R_lodo_conf.csv`, `c5_regress_ref.json`, `local_raw`, truth files, the per-drive listing `seed_share_check.txt`)**
+**Per-run, per-trace or per-date files derived from competition or development data, not shipped by the data rule (`*.jsonl`, `rows.jsonl`, per-trace tables, per-date tables, `c5_regress_ref.json`, `local_raw`, truth files, the per-drive listing `seed_share_check.txt`)**
 
 - `research/phase3/stage5/c5_regress_ref.json`
 - `runs/c2_crossed_20261118/seed_share_check.txt`
@@ -401,6 +401,7 @@ Not re-rendered for this ledger: Figs. 2 and 5 carry the file time 2026-11-06, e
 
 **Other summary reports of the working repository that were not selected for the release (not checked for per-trace or per-date content, so left out)**
 
+- `runs/c2_detectors_20261031/detectors.md`
 - `runs/c2_supp_20261030/supp.md`
 - `runs/c2_velnis_20261031/redteam.md`
 - `runs/c2_velnis_20261031/velnis.md`
