@@ -15,3 +15,20 @@ figures/paper_A/
 kaggle.json
 **/c5_regress_ref.json
 **/seed_share_check.txt
+# Run 2: per-world outputs and the regression reference are per-run derived data; figure files made by paper_A/make_figs_A_v10.py are not shipped
+runs/r2_formal_20261128/worlds/
+runs/r2_formal_20261128/errors/
+runs/r2_formal_20261128/merged/
+**/r2_regress_ref.json
+paper_A/fig/
+paper_A/tables_v10/
+# never commit: run environment files and logs, design drafts, the manuscript and its supplement, built documents
+runs/**/env.txt
+runs/**/log_*.txt
+**/R2_DESIGN*.md
+*.done
+**/q4_tables.json
+paper_A/draft_*.md
+paper_A/supplement_*.md
+*.docx
+*.pdf

@@ -1,0 +1,11 @@
+# POST HOC (after the Run 2 results were seen; not part of the frozen analysis). Descriptive only.
+# Concentration of the mean paired change of the run-mean position NIS (dNIS, init window, calibrated R) over the 17 drives, at Q ratio 0.3 and 0.1.
+# Each cell is computed from the 17 per-drive means (mean over the 6 seeds of a drive of the world-level paired change). The per-drive means are not released:
+# they are named by drive and are a per-trajectory table. Only drive-independent summaries are given here, so no value below can be tied to a drive.
+# Run 2: seeds 3003-3008. Run 1: seeds 1000-1005.
+
+cell | mean over 17 drives | share of the largest drive | share of the largest 3 | share of the largest 5 | median over 17 drives | median over the 14 drives other than the largest 3 | drives with a positive mean
+Q ratio 0.3, Run 2 | +0.0753 | 63% | 89% | 92% | +0.0111 | +0.0085 | 17 of 17
+Q ratio 0.3, Run 1 | +0.0190 | 40% | 65% | 75% | +0.0072 | +0.0067 | 17 of 17
+Q ratio 0.1, Run 2 | +0.5075 | 23% | 60% | 70% | +0.2303 | +0.2200 | 17 of 17
+Q ratio 0.1, Run 1 | +0.3255 | 19% | 43% | 54% | +0.2214 | +0.2155 | 17 of 17

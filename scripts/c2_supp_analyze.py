@@ -73,7 +73,7 @@ def main():
           "the biasdrift / gap / offset / delay / yaw90 cells stay at 0.",
           "4. Irregular stamps with ARW-level gyro noise: binned vs integral differ by only +0.007 coverage at T=30 and 0 in NIS; the bin artefact is visible in the gyro angle error (about 5x larger) "
           "but ~20x smaller than the 0.021 rad of the real Uncal data. The C3 magnitude is NOT reproduced by this synthetic IMU (direction only).", "",
-          "Compute: local CPU only (16-core shared machine under load ~30), 4 workers, cap 12 GB per part; about 120 core-minutes of filter runs in total (wall ~1 h); no Kaggle.", ""]
+          "Compute: local CPU only, 4 workers; about 120 core-minutes of filter runs in total (wall ~1 h); no Kaggle.", ""]
 
     # ------------------------------------------------------------------------------------------ reproduction check
     rep = rd("repro")

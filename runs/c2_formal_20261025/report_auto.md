@@ -429,8 +429,5 @@ Categories (FROZEN, DESIGN s3): absorbed = delay, lever, offset, colorR; confoun
 
 - baseline nis: 86% of the run-to-run variance is explained by the donor date alone (8 dates; baseline-only worlds, n=102).
 - baseline along: 7% of the run-to-run variance is explained by the donor date alone (8 dates; baseline-only worlds, n=102).
-- donor counts, baseline-only worlds: {'2020-05-21': 15, '2020-05-29': 10, '2020-06-04': 12, '2020-06-05': 11, '2020-06-11': 12, '2020-07-08': 14, '2020-08-03': 14, '2020-08-06': 14}
-- donor counts, fault worlds:          {'2020-05-21': 13, '2020-05-29': 15, '2020-06-04': 14, '2020-06-05': 11, '2020-06-11': 12, '2020-07-08': 12, '2020-08-03': 11, '2020-08-06': 14}
-- baseline mean NIS by donor (cal): 05-21: 1.25, 05-29: 1.58, 06-04: 0.94, 06-05: 1.28, 06-11: 1.00, 07-08: 1.81, 08-03: 0.98, 08-06: 1.30
 - silent init failures in the fault-free baseline of the fault worlds (accepted but |yaw0| > 10 deg): 3 of 102; baseline-only worlds: 1 of 102
 
