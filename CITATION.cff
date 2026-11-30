@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use this software or its data, please cite it as below."
+type: software
+title: "Sensitivity of Position-Innovation Checks to Errors That Reduce Outage Coverage in a GNSS/INS Kalman Filter"
+abstract: "Code and aggregate results for a synthetic fault-injection study of a GNSS/INS extended Kalman filter: ten kinds of injected error, outage coverage, and the position and velocity innovation checks. Includes the filter and simulator, analysis and figure programs, and the freeze records. The per-run summaries of the main experiment are available from the author on request."
+authors:
+  - family-names: "Ho"
+    given-names: "Hao-Ting"
+license: MIT
+repository-code: "https://github.com/Jadiouo/gnss-ins-outage-coverage"
+keywords:
+  - "GNSS/INS integration"
+  - "Kalman filter consistency"
+  - "outage coverage"
+  - "innovation monitoring"
+  - "normalized innovation squared"
+  - "fault injection"

@@ -1,0 +1,23 @@
+# written at 2026-11-28T20:16:05+08:00
+# sha256 of the body below: 1ad0b1618e99480db7229ecfecb26bfd74fdf906b610a7dbffa386255d98f020
+POST HOC SPECIFICATION of the Quartararo-and-Langel style monitor bank (written before any fault cell of Run 2 was read by scripts/r2_posthoc_bank.py)
+Method source: Quartararo and Langel 2022, Sect. 3.2-3.4, Eqs. (4)-(8): snapshot monitor + N finite-window cumulative monitors, alarm if any monitor exceeds its threshold,
+  Pfa_i = Pfa_req/(N+1) (Eq. 7); thresholds from the inverse chi-square cdf with m*k degrees of freedom (Eq. 4, Eq. 5).
+window lengths K (accepted updates, ~seconds at 1 Hz) = (1, 2, 4, 8, 16, 32, 64, 128, 256, 512)  -> snapshot + N = 9 cumulative monitors, N+1 = 10 monitors
+  (geometric series up to the first power of two covering 300 s; the paper only gives a linear example B = 10, N = 60)
+sequence = accepted updates (status 1) with t >= t_stat0 (window init) or t >= t_eff0 (window bias); skipped (gated) and forced updates do not enter; monitor k needs k updates inside the window
+dof of monitor k = 2 * k (position NIS: E,N; speed NIS: E,N)
+nominal rates = (0.05, 0.1)
+thresholds: (T1) theory_epoch  T_k = chi2.ppf(1 - nominal/(N+1), 2k)  [paper literal, per update epoch]
+            (T2) theory_bonf   T_k = chi2.ppf(1 - nominal/((N+1)*N_REF), 2k), N_REF = 1000  [run-level Bonferroni over epochs]
+            (T3) empirical     same quantile level q for every monitor of the run maxima of the calibration group (seeds 3009-3024, base@cal, A3 worlds, numpy linear),
+                               q = smallest level (bisection 40 steps on [0.5, 1)) whose calibration share of runs with any monitor above threshold <= nominal;
+                               per window (init, bias) and per statistic (position NIS, speed NIS) separately
+flagged run = at any time inside its statistics window any monitor above its threshold; window per level as in the frozen analysis (bias for biasdrift:*, init otherwise incl. biasdrift_late)
+statistics: position NIS bank and speed NIS bank, each with its own thresholds
+twin = base@cal of the same (drive, seed) world, same window; excess = flag(fault) - flag(twin), per world, within-drive mean, then mean over the 17 drives
+false-alarm rate = pooled share of validation runs (seeds 3025-3040) flagged; also reported on the calibration group
+intervals: drive-cluster bootstrap, B = 10000, rng = default_rng([20261127, 100 + config no., window no. (init 0, bias 1)]) via coast.r2_analysis.boot_idx,
+           empirical thresholds re-calibrated on every resample; percentile 95 % interval; config no. = position in the list of (kind, nominal, statistic):
+           0:theory_epoch|nom0.05|pos; 1:theory_epoch|nom0.05|vel; 2:theory_epoch|nom0.10|pos; 3:theory_epoch|nom0.10|vel; 4:theory_bonf|nom0.05|pos; 5:theory_bonf|nom0.05|vel; 6:theory_bonf|nom0.10|pos; 7:theory_bonf|nom0.10|vel; 8:empirical|nom0.05|pos; 9:empirical|nom0.05|vel; 10:empirical|nom0.10|pos; 11:empirical|nom0.10|vel
+rules: window set, thresholds, flag definition and statistics are not changed after seeing fault-cell results; a technical error is reported with the original result kept.

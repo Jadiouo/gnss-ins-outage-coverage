@@ -1,5 +1,7 @@
-# competition data and anything derived per epoch / per trace must never be committed
-data/
+# competition data, and anything derived per epoch, per recording, per run or per world, must never be committed
+# (the per-run summaries of Experiment 2 are available from the author on request; they are not tracked)
+data/*
+!data/README.md
 *.npz
 *.npy
 *.pkl
@@ -7,28 +9,26 @@ data/
 **/local_raw/
 **/trace_table.csv
 **/rows.csv
+**/c5_regress_ref.json
+**/r2_regress_ref.json
+**/seed_share_check.txt
+# environments, caches, output of the recomputation
 .venv/
 __pycache__/
 .pytest_cache/
 *.egg-info/
-figures/paper_A/
+results/recomputed/
+figures/out/
 kaggle.json
-**/c5_regress_ref.json
-**/seed_share_check.txt
-# Run 2: per-world outputs and the regression reference are per-run derived data; figure files made by paper_A/make_figs_A_v10.py are not shipped
-runs/r2_formal_20261128/worlds/
-runs/r2_formal_20261128/errors/
-runs/r2_formal_20261128/merged/
-**/r2_regress_ref.json
-paper_A/fig/
-paper_A/tables_v10/
-# never commit: run environment files and logs, design drafts, the manuscript and its supplement, built documents
-runs/**/env.txt
-runs/**/log_*.txt
+# never commit: run environment files and logs, design drafts, the manuscript and its supplement, built documents, third-party PDFs
+env.txt
+log_*.txt
 **/R2_DESIGN*.md
+**/R3_*
+!R3_FREEZE_A_SHA256.txt
+!R3_FREEZE_B_SHA256.txt
+runs/r3_*/
 *.done
-**/q4_tables.json
-paper_A/draft_*.md
-paper_A/supplement_*.md
 *.docx
 *.pdf
+!figures/*.pdf

@@ -1,0 +1,28 @@
+2026-11-30T13:39:42+08:00    read 50/646 worlds (2s)
+2026-11-30T13:39:43+08:00    read 100/646 worlds (3s)
+2026-11-30T13:39:44+08:00    read 150/646 worlds (4s)
+2026-11-30T13:39:46+08:00    read 200/646 worlds (6s)
+2026-11-30T13:39:47+08:00    read 250/646 worlds (7s)
+2026-11-30T13:39:48+08:00    read 300/646 worlds (8s)
+2026-11-30T13:39:50+08:00    read 350/646 worlds (10s)
+2026-11-30T13:39:51+08:00    read 400/646 worlds (11s)
+2026-11-30T13:39:52+08:00    read 450/646 worlds (12s)
+2026-11-30T13:39:54+08:00    read 500/646 worlds (14s)
+2026-11-30T13:39:55+08:00    read 550/646 worlds (15s)
+2026-11-30T13:39:56+08:00    read 600/646 worlds (16s)
+2026-11-30T13:39:57+08:00  runs 13464, drives 17, A3 worlds 646, levels 41
+2026-11-30T13:39:59+08:00  step 0: detector a at 41 levels done
+2026-11-30T13:40:00+08:00  step 0: detector du at 41 levels done
+2026-11-30T13:40:00+08:00  C done
+2026-11-30T13:40:01+08:00  B: setting cons done
+2026-11-30T13:40:01+08:00  B: setting rstar done
+2026-11-30T13:40:01+08:00  B: setting rfix done
+2026-11-30T13:40:01+08:00  step 0: {"excess_json": {"a": {"n_levels": 41, "max_abs_diff_flag": 0.0, "max_abs_diff_twin": 0.0, "max_abs_diff_diff": 0.0, "max_abs_diff_flag_ci": 0.0, "max_abs_diff_twin_ci": 0.0, "max_abs_diff_diff_ci": 0.0, "max_abs_diff_n": 0.0}, "du": {"n_levels": 41, "max_abs_diff_flag": 0.0, "max_abs_diff_twin": 0.0, "max_abs_diff_diff": 0.0, "max_abs_diff_flag_ci": 0.0, "max_abs_diff_twin_ci": 0.0, "max_abs_diff_diff_ci": 0.0, "max_abs_diff_n": 0.0}}, "frozen_json": {"a": {"n_levels": 41, "max_abs_diff_power": 0.0, "max_abs_diff_fa": 0.0, "max_abs_diff_thr": 0.0}, "du": {"n_levels": 41, "max_abs_diff_power": 0.0, "max_abs_diff_fa": 0.0, "max_abs_diff_thr": 0.0}}, "notes": [], "fa_check_group": {"a|init": {"mine": 0.07720588235294118, "frozen": 0.07720588235294118, "diff": 0.0}, "a|bias": {"mine": 0.0661764705882353, "frozen": 0.0661764705882353, "diff": 0.0}, "a_up|init": {"mine": 0.05514705882352941, "frozen": 0.05514705882352941, "diff": 0.0}, "a_up|bias": {"mine": 0.051470588235294115, "frozen": 0.051470588235294115, "diff": 0.0}, "du|init": {"mine": 0.058823529411764705, "frozen": 0.058823529411764705, "diff": 0.0}, "du|bias": {"mine": 0.05514705882352941, "frozen": 0.05514705882352941, "diff": 0.0}}, "a_up_and_other_settings": {"n_cells": 32, "max_abs_diff_flag_rate_vs_frozen": 0.0, "max_abs_diff_fa_or_thr_vs_frozen": 0.0}, "twin_rates_a": {"init": 0.0980392156862745, "bias": 0.12745098039215685}, "twin_rates_du": {"init": 0.029411764705882353, "bias": 0.0196078431372549}}
+2026-11-30T13:40:02+08:00  A done
+2026-11-30T13:40:02+08:00  D biasdrift:6 done
+2026-11-30T13:40:02+08:00  D delay:0.3 done
+2026-11-30T13:40:02+08:00  D biasdrift:16 done
+2026-11-30T13:40:02+08:00  D gap:4 done
+2026-11-30T13:40:02+08:00  D done
+2026-11-30T13:40:02+08:00  DONE compute
+2026-11-30T13:40:02+08:00  DONE report

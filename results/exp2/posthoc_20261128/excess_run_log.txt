@@ -1,0 +1,16 @@
+2026-11-28T20:18:51+08:00  START excess; worlds 646 (calibration 272, others 374)
+2026-11-28T20:18:52+08:00    read 100/272 worlds
+2026-11-28T20:18:53+08:00    read 200/272 worlds
+2026-11-28T20:18:53+08:00  calibration runs with series: 272; mu0/sigma0 init pos (1.2312107024387902, 1.8013604907128535), bias pos (1.2301670930335764, 1.798929493180359)
+2026-11-28T20:18:58+08:00    read 100/374 worlds
+2026-11-28T20:19:02+08:00    read 200/374 worlds
+2026-11-28T20:19:07+08:00    read 300/374 worlds
+2026-11-28T20:19:19+08:00  levels 41, drives 17, A3 worlds 646
+2026-11-28T20:19:23+08:00  detector a done
+2026-11-28T20:19:27+08:00  detector du done
+2026-11-28T20:19:30+08:00  detector c1 done
+2026-11-28T20:19:32+08:00  detector c3_60 done
+2026-11-28T20:19:34+08:00  detector c3_30 done
+2026-11-28T20:19:37+08:00  detector c3_300 done
+2026-11-28T20:19:37+08:00  DONE excess
+2026-11-28T20:19:37+08:00  {"a": {"n_levels_compared": 41, "n_levels_missing_in_frozen": 0, "max_abs_diff_power": 0.0, "max_abs_diff_fa": 0.0, "max_abs_diff_thr": 0.0, "max_abs_diff_n": 0, "max_abs_diff_ci": 0.0, "max_abs_diff_ub95": 0.0}, "du": {"n_levels_compared": 41, "n_levels_missing_in_frozen": 0, "max_abs_diff_power": 0.0, "max_abs_diff_fa": 0.0, "max_abs_diff_thr": 0.0, "max_abs_diff_n": 0, "max_abs_diff_ci": 0.0, "max_abs_diff_ub95": 0.0}, "c1": {"n_levels_compared": 41, "n_levels_missing_in_frozen": 0, "max_abs_diff_power": 0.0, "max_abs_diff_fa": 0.0, "max_abs_diff_thr": 0.0, "max_abs_diff_n": 0, "max_abs_diff_ci": 0.0, "max_abs_diff_ub95": 0.0}, "c3_60": {"n_levels_compared": 41, "n_levels_missing_in_frozen": 0, "max_abs_diff_power": 0.0, "max_abs_diff_fa": 0.0, "max_abs_diff_thr": 0.0, "max_abs_diff_n": 0, "max_abs_diff_ci": 0.0, "max_abs_diff_ub95": 0.0}, "c3_30": {"n_levels_compared": 41, "n_levels_missing_in_frozen": 0, "max_abs_diff_power": 0.0, "max_abs_diff_fa": 0.0, "max_abs_diff_thr": 0.0, "max_abs_diff_n": 0, "max_abs_diff_ci": 0.0, "max_abs_diff_ub95": 0.0}, "c3_300": {"n_levels_compared": 41, "n_levels_missing_in_frozen": 0, "max_abs_diff_power": 0.0, "max_abs_diff_fa": 0.0, "max_abs_diff_thr": 0.0, "max_abs_diff_n": 0, "max_abs_diff_ci": 0.0, "max_abs_diff_ub95": 0.0}}

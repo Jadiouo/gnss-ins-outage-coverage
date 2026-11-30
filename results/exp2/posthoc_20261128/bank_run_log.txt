@@ -1,0 +1,86 @@
+2026-11-28T20:16:43+08:00  START bank; spec time stamp 2026-11-28T20:16:05+08:00; spec sha256 1ad0b1618e99480db7229ecfecb26bfd74fdf906b610a7dbffa386255d98f020; spec file mtime 2026-11-28T20:16:05+08:00
+2026-11-28T20:16:43+08:00  worlds: calibration 272, validation 272, fault 102 (fault worlds are not opened before the thresholds exist)
+2026-11-28T20:16:44+08:00    read 100/272 worlds
+2026-11-28T20:16:45+08:00    read 200/272 worlds
+2026-11-28T20:16:46+08:00    read 100/272 worlds
+2026-11-28T20:16:47+08:00    read 200/272 worlds
+2026-11-28T20:16:48+08:00  calibration runs 272, validation runs 272
+2026-11-28T20:16:48+08:00  theory_epoch|nom0.05|pos: val FA init 0.996 bias 0.996
+2026-11-28T20:16:48+08:00  theory_epoch|nom0.05|vel: val FA init 0.974 bias 0.963
+2026-11-28T20:16:48+08:00  theory_epoch|nom0.10|pos: val FA init 1.000 bias 1.000
+2026-11-28T20:16:49+08:00  theory_epoch|nom0.10|vel: val FA init 0.996 bias 0.996
+2026-11-28T20:16:49+08:00  theory_bonf|nom0.05|pos: val FA init 0.643 bias 0.621
+2026-11-28T20:16:49+08:00  theory_bonf|nom0.05|vel: val FA init 0.886 bias 0.868
+2026-11-28T20:16:49+08:00  theory_bonf|nom0.10|pos: val FA init 0.684 bias 0.669
+2026-11-28T20:16:49+08:00  theory_bonf|nom0.10|vel: val FA init 0.886 bias 0.868
+2026-11-28T20:16:51+08:00    empirical|nom0.05|pos init: empirical thresholds done (2s), point q = 0.99631, calibration rate 0.0257
+2026-11-28T20:16:53+08:00    empirical|nom0.05|pos bias: empirical thresholds done (2s), point q = 0.99631, calibration rate 0.0257
+2026-11-28T20:16:53+08:00  empirical|nom0.05|pos: val FA init 0.029 bias 0.029
+2026-11-28T20:16:55+08:00    empirical|nom0.05|vel init: empirical thresholds done (2s), point q = 0.96310, calibration rate 0.0478
+2026-11-28T20:16:58+08:00    empirical|nom0.05|vel bias: empirical thresholds done (2s), point q = 0.95572, calibration rate 0.0441
+2026-11-28T20:16:58+08:00  empirical|nom0.05|vel: val FA init 0.051 bias 0.062
+2026-11-28T20:17:00+08:00    empirical|nom0.10|pos init: empirical thresholds done (2s), point q = 0.98155, calibration rate 0.0956
+2026-11-28T20:17:02+08:00    empirical|nom0.10|pos bias: empirical thresholds done (2s), point q = 0.98155, calibration rate 0.0993
+2026-11-28T20:17:02+08:00  empirical|nom0.10|pos: val FA init 0.096 bias 0.099
+2026-11-28T20:17:04+08:00    empirical|nom0.10|vel init: empirical thresholds done (2s), point q = 0.91882, calibration rate 0.0993
+2026-11-28T20:17:07+08:00    empirical|nom0.10|vel bias: empirical thresholds done (2s), point q = 0.92620, calibration rate 0.0993
+2026-11-28T20:17:07+08:00  empirical|nom0.10|vel: val FA init 0.092 bias 0.107
+2026-11-28T20:17:07+08:00  FIRST FAULT-WORLD READ now; spec sha256 1ad0b1618e99480db7229ecfecb26bfd74fdf906b610a7dbffa386255d98f020 (file time stamp 2026-11-28T20:16:05+08:00)
+2026-11-28T20:17:21+08:00    read 100/102 worlds
+2026-11-28T20:17:21+08:00  levels with runs: 41
+2026-11-28T20:17:23+08:00  theory_epoch|nom0.05|pos: levels done
+2026-11-28T20:17:24+08:00  theory_epoch|nom0.05|vel: levels done
+2026-11-28T20:17:26+08:00  theory_epoch|nom0.10|pos: levels done
+2026-11-28T20:17:27+08:00  theory_epoch|nom0.10|vel: levels done
+2026-11-28T20:17:29+08:00  theory_bonf|nom0.05|pos: levels done
+2026-11-28T20:17:30+08:00  theory_bonf|nom0.05|vel: levels done
+2026-11-28T20:17:32+08:00  theory_bonf|nom0.10|pos: levels done
+2026-11-28T20:17:34+08:00  theory_bonf|nom0.10|vel: levels done
+2026-11-28T20:17:36+08:00  empirical|nom0.05|pos: levels done
+2026-11-28T20:17:38+08:00  empirical|nom0.05|vel: levels done
+2026-11-28T20:17:41+08:00  empirical|nom0.10|pos: levels done
+2026-11-28T20:17:44+08:00  empirical|nom0.10|vel: levels done
+2026-11-28T20:17:44+08:00  DONE bank
+2026-11-28T20:20:28+08:00  START bank; spec time stamp 2026-11-28T20:16:05+08:00; spec sha256 1ad0b1618e99480db7229ecfecb26bfd74fdf906b610a7dbffa386255d98f020; spec file mtime 2026-11-28T20:16:05+08:00
+2026-11-28T20:20:28+08:00  worlds: calibration 272, validation 272, fault 102 (fault worlds are not opened before the thresholds exist)
+2026-11-28T20:20:29+08:00    read 100/272 worlds
+2026-11-28T20:20:29+08:00    read 200/272 worlds
+2026-11-28T20:20:31+08:00    read 100/272 worlds
+2026-11-28T20:20:32+08:00    read 200/272 worlds
+2026-11-28T20:20:32+08:00  calibration runs 272, validation runs 272
+2026-11-28T20:20:32+08:00  theory_epoch|nom0.05|pos: val FA init 0.996 bias 0.996
+2026-11-28T20:20:32+08:00  theory_epoch|nom0.05|vel: val FA init 0.974 bias 0.963
+2026-11-28T20:20:32+08:00  theory_epoch|nom0.10|pos: val FA init 1.000 bias 1.000
+2026-11-28T20:20:33+08:00  theory_epoch|nom0.10|vel: val FA init 0.996 bias 0.996
+2026-11-28T20:20:33+08:00  theory_bonf|nom0.05|pos: val FA init 0.643 bias 0.621
+2026-11-28T20:20:33+08:00  theory_bonf|nom0.05|vel: val FA init 0.886 bias 0.868
+2026-11-28T20:20:33+08:00  theory_bonf|nom0.10|pos: val FA init 0.684 bias 0.669
+2026-11-28T20:20:33+08:00  theory_bonf|nom0.10|vel: val FA init 0.886 bias 0.868
+2026-11-28T20:20:35+08:00    empirical|nom0.05|pos init: empirical thresholds done (2s), point q = 0.99631, calibration rate 0.0257
+2026-11-28T20:20:37+08:00    empirical|nom0.05|pos bias: empirical thresholds done (2s), point q = 0.99631, calibration rate 0.0257
+2026-11-28T20:20:37+08:00  empirical|nom0.05|pos: val FA init 0.029 bias 0.029
+2026-11-28T20:20:40+08:00    empirical|nom0.05|vel init: empirical thresholds done (2s), point q = 0.96310, calibration rate 0.0478
+2026-11-28T20:20:42+08:00    empirical|nom0.05|vel bias: empirical thresholds done (2s), point q = 0.95572, calibration rate 0.0441
+2026-11-28T20:20:42+08:00  empirical|nom0.05|vel: val FA init 0.051 bias 0.062
+2026-11-28T20:20:44+08:00    empirical|nom0.10|pos init: empirical thresholds done (2s), point q = 0.98155, calibration rate 0.0956
+2026-11-28T20:20:46+08:00    empirical|nom0.10|pos bias: empirical thresholds done (2s), point q = 0.98155, calibration rate 0.0993
+2026-11-28T20:20:46+08:00  empirical|nom0.10|pos: val FA init 0.096 bias 0.099
+2026-11-28T20:20:48+08:00    empirical|nom0.10|vel init: empirical thresholds done (2s), point q = 0.91882, calibration rate 0.0993
+2026-11-28T20:20:51+08:00    empirical|nom0.10|vel bias: empirical thresholds done (2s), point q = 0.92620, calibration rate 0.0993
+2026-11-28T20:20:51+08:00  empirical|nom0.10|vel: val FA init 0.092 bias 0.107
+2026-11-28T20:20:51+08:00  FIRST FAULT-WORLD READ now; spec sha256 1ad0b1618e99480db7229ecfecb26bfd74fdf906b610a7dbffa386255d98f020 (file time stamp 2026-11-28T20:16:05+08:00)
+2026-11-28T20:21:04+08:00    read 100/102 worlds
+2026-11-28T20:21:04+08:00  levels with runs: 41
+2026-11-28T20:21:06+08:00  theory_epoch|nom0.05|pos: levels done
+2026-11-28T20:21:09+08:00  theory_epoch|nom0.05|vel: levels done
+2026-11-28T20:21:11+08:00  theory_epoch|nom0.10|pos: levels done
+2026-11-28T20:21:13+08:00  theory_epoch|nom0.10|vel: levels done
+2026-11-28T20:21:16+08:00  theory_bonf|nom0.05|pos: levels done
+2026-11-28T20:21:19+08:00  theory_bonf|nom0.05|vel: levels done
+2026-11-28T20:21:21+08:00  theory_bonf|nom0.10|pos: levels done
+2026-11-28T20:21:24+08:00  theory_bonf|nom0.10|vel: levels done
+2026-11-28T20:21:26+08:00  empirical|nom0.05|pos: levels done
+2026-11-28T20:21:29+08:00  empirical|nom0.05|vel: levels done
+2026-11-28T20:21:30+08:00  empirical|nom0.10|pos: levels done
+2026-11-28T20:21:34+08:00  empirical|nom0.10|vel: levels done
+2026-11-28T20:21:34+08:00  DONE bank

@@ -2,7 +2,7 @@
 """G0 synthetic gate, CI version (PLAN s0.1): one fork every `--every` s, all IMU traces x `--seeds` seeds, six criteria of WHITE_P3 s1.4.
 
   python scripts/g0.py --out runs/g0_x --workers 4                 # full: 25 traces x 4 seeds, every 10 s
-  python scripts/g0.py --out /tmp/x --traces 2020-05-14-US-MTV-1/Pixel4 --seeds 1 --workers 1   # smoke
+  python scripts/g0.py --out /tmp/x --traces <drive>/<phone> --seeds 1 --workers 1   # smoke
 Data: --raw (default $COAST_RAW or $COAST_DATA/gsdc2020), --derived (default $COAST_DERIVED or $COAST_DATA/derived/gsdc2020)."""
 import os
 for _v in ("OMP_NUM_THREADS", "OPENBLAS_NUM_THREADS", "MKL_NUM_THREADS"):
