@@ -11,4 +11,4 @@ Outage Coverage in a GNSS/INS Kalman Filter, version 14) and the repository.
 * Terms: "world" = trajectory x noise day x seed; "fault world" and "twin"; "run" = one filter run; "Experiment 1, 2, 3" = "run 1, 2, 3" in file names (Experiment 1 is also "C2" in the older programs).
   Level codes in the files (`biasdrift:16`, `gap:4`, `qscale:0.1`, `rscale:4`, `lever:16`, ...) correspond to the labels of Table 2 and Online Resource 1, Table S2 (R ratio = 1 / rscale^2, e.g. `rscale:4` is R ratio 1/16).
 * Experiment 3 (not validated): nothing of it is released except its two hash files. The article's Fig. 5 is drawn from Table S18 of Online Resource 1 and is not in this repository.
-* Table S9c (worlds and flagged worlds by noise day) cannot be rebuilt from the repository: the by-day numbers are not released (see the README, "Data, and what is not released").
+* Counts of worlds and flagged worlds by noise day (not given in Online Resource 1) cannot be rebuilt from the repository: the by-day numbers are not released (see the README, "Data, and what is not released").

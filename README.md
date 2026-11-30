@@ -50,9 +50,9 @@ from the shipped result files alone.
 | Fig. 1 (design), Fig. 2, 3, 4, Fig. S2 | `python -I figures/make_figs_v14.py` | `figures/out/v14_fig1_design`, `v14_fig2_harm_vs_flag`, `v14_fig3_excess_by_check`, `v14_fig4_position_level`, `v14_figS_r_settings_paired` (.png, .pdf) |
 | Fig. 5 (classes in Experiments 2 and 3) | not drawn here | the figure is drawn from Table S18 of Online Resource 1; the values of Experiment 3 are not in this repository |
 | Fig. S1, Fig. S3 | `python -I figures/make_figs_v10_supp.py` | `figures/out/v10_figS1_effect_sizes`, `v10_figS3_pred_vs_obs` |
-| Table S9c (worlds and flagged worlds by noise day) | not rebuildable here | the by-day numbers are not released (they identify the recording dates of the noise pool); available on request |
+| Worlds and flagged worlds by noise day (the counts behind the twins' flag rate; not given in Online Resource 1) | not rebuildable here | the by-day numbers are not released (they identify the recording dates of the noise pool); available on request |
 | Every number of the frozen analysis (Tables S2 and S3 thresholds and false-alarm rates, S6 to S8, S10, S11, S13, ...) | read `results/exp2/result_r2.json` (keys `d`, `dcov`, `det`, `seq`, `hyp`, ...) and the report `results/exp2/report_r2.md` | shipped. **summaries**: `python -I scripts/recompute_exp2.py` recomputes them to `results/recomputed/result_r2.json` and compares |
-| Table S9b, S10b numbers; Section S3 text on the twins | read `results/exp2/posthoc_20261130/posthoc_v14.json` and `POSTHOC_V14_REPORT.md` | shipped. **summaries**: `python -I scripts/r2_posthoc_v14.py` |
+| Table S9b, S10b numbers; Section S3 text on the twins | read `results/exp2/posthoc_20261130/posthoc_v14.json` and `POSTHOC_V14_REPORT.en.md` (English; original `POSTHOC_V14_REPORT.md`) | shipped. **summaries**: `python -I scripts/r2_posthoc_v14.py` |
 | Table S9, excess flagged shares of Table 4 | read `results/exp2/posthoc_20261128/excess_flags.json` | shipped. **summaries**: `python -I scripts/r2_posthoc_excess.py` |
 | Table S12 (bank of cumulative monitors) | read `results/exp2/posthoc_20261128/bank_flags.json` | shipped. **summaries**: `python -I scripts/r2_posthoc_bank.py` |
 | Share of updates skipped by the innovation gate (Sections 4.1, 4.4) | read `results/exp2/posthoc_20261128/gate_rejections.txt` | shipped. **summaries**: `python -I scripts/r2_posthoc_gate.py` (standard output) |
@@ -78,6 +78,8 @@ with the summaries; `docs/not_recomputable.md` lists them. The released JSON of 
 | `paper/` | Correspondence between the article and this repository (no manuscript) |
 | `research/phase3/stage5/`, `research/phase3/stage6/`, `runs/r_est_20261024/`, `runs/c2_supp_20261030/` | Freeze manifests, the output-format description, and two input files that the frozen code reads at these paths. They stay where the frozen code expects them |
 | `R2_FREEZE_SHA256.txt`, `R3_FREEZE_A_SHA256.txt`, `R3_FREEZE_B_SHA256.txt` | The three hash commitments (see below) |
+
+**Language.** Some records were written in Traditional Chinese: the two post hoc reports of Experiment 2 (`results/exp2/posthoc_20261128/POSTHOC_REPORT.md`, `results/exp2/posthoc_20261130/POSTHOC_V14_REPORT.md`), the frozen design and output-format documents (`research/phase3/stage5/C5_DESIGN.md`, `research/phase3/stage6/R2_OUTPUT_SCHEMA.md`) and four reports of Experiment 1 (`results/exp1/c2_formal_20261025/report_auto.md`, `results/exp1/c2_crossed_20261118/report.md` and `intervals_report.md`, `results/exp1/taxonomy_sens_20261118/diff_vs_20261031.md`). Each has an English translation next to it with the suffix `.en.md`. The originals are kept unchanged, because they are the records written at the time (and, for the two frozen documents, the files whose hashes were committed); where a translation and its original differ, the original is authoritative. Some comments and printed messages in the analysis scripts are also in Chinese.
 
 ## Data, and what is not released
 

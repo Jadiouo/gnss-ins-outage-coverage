@@ -5,8 +5,8 @@
 
 Reads results/exp2/result_r2.json (frozen analysis), results/exp2/posthoc_20261128/{excess_flags,bank_flags}.json and results/exp2/posthoc_20261130/posthoc_v14.json,
 and writes one .md file per table.  Point --results-dir at the output of the recomputation (results/recomputed, see README) to rebuild the tables from the per-run summaries.
-Tables: Table 4 of the article (table4.md); Tables S4, S5, S9, S9b, S10b, S12 of Online Resource 1 (s4.md, s5.md, s9.md, s9b.md, s10b.md, s12.md).  Table S9c (worlds and flagged worlds
-by noise day) needs numbers that are split by noise day; they are not in the released files (they identify the recording dates of the noise pool), so s9c.md is written only when
+Tables: Table 4 of the article (table4.md); Tables S4, S5, S9, S9b, S10b, S12 of Online Resource 1 (s4.md, s5.md, s9.md, s9b.md, s10b.md, s12.md).  The table of worlds and flagged worlds
+by noise day (s9c.md; not part of Online Resource 1) needs numbers that are split by noise day; they are not in the released files (they identify the recording dates of the noise pool), so s9c.md is written only when
 --v14 points at a file that has them (author side, r2_posthoc_v14.py --keep-noise-day-detail).
 Rounding is done once, from the unrounded value, to the number of decimals shown."""
 import argparse
